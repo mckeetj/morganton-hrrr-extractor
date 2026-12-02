@@ -5,10 +5,10 @@
   "downburst_index": 5,
   "verdict": "LOW",
   "confidence": "Moderate",
-  "source_run": "11:00 AM Model Refresh",
-  "trend": "Similar",
-  "valid_date": "2026-12-01",
-  "issued_at": "2026-12-01T11:05:09.470392-05:00",
+  "source_run": "8:30 AM Initial",
+  "trend": null,
+  "valid_date": "2026-12-02",
+  "issued_at": "2026-12-02T08:47:09.054444-05:00",
   "most_likely_window": "No meaningful convective window identified",
   "spc_category": "General",
   "spc_issued_at": null,
@@ -28,19 +28,5 @@
   "spc_wind_probability_percent": 0,
   "spc_categorical_dn": 0,
   "nws_thunder_hours_next_18h": 0,
-  "hrrr_used": true,
-  "hrrr_diagnostics": {
-    "cape_surface_p90_jkg": 0.0,
-    "cape_surface_max_jkg": 0.0,
-    "reflectivity_p90_dbz": 0.0,
-    "reflectivity_max_dbz": 0.0,
-    "updraft_p90_ms": 0.21741992235183716,
-    "downdraft_p90_ms": 0.26128578186035156,
-    "pwat_p90_in": 0.2949915345259539,
-    "dewpoint_depression_700mb_p90_k": 38.126495361328125,
-    "lapse_rate_0_3km_p90_k_per_km": 2.868390757389227,
-    "shear_10m_500mb_p90_kt": 51.4886311040533,
-    "surface_gust_p90_mph": 9.991645642323576,
-    "surface_gust_max_mph": 13.486858598658575
-  }
+  "hrrr_used": false
 }
