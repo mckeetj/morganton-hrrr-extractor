@@ -12,17 +12,23 @@
     "upstream_tested": false
   },
   "econet_1030": {
+    "actual_start_time": "2026-12-03T12:32:26.281725-05:00",
     "generated_at": "2026-12-02T15:05:36.625592+00:00",
+    "intended_schedule": "2026-12-03T10:57:00-05:00",
     "path": "current/morg-econet-1030.json",
-    "status": "not_current_for_today"
+    "reason": "GitHub delivered the scheduled run after the protected 10:30/noon recovery window; ECONet/CLOUDS was not tested in this run.",
+    "scheduler_delay_minutes": 95.4,
+    "status": "scheduler_missed_window",
+    "trigger_schedule": "57 10 * * *",
+    "upstream_tested": false
   },
   "hrrr_12z": {
-    "cycle_initialized": "2026-12-02T12:00:00+00:00",
-    "generated_at": "2026-12-02T13:17:53.614549+00:00",
+    "cycle_initialized": "2026-12-03T12:00:00+00:00",
+    "generated_at": "2026-12-03T17:33:06.906955+00:00",
     "path": "current/burke-hrrr-12z.json",
-    "status": "not_current_for_today",
-    "through": "2026-12-03T00:00:00-05:00"
+    "status": "valid",
+    "through": "2026-12-04T00:00:00-05:00"
   },
   "schema_version": 1,
-  "updated_at": "2026-12-03T15:58:46.630996+00:00"
+  "updated_at": "2026-12-03T17:35:03.710119+00:00"
 }
