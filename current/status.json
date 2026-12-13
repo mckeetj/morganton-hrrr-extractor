@@ -1,22 +1,22 @@
 {
-  "date_eastern": "2026-12-12",
+  "date_eastern": "2026-12-13",
   "econet_0830": {
     "generated_at": "2026-12-12T13:05:18.164544+00:00",
     "path": "current/morg-econet-0830.json",
-    "status": "valid"
+    "status": "not_current_for_today"
   },
   "econet_1030": {
     "generated_at": "2026-12-12T15:05:57.979522+00:00",
     "path": "current/morg-econet-1030.json",
-    "status": "valid"
+    "status": "not_current_for_today"
   },
   "hrrr_12z": {
     "cycle_initialized": "2026-12-12T12:00:00+00:00",
     "generated_at": "2026-12-12T15:06:08.113816+00:00",
     "path": "current/burke-hrrr-12z.json",
-    "status": "valid",
+    "status": "not_current_for_today",
     "through": "2026-12-13T00:00:00-05:00"
   },
   "schema_version": 1,
-  "updated_at": "2026-12-12T15:07:50.977449+00:00"
+  "updated_at": "2026-12-13T06:07:30.566162+00:00"
 }
