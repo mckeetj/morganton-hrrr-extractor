@@ -1,9 +1,9 @@
 {
   "date_eastern": "2026-12-16",
   "econet_0830": {
-    "generated_at": "2026-12-15T13:18:20.411761+00:00",
+    "generated_at": "2026-12-16T13:05:20.175782+00:00",
     "path": "current/morg-econet-0830.json",
-    "status": "not_current_for_today"
+    "status": "valid"
   },
   "econet_1030": {
     "generated_at": "2026-12-15T15:06:09.858924+00:00",
@@ -18,5 +18,5 @@
     "through": "2026-12-16T00:00:00-05:00"
   },
   "schema_version": 1,
-  "updated_at": "2026-12-16T07:32:12.006182+00:00"
+  "updated_at": "2026-12-16T13:05:28.374306+00:00"
 }
