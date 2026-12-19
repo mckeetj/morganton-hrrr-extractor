@@ -890,6 +890,30 @@ class ReadinessHubTests(unittest.TestCase):
             path.write_text("invalid")
             self.assertIn("1030", _econet_context(root, now)[1]["notes"])
 
+    def test_earlier_soil_sample_does_not_age_rainfall(self):
+        from burke_hrrr.hub_econet import HOURLY
+        base = dt.datetime(2026, 12, 19, 20, 17, tzinfo=EASTERN)
+        nws = self._dst_outlook_fixture(base)
+        nws.update(qpf_24_in=0.3, wind_gust_mph=20, min_temp_f=22, snowfall_in=0,
+                   ice_accretion_in=0, source_update_time=base)
+        with tempfile.TemporaryDirectory() as tmp, \
+             patch("burke_hrrr.readiness_hub.fetch_nws_weather", return_value=nws), \
+             patch("burke_hrrr.readiness_hub.fetch_nws_alert", return_value={
+                 "event": "None", "source_time": None, "notes": "Test alerts"}):
+            root = Path(tmp)
+            (root / "current").mkdir()
+            summary = self._morg(base - dt.timedelta(hours=2))
+            summary["soil_moisture"]["10cm"]["observation_time"] = "2026-12-19T17:00:00-05:00"
+            (root / "current" / HOURLY).write_text(json.dumps(summary))
+            snap = build_snapshot(root, base)
+            self.assertEqual(snap["sources"]["econet"]["status"], "Available")
+            self.assertEqual(snap["severe"]["rainfall_72_in"], 1.5)
+            self.assertEqual(snap["severe"]["soil_moisture_context"]["10cm"]["status"], "stale")
+            self.assertEqual(snap["severe"]["soil_moisture_context"]["20cm"]["status"], "current")
+            self.assertEqual(snap["sources"]["vegetation_vulnerability"]["status"], "Stale")
+            later = build_snapshot(root, base + dt.timedelta(seconds=1))
+            self.assertNotIn("rainfall_72_in", later["severe"])
+
     def test_snapshot_fresh_stale_and_missing_morg(self):
         from burke_hrrr.hub_econet import HOURLY
         base = dt.datetime(2026, 12, 19, 17, tzinfo=EASTERN)
