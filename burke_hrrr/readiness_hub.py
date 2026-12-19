@@ -25,7 +25,9 @@ from typing import Any
 from zoneinfo import ZoneInfo
 
 from .econet import MAX_CURRENT_AGE_MINUTES
+from .hub_econet import HOURLY, timestamp, valid_hourly
 from .vegetation_context import (
+    MIN_RAIN_COVERAGE_PCT,
     automated_vegetation_context,
     evaluated_vegetation_context,
 )
@@ -660,7 +662,8 @@ def build_timeline(
                 "interval_qpf_in": None if interval_qpf is None else round(interval_qpf, 4),
                 "qpf_24_in": None if qpf_24 is None else round(qpf_24, 4),
                 "rainfall_72_in": rainfall_72_in,
-                "rainfall_72_status": "Current observed baseline",
+                **({"rainfall_72_status": "Current observed baseline"}
+                   if rainfall_72_in is not None else {}),
                 "ice_accretion_in": None if ice is None else round(ice, 4),
                 "snowfall_in": None if snow is None else round(snow, 4),
                 "min_temp_f": None if min_temp is None else round(min_temp, 1),
@@ -699,11 +702,14 @@ def build_daily(
         if ice is not None and nws["ice_uom"] == "wmoUnit:mm":
             ice = _mm_to_in(ice)
 
+        # A rolling 24h period may only overlap the daily handoff.
+        # Keep the known hazard as a floor without extending it past midnight.
         downburst_available = (
-            downburst_index is not None
-            and downburst_valid_date is not None
-            and local_date.isoformat() == downburst_valid_date
+            downburst_index is not None and local_date.isoformat() == downburst_valid_date
         )
+        full_coverage = downburst_available and (
+            end - dt.timedelta(microseconds=1)
+        ).astimezone(EASTERN).date() == local_date
         bucket_downburst = downburst_index if downburst_available else None
         bucket_spc = spc_category if downburst_available else None
 
@@ -725,7 +731,8 @@ def build_daily(
         )
         completeness = (
             "Complete"
-            if downburst_available and required_nws and rainfall_72_in is not None
+            if full_coverage and required_nws and rainfall_72_in is not None
+            and bucket_spc is not None and load_stress_level is not None
             else "Partial"
         )
 
@@ -744,7 +751,9 @@ def build_daily(
         if min_temp is not None:
             note_parts.append(f"Min temp {min_temp:.0f} F")
         if downburst_available:
-            note_parts.append(f"Downburst Index {bucket_downburst}")
+            note_parts.append(f"Downburst Index {bucket_downburst}" + (
+                "" if full_coverage else " applies only until midnight Eastern"
+            ))
         else:
             note_parts.append("Downburst not assessed for this planning period")
         if completeness == "Partial":
@@ -760,7 +769,9 @@ def build_daily(
                 "primary_hazard": hazard if level > 0 else "None",
                 "note": "; ".join(note_parts) + ".",
                 "data_status": completeness,
-                "downburst_status": "Available" if downburst_available else "Not Assessed",
+                "downburst_status": "Available" if full_coverage else "Not Assessed",
+                "downburst_coverage": ("Full" if full_coverage else
+                                       "Partial" if downburst_available else "None"),
                 "wind_gust_mph": None if gust is None else round(gust, 1),
                 "qpf_24_in": None if qpf_24 is None else round(qpf_24, 4),
                 "min_temp_f": None if min_temp is None else round(min_temp, 1),
@@ -883,38 +894,47 @@ def fetch_nws_alert(now: dt.datetime) -> dict[str, Any]:
     }
 
 
-def _choose_econet(repo_root: Path) -> dict[str, Any] | None:
-    candidates: list[dict[str, Any]] = []
-    for filename in ("morg-econet-0830.json", "morg-econet-1030.json"):
+def _choose_econet(repo_root: Path, now: dt.datetime) -> dict[str, Any] | None:
+    candidates = []
+    now = now.astimezone(dt.UTC)
+    for filename in (HOURLY, "morg-econet-0830.json", "morg-econet-1030.json"):
         value = _read_json(repo_root / "current" / filename)
-        if value is None:
+        if not value or (filename == HOURLY and not valid_hourly(value, now)):
             continue
-        generated = _parse_time(value.get("generated_at"))
-        if generated is None:
+        try:
+            generated = timestamp(value.get("generated_at"))
+            rain = value["rainfall"]["72h"]
+            amount = _finite_number(rain.get("total_inches"))
+            # A fresh soil sample cannot make an older rainfall record current.
+            observed = timestamp(rain.get("through_observation_time",
+                                          value["freshness"].get("latest_accepted_observation_time")))
+            if (not generated or generated > now or not observed or observed > generated
+                    or amount is None or amount < 0 or value.get("status") == "unavailable"
+                    or value.get("station", {}).get("id", "MORG") != "MORG"
+                    or value.get("quality_control", {}).get("flag_metadata_verified") is False
+                    or ("coverage_percent" in rain and not MIN_RAIN_COVERAGE_PCT <= rain["coverage_percent"] <= 100)):
+                continue
+            candidates.append(dict(value, _filename=filename, _generated=generated,
+                                   _observed=observed))
+        except (KeyError, AttributeError, TypeError):
             continue
-        value = dict(value)
-        value["_filename"] = filename
-        value["_generated"] = generated
-        candidates.append(value)
-    return max(candidates, key=lambda item: item["_generated"]) if candidates else None
+    return max(candidates, key=lambda item: (item["_observed"], item["_generated"]), default=None)
 
 
 def _econet_context(
     repo_root: Path,
     now: dt.datetime,
 ) -> tuple[float | None, dict[str, Any]]:
-    econet = _choose_econet(repo_root)
+    econet = _choose_econet(repo_root, now)
     if econet is None:
         return None, {
             "status": "Unavailable",
-            "notes": "No parseable current MORG ECONet snapshot was available.",
+            "notes": "No usable MORG rainfall record passed the observation and coverage checks.",
         }
 
     rainfall = econet.get("rainfall", {}).get("72h", {}).get("total_inches")
     rainfall_value = _finite_number(rainfall)
-    latest = _parse_time(
-        econet.get("freshness", {}).get("latest_accepted_observation_time")
-    )
+    latest = econet["_observed"]
     source_threshold_minutes = _finite_number(
         econet.get("freshness", {}).get("maximum_current_age_minutes")
     )
@@ -924,7 +944,7 @@ def _econet_context(
     status = "Available"
     age_hours = None
     if latest is not None:
-        age_hours = (now - latest).total_seconds() / 3600.0
+        age_hours = (now.astimezone(dt.UTC) - latest).total_seconds() / 3600.0
     if (
         latest is None
         or source_threshold_minutes is None
@@ -933,6 +953,8 @@ def _econet_context(
     ):
         status = "Stale"
 
+    if econet.get("status") == "stale":
+        status = "Stale"
     coverage = econet.get("rainfall", {}).get("72h", {}).get("coverage_percent")
     notes = (
         f"MORG ECONet source file {econet['_filename']}. "
@@ -953,7 +975,7 @@ def _econet_context(
         "notes": notes,
     }
     if latest is not None:
-        source["observation_time"] = latest.isoformat()
+        source["observation_time"] = latest.astimezone(EASTERN).isoformat()
     if threshold_minutes is not None:
         source["freshness_threshold_hours"] = threshold_minutes / 60.0
 
@@ -964,6 +986,10 @@ def _econet_context(
         raw = econet.get("soil_moisture", {}).get(depth, {})
         if not isinstance(raw, dict):
             raw = {}
+        sample = timestamp(raw.get("observation_time"))
+        if raw and (not sample or not 0 <= (now.astimezone(dt.UTC) - sample).total_seconds()
+                    <= threshold_minutes * 60):
+            source["status"] = "Stale"
         soil_context[depth] = {
             "status": raw.get("status"),
             "observation_time": raw.get("observation_time"),
@@ -995,6 +1021,8 @@ def _econet_context(
         ),
         "soil_moisture": soil_context,
     }
+    if source["status"] == "Stale":
+        source["notes"] += " Last known only. Excluded from current risk calculations."
     return rainfall_value, source
 
 
@@ -1154,7 +1182,10 @@ def _load_stress(
             "status": "Not Assessed",
             "notes": "Load Stress assessment file did not contain a valid Level 1-5 value.",
         }
-    assessed = _parse_time(value.get("assessed_at"))
+    assessed = timestamp(value.get("assessed_at"))
+    age = (now.astimezone(dt.UTC) - assessed).total_seconds() if assessed else None
+    review = ("Unknown assessment time" if age is None or age < 0 else
+              "Review due" if age >= 86400 else "Current")
     labels = {
         1: "Normal",
         2: "Awareness",
@@ -1170,8 +1201,13 @@ def _load_stress(
             f"{labels[level]}. Not inferred from weather."
         ),
     }
-    if assessed is not None:
-        source["observation_time"] = assessed.isoformat()
+    source["review_status"] = review
+    source["review_interval_hours"] = 24
+    if assessed is not None and age >= 0:
+        source["observation_time"] = assessed.astimezone(EASTERN).isoformat()
+        source["review_due_at"] = (assessed + dt.timedelta(hours=24)).isoformat()
+    if review != "Current":
+        source["notes"] += " Reaffirm the manual level. The prior value remains in effect pending review."
     return level, source
 
 
@@ -1270,6 +1306,10 @@ def build_snapshot(
 
     rainfall_72, econet_source = _econet_context(repo_root, now)
     sources["econet"] = econet_source
+    if econet_source["status"] != "Available":
+        if rainfall_72 is not None:
+            severe["last_known_rainfall_72_in"] = rainfall_72
+        rainfall_72 = None
     if rainfall_72 is not None:
         severe["rainfall_72_in"] = rainfall_72
     else:
@@ -1300,6 +1340,12 @@ def build_snapshot(
     if vegetation_assessment is not None:
         severe["vegetation_vulnerability"] = vegetation_assessment
 
+    # Vegetation screening above checks QC as of retrieval. Publish current
+    # health separately so stale samples cannot appear current downstream.
+    if econet_source["status"] == "Stale":
+        for soil in derived_econet.get("soil_moisture", {}).values():
+            if soil["status"] == "current":
+                soil["status"] = "stale"
     sources["hrrr"] = _hrrr_source(repo_root, now)
 
     downburst_index, spc_category, downburst_source, spc_source = _downburst_handoff(
@@ -1348,8 +1394,18 @@ def build_snapshot(
             load_level,
         )
 
+    for row in timeline + daily:
+        row["rainfall_72_freshness"] = econet_source["status"]
+        row["load_stress_review"] = load_source.get("review_status", "Not Assessed")
+        if econet_source["status"] == "Stale":
+            row["note"] = row["note"].replace("ECONet antecedent rainfall baseline is unavailable.", "").strip()
+            row["note"] += " MORG rainfall is stale and excluded."
+        elif rainfall_72 is None and "window_start" in row:
+            row["note"] += " MORG rainfall is unavailable."
     missing = sorted(set(missing))
     completeness = "Complete controlling inputs" if not missing else "Partial / Degraded"
+    if load_source.get("review_status") not in (None, "Current"):
+        completeness = ("Weather inputs available" if not missing else completeness) + " · Load Stress review due"
     notes = (
         "Automatically assembled controlled-pilot snapshot from the Morganton weather "
         "workflow. Defaults to REVIEWED and never self-designates OPERATIONAL. Daily "
@@ -1368,6 +1424,8 @@ def build_snapshot(
             "mode": "REVIEWED",
             "generated_at": now.isoformat(),
             "forecast_window": "72 hours",
+            "forecast_valid_through": timeline[-1]["interval_end"] if timeline else None,
+            "planning_valid_through": daily[-1]["window_end"] if daily else None,
             "confidence": f"Automated pilot snapshot — {completeness}",
             "notes": notes,
         },

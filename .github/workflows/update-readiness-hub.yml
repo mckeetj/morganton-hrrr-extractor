@@ -12,6 +12,7 @@ on:
       - "current/vegetation-vulnerability.json"
       - "current/load-stress.json"
       - "burke_hrrr/readiness_hub.py"
+      - "burke_hrrr/hub_econet.py"
       - "burke_hrrr/vegetation_context.py"
       - "burke_hrrr/preliminary_outlook.py"
       - "tests/test_readiness_hub.py"
@@ -19,6 +20,7 @@ on:
   pull_request:
     paths:
       - "burke_hrrr/readiness_hub.py"
+      - "burke_hrrr/hub_econet.py"
       - "burke_hrrr/vegetation_context.py"
       - "burke_hrrr/preliminary_outlook.py"
       - "tests/test_readiness_hub.py"
@@ -55,6 +57,12 @@ jobs:
 
       - name: Run readiness builder tests
         run: python -m unittest tests.test_readiness_hub
+
+      - name: Refresh derived MORG data once per UTC hour on main
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+        env:
+          NCSCO_CLOUDS_HASH: ${{ secrets.NCSCO_CLOUDS_HASH }}
+        run: python -m burke_hrrr.hub_econet
 
       - name: Build current Hub snapshot
         run: python -m burke_hrrr.readiness_hub --output current/operational-readiness-hub.json
@@ -103,6 +111,12 @@ jobs:
           if "timeline" in data:
               timeline = data["timeline"]
               assert len(timeline) == 16
+              assert data["meta"]["forecast_valid_through"] == timeline[-1]["interval_end"]
+              assert data["meta"]["planning_valid_through"] == data["daily"][-1]["window_end"]
+              if data["sources"]["econet"]["status"] != "Available":
+                  assert data["severe"].get("rainfall_72_in") is None
+                  assert all(t["rainfall_72_in"] is None and t["data_status"] == "Partial" for t in timeline)
+                  assert all(d["data_status"] == "Partial" for d in data["daily"])
               assert [row["forecast_hour"] for row in timeline] == [*range(0, 24, 3), *range(24, 72, 6)]
               for index, row in enumerate(timeline):
                   duration = 3 if row["forecast_hour"] < 24 else 6
@@ -139,6 +153,9 @@ jobs:
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add current/operational-readiness-hub.json
+          if [[ -f current/morg-econet-hourly.json ]]; then
+            git add current/morg-econet-hourly.json
+          fi
           if git diff --cached --quiet; then
             echo "No Hub snapshot change to commit"
           else
