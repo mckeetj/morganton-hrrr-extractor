@@ -953,7 +953,7 @@ def _econet_context(
     ):
         status = "Stale"
 
-    if econet.get("status") == "stale":
+    if econet.get("status") == "stale" and "through_observation_time" not in econet["rainfall"]["72h"]:
         status = "Stale"
     coverage = econet.get("rainfall", {}).get("72h", {}).get("coverage_percent")
     notes = (
@@ -981,6 +981,7 @@ def _econet_context(
 
     # Use permitted derived observations only; never republish the exact
     # current/absolute soil moisture readings from NCSCO CLOUDS.
+    stale_depths = []
     soil_context: dict[str, Any] = {}
     for depth in ("10cm", "20cm"):
         raw = econet.get("soil_moisture", {}).get(depth, {})
@@ -989,7 +990,7 @@ def _econet_context(
         sample = timestamp(raw.get("observation_time"))
         if raw and (not sample or not 0 <= (now.astimezone(dt.UTC) - sample).total_seconds()
                     <= threshold_minutes * 60):
-            source["status"] = "Stale"
+            stale_depths.append(depth)
         soil_context[depth] = {
             "status": raw.get("status"),
             "observation_time": raw.get("observation_time"),
@@ -1021,6 +1022,9 @@ def _econet_context(
         ),
         "soil_moisture": soil_context,
     }
+    if stale_depths:
+        source["stale_soil_depths"] = stale_depths
+        source["notes"] += " Stale soil observations at " + ", ".join(stale_depths) + "."
     if source["status"] == "Stale":
         source["notes"] += " Last known only. Excluded from current risk calculations."
     return rainfall_value, source
@@ -1325,13 +1329,17 @@ def build_snapshot(
     # Otherwise derive the conservative daily moisture screening result from
     # QC-accepted ECONet context. This does NOT alter the downburst score,
     # calculated tree-failure composite, forecast risk, or management posture.
+    # Rainfall and soil sensors can report on different minutes. Only the
+    # vegetation screen depends on both streams being within three hours.
+    stale_depths = econet_source.get("stale_soil_depths", [])
+    vegetation_input = dict(econet_source, status="Stale") if stale_depths else econet_source
     vegetation_assessment, vegetation_source = evaluated_vegetation_context(
-        repo_root, now, econet_source
+        repo_root, now, vegetation_input
     )
     if vegetation_assessment is None:
         manual_source = vegetation_source
         vegetation_assessment, vegetation_source = automated_vegetation_context(
-            now, econet_source
+            now, vegetation_input
         )
         if manual_source.get("status") == "Unavailable":
             vegetation_source["manual_handoff_status"] = "Rejected"
@@ -1342,10 +1350,10 @@ def build_snapshot(
 
     # Vegetation screening above checks QC as of retrieval. Publish current
     # health separately so stale samples cannot appear current downstream.
-    if econet_source["status"] == "Stale":
-        for soil in derived_econet.get("soil_moisture", {}).values():
-            if soil["status"] == "current":
-                soil["status"] = "stale"
+    for depth in stale_depths:
+        soil = derived_econet["soil_moisture"][depth]
+        if soil["status"] == "current":
+            soil["status"] = "stale"
     sources["hrrr"] = _hrrr_source(repo_root, now)
 
     downburst_index, spc_category, downburst_source, spc_source = _downburst_handoff(
@@ -1404,8 +1412,10 @@ def build_snapshot(
             row["note"] += " MORG rainfall is unavailable."
     missing = sorted(set(missing))
     completeness = "Complete controlling inputs" if not missing else "Partial / Degraded"
+    if stale_depths and rainfall_72 is not None:
+        completeness = ("Rainfall current" if not missing else completeness) + " · Soil observations stale"
     if load_source.get("review_status") not in (None, "Current"):
-        completeness = ("Weather inputs available" if not missing else completeness) + " · Load Stress review due"
+        completeness = ("Weather inputs available" if not missing and not stale_depths else completeness) + " · Load Stress review due"
     notes = (
         "Automatically assembled controlled-pilot snapshot from the Morganton weather "
         "workflow. Defaults to REVIEWED and never self-designates OPERATIONAL. Daily "
