@@ -12,6 +12,8 @@ on:
       - "current/vegetation-vulnerability.json"
       - "current/load-stress.json"
       - "burke_hrrr/readiness_hub.py"
+      - "burke_hrrr/hub_refresh.py"
+      - "tests/test_hub_refresh.py"
       - "burke_hrrr/hub_econet.py"
       - "burke_hrrr/vegetation_context.py"
       - "burke_hrrr/preliminary_outlook.py"
@@ -20,6 +22,8 @@ on:
   pull_request:
     paths:
       - "burke_hrrr/readiness_hub.py"
+      - "burke_hrrr/hub_refresh.py"
+      - "tests/test_hub_refresh.py"
       - "burke_hrrr/hub_econet.py"
       - "burke_hrrr/vegetation_context.py"
       - "burke_hrrr/preliminary_outlook.py"
@@ -42,21 +46,21 @@ jobs:
     timeout-minutes: 15
     steps:
       - name: Check out repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Refresh scheduled/manual main checkout
-        if: github.event_name != 'pull_request'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: |
           git fetch origin main
           git reset --hard origin/main
 
       - name: Set up Python
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
       - name: Run readiness builder tests
-        run: python -m unittest tests.test_readiness_hub
+        run: python -m unittest tests.test_readiness_hub tests.test_hub_refresh
 
       - name: Refresh derived MORG data once per UTC hour on main
         if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
@@ -64,91 +68,12 @@ jobs:
           NCSCO_CLOUDS_HASH: ${{ secrets.NCSCO_CLOUDS_HASH }}
         run: python -m burke_hrrr.hub_econet
 
-      - name: Build current Hub snapshot
-        run: python -m burke_hrrr.readiness_hub --output current/operational-readiness-hub.json
-
-      - name: Validate generated snapshot
-        run: |
-          python -m json.tool current/operational-readiness-hub.json > /dev/null
-          python - <<'PY'
-          import datetime as dt
-          import json
-          from pathlib import Path
-
-          path = Path("current/operational-readiness-hub.json")
-          data = json.loads(path.read_text(encoding="utf-8"))
-
-          assert data["meta"]["mode"] == "REVIEWED"
-          assert data["meta"]["forecast_window"] == "72 hours"
-          assert "severe" in data and isinstance(data["severe"], dict)
-          assert "winter" in data and isinstance(data["winter"], dict)
-          assert "sources" in data and isinstance(data["sources"], dict)
-          assert data["meta"]["mode"] != "OPERATIONAL"
-
-          if "load_stress_level" in data["winter"]:
-              assert data["winter"]["load_stress_level"] in (1, 2, 3, 4, 5)
-
-          if "downburst_index" in data["severe"]:
-              assert 0 <= data["severe"]["downburst_index"] <= 100
-
-          vegetation = data["severe"].get("vegetation_vulnerability")
-          vegetation_source = data["sources"].get("vegetation_vulnerability", {})
-          if vegetation is not None:
-              assert vegetation["status"] == "Provisional"
-              assert vegetation["classification"] in ("Normal", "Elevated", "High")
-              assert vegetation["confidence"] in ("Low", "Moderate")
-              assert vegetation["valid_date"] == data["meta"]["generated_at"][:10]
-              assert vegetation_source["status"] in ("Available", "Stale")
-              assert vegetation["affects_calculated_posture"] is False
-              assert vegetation["affects_meteorological_downburst_index"] is False
-              if vegetation.get("source_run") == "Automated MORG ECONet screen":
-                  assert vegetation["screening_only"] is True
-                  assert vegetation["methodology_version"] == "pilot-moisture-screen-v1"
-                  assert vegetation["soil_percentile_reference"] == "rolling_previous_7_days_not_climatology"
-          assert "current_value_m3m3" not in json.dumps(data["severe"])
-          assert "current_value_m3m3" not in json.dumps(data["sources"])
-
-          if "timeline" in data:
-              timeline = data["timeline"]
-              assert len(timeline) == 16
-              assert data["meta"]["forecast_valid_through"] == timeline[-1]["interval_end"]
-              assert data["meta"]["planning_valid_through"] == data["daily"][-1]["window_end"]
-              if data["sources"]["econet"]["status"] != "Available":
-                  assert data["severe"].get("rainfall_72_in") is None
-                  assert all(t["rainfall_72_in"] is None and t["data_status"] == "Partial" for t in timeline)
-                  assert all(d["data_status"] == "Partial" for d in data["daily"])
-              assert [row["forecast_hour"] for row in timeline] == [*range(0, 24, 3), *range(24, 72, 6)]
-              for index, row in enumerate(timeline):
-                  duration = 3 if row["forecast_hour"] < 24 else 6
-                  assert row["interval_hours"] == duration
-                  start = dt.datetime.fromisoformat(row["valid_time"]).astimezone(dt.UTC)
-                  end = dt.datetime.fromisoformat(row["interval_end"]).astimezone(dt.UTC)
-                  assert end - start == dt.timedelta(hours=duration)
-                  if index:
-                      assert row["valid_time"] == timeline[index - 1]["interval_end"]
-                  qpf = row["interval_qpf_in"]
-                  assert qpf is None or isinstance(qpf, (int, float)) and qpf >= 0
-                  assert qpf is not None or row["data_status"] == "Partial"
-              assert data["timeline"][0]["downburst_status"] in ("Available", "Not Assessed")
-              assert data["timeline"][-1]["data_status"] in ("Complete", "Partial")
-
-          if "daily" in data:
-              assert len(data["daily"]) == 7
-              assert all(0 <= row["overall_level"] <= 4 for row in data["daily"])
-              assert all(row["data_status"] in ("Complete", "Partial") for row in data["daily"])
-
-          print(json.dumps({
-              "mode": data["meta"]["mode"],
-              "confidence": data["meta"]["confidence"],
-              "severe": data["severe"],
-              "winter": data["winter"],
-              "timeline": data.get("timeline", []),
-              "daily": data.get("daily", []),
-          }, indent=2, sort_keys=True))
-          PY
+      - name: Retrieve, validate and stage the Hub snapshot
+        timeout-minutes: 10
+        run: python -m burke_hrrr.hub_refresh
 
       - name: Commit current snapshot
-        if: github.event_name != 'pull_request'
+        if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -161,15 +86,20 @@ jobs:
           else
             git commit -m "Update Operational Readiness Hub snapshot [skip ci]"
             for attempt in 1 2 3; do
-              git pull --rebase origin main
-              if git push origin HEAD:main; then
+              if git fetch origin main && git rebase origin/main && git push origin HEAD:main; then
+                echo "- Hub publication confirmed on attempt ${attempt}/3 at commit $(git rev-parse --short HEAD)." >> "$GITHUB_STEP_SUMMARY"
                 break
+              fi
+              if [[ -d .git/rebase-merge || -d .git/rebase-apply ]]; then
+                git rebase --abort
+                echo "::error::Publication conflict. Retained remote files and stopped."
+                exit 1
               fi
               if [[ "${attempt}" == "3" ]]; then
                 echo "::error::Hub snapshot push failed after 3 attempts"
                 exit 1
               fi
-              echo "Push raced another main commit; retrying after refresh"
-              sleep 2
+              echo "::warning::Publication attempt ${attempt}/3 failed. Fetching main before retry."
+              sleep $((attempt * 5))
             done
           fi

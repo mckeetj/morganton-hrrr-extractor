@@ -782,14 +782,23 @@ def build_daily(
     return results
 
 
+def _source_call(stage, function, *args):
+    """Attach a fixed diagnostic tag without recording request URLs or bodies."""
+    try:
+        return function(*args)
+    except Exception as exc:
+        exc.hub_stage = stage
+        raise
+
+
 def fetch_nws_weather(now: dt.datetime) -> dict[str, Any]:
-    point = _fetch_json(NWS_POINT_URL)
+    point = _source_call("NWS point", _fetch_json, NWS_POINT_URL)
     grid_url = point.get("properties", {}).get("forecastGridData")
     if not isinstance(grid_url, str):
         raise ValueError("NWS point metadata did not provide forecastGridData")
-    grid = _fetch_json(grid_url)
-    dwml = _fetch_text(NWS_DWML_URL)
-    qpf = source_aligned_qpf_24(dwml, now)
+    grid = _source_call("NWS grid", _fetch_json, grid_url)
+    dwml = _source_call("NWS digital forecast", _fetch_text, NWS_DWML_URL)
+    qpf = _source_call("NWS hourly precipitation", source_aligned_qpf_24, dwml, now)
 
     qpf_start = qpf["window_start"]
     qpf_end = qpf["window_end"]
@@ -840,16 +849,20 @@ def fetch_nws_weather(now: dt.datetime) -> dict[str, Any]:
 def fetch_nws_alert(now: dt.datetime) -> dict[str, Any]:
     data = _fetch_json(NWS_ALERT_URL)
     candidates: list[dict[str, Any]] = []
-    for feature in data.get("features", []):
+    if not isinstance(data, dict) or not isinstance(data.get("features"), list):
+        raise ValueError("Missing NWS alert collection")
+    for feature in data["features"]:
         properties = feature.get("properties", {})
         event = properties.get("event")
-        if not isinstance(event, str):
+        if not isinstance(event, str) or not event.strip():
+            raise ValueError("Missing NWS event name")
+        if properties.get("status", "Actual") != "Actual" or properties.get("messageType") == "Cancel":
             continue
         expires = _parse_time(properties.get("expires"))
         ends = _parse_time(properties.get("ends"))
         effective = _parse_time(properties.get("effective"))
         onset = _parse_time(properties.get("onset"))
-        end = ends or expires
+        end = min((t for t in (ends, expires) if t), default=None)
         # alerts/active represents currently issued products. Preserve an
         # issued watch even when its hazard onset is later today/tomorrow; the
         # Hub needs to display that watch before the effective period begins.
@@ -880,6 +893,8 @@ def fetch_nws_alert(now: dt.datetime) -> dict[str, Any]:
         or _parse_time(chosen.get("effective"))
         or _parse_time(chosen.get("onset"))
     )
+    expiration = min((stamp for stamp in (_parse_time(chosen.get("expires")),
+                                          _parse_time(chosen.get("ends"))) if stamp), default=None)
     area = chosen.get("areaDesc")
     headline = chosen.get("headline")
     notes_parts = [f"Active NWS alert selected for Hub display: {event}."]
@@ -890,6 +905,8 @@ def fetch_nws_alert(now: dt.datetime) -> dict[str, Any]:
     return {
         "event": event,
         "source_time": source_time,
+        "expires": expiration,
+        "display": (headline or event)[:240],
         "notes": " ".join(notes_parts),
     }
 
@@ -1218,6 +1235,9 @@ def _load_stress(
 def build_snapshot(
     repo_root: Path,
     now: dt.datetime | None = None,
+    *,
+    weather_loader=None,
+    alert_loader=None,
 ) -> dict[str, Any]:
     now = now or dt.datetime.now(dt.UTC)
     if now.tzinfo is None:
@@ -1233,7 +1253,7 @@ def build_snapshot(
     daily: list[dict[str, Any]] = []
 
     try:
-        nws = fetch_nws_weather(now)
+        nws = (weather_loader or fetch_nws_weather)(now)
         if nws["wind_gust_mph"] is not None:
             severe["wind_gust_mph"] = round(nws["wind_gust_mph"], 1)
         else:
@@ -1286,12 +1306,22 @@ def build_snapshot(
         sources["nws_nbm"] = {
             "status": "Unavailable",
             "retrieved_at": now.isoformat(),
-            "notes": f"NWS Digital Forecast / grid retrieval failed: {exc}",
+            "notes": f"NWS Digital Forecast / grid retrieval failed ({type(exc).__name__})",
         }
 
     try:
-        alert = fetch_nws_alert(now)
+        alert = (alert_loader or fetch_nws_alert)(now)
         severe["nws_alert"] = alert["event"]
+        # The point feed is display evidence only. Never synthesize a utility
+        # service-area verification flag or infer a type from a headline.
+        if alert["event"] != "None":
+            severe["nws_alert_display"] = alert.get("display") or alert["event"][:240]
+            if alert["event"] in {"Severe Thunderstorm Watch", "Severe Thunderstorm Warning",
+                                  "Tornado Watch", "Tornado Warning"}:
+                severe["nws_alert_type"] = alert["event"]
+                severe["nws_alert_active"] = True
+            if alert.get("expires"):
+                severe["nws_alert_valid_until"] = alert["expires"].isoformat()
         alert_source: dict[str, Any] = {
             "status": "Available",
             "retrieved_at": now.isoformat(),
@@ -1304,7 +1334,7 @@ def build_snapshot(
         sources["nws_alerts"] = {
             "status": "Unavailable",
             "retrieved_at": now.isoformat(),
-            "notes": f"NWS alert retrieval failed; alert applicability unknown: {exc}",
+            "notes": f"NWS alert retrieval failed; alert applicability unknown ({type(exc).__name__})",
         }
         missing.append("severe.nws_alert_applicability")
 
