@@ -64,7 +64,7 @@ class ReadinessHubTests(unittest.TestCase):
             del legacy_source["freshness"]["maximum_current_age_minutes"]
             econet_path.write_text(json.dumps(legacy_source), encoding="utf-8")
             _, source = _econet_context(
-                root, dt.datetime.fromisoformat("2026-10-12T10:00:00-04:00")
+                root, dt.datetime.fromisoformat("2026-10-12T10:10:00-04:00")
             )
             self.assertEqual(source["status"], "Stale")
 
@@ -266,7 +266,8 @@ class ReadinessHubTests(unittest.TestCase):
             econet["rainfall"]["72h"]["coverage_percent"] = 83
             no_coverage, source_cov, _ = check_at("2026-10-20T09:18:00-04:00")
             self.assertIsNone(no_coverage)
-            self.assertIn("coverage", source_cov["notes"])
+            self.assertEqual(source_cov["status"], "Unavailable")
+            self.assertIn("coverage", _econet_context(root, dt.datetime.fromisoformat("2026-10-20T09:18:00-04:00"))[1]["notes"])
 
     def test_morning_preliminary_outlook_preserves_partial_risk(self) -> None:
         now = dt.datetime.fromisoformat("2026-10-15T08:17:31-04:00")
@@ -586,7 +587,8 @@ class ReadinessHubTests(unittest.TestCase):
         )
         self.assertEqual(len(daily), 7)
         self.assertEqual(daily[0]["label"], "Today")
-        self.assertEqual(daily[0]["downburst_status"], "Available")
+        self.assertEqual(daily[0]["downburst_status"], "Not Assessed")
+        self.assertEqual(daily[0]["downburst_coverage"], "Partial")
         self.assertEqual(daily[1]["downburst_status"], "Not Assessed")
         self.assertEqual(daily[1]["data_status"], "Partial")
         self.assertIn("planning floor only", daily[1]["note"])
@@ -642,8 +644,8 @@ class ReadinessHubTests(unittest.TestCase):
                     self.assertEqual(daily[0]["window_end"], next_start)
                     self.assertEqual(daily[1]["window_start"], next_start)
                     self.assertEqual([d["overall_level"] for d in daily], [1, 1, 2, 3, 4, 1, 1])
-                    self.assertEqual(daily[0]["downburst_status"], "Available")
-                    self.assertEqual(daily[0]["data_status"], "Complete")
+                    self.assertEqual(daily[0]["downburst_coverage"], "Partial")
+                    self.assertEqual(daily[0]["data_status"], "Partial")
                     for index, row in enumerate(daily):
                         start = dt.datetime.fromisoformat(row["window_start"])
                         end = dt.datetime.fromisoformat(row["window_end"])
@@ -799,6 +801,137 @@ class ReadinessHubTests(unittest.TestCase):
                 self.assertEqual(snapshot["severe"]["qpf_24_in"], 0.3)
                 self.assertEqual(snapshot["sources"]["nws_nbm"]["status"], "Available")
                 self.assertEqual(snapshot["sources"]["downburst_workflow"]["status"], "Unavailable")
+
+    def test_full_day_and_cross_midnight_coverage(self):
+        for hour, expected in ((0, "Complete"), (1, "Partial"), (17, "Partial")):
+            base = dt.datetime(2026, 12, 19, hour, tzinfo=EASTERN)
+            nws = self._dst_outlook_fixture(base)
+            day = build_daily(nws, base, 0, 98, "High", "2026-12-19", 1)[0]
+            self.assertEqual(day["data_status"], expected)
+            self.assertEqual(day["overall_level"], 4)
+            self.assertEqual(day["downburst_coverage"], "Partial" if hour else "Full")
+            for spc, load in ((None, 1), ("High", None)):
+                row = build_daily(nws, base, 0, 98, spc, "2026-12-19", load)[0]
+                self.assertEqual(row["data_status"], "Partial")
+
+    def test_manual_review_due_preserves_authorized_level(self):
+        now = dt.datetime(2026, 12, 19, 17, tzinfo=EASTERN)
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "current").mkdir()
+            for hours, review in ((23, "Current"), (24, "Review due"), (1700, "Review due"),
+                                  (-1, "Unknown assessment time"), (None, "Unknown assessment time")):
+                stamp = (now - dt.timedelta(hours=hours)).isoformat() if hours else "invalid"
+                (root / "current/load-stress.json").write_text(json.dumps(
+                    {"level": 4, "assessed_at": stamp}))
+                level, source = _load_stress(root, now)
+                self.assertEqual(level, 4)
+                self.assertEqual(source["review_status"], review)
+
+    @staticmethod
+    def _morg(now):
+        stamp = (now - dt.timedelta(hours=1)).isoformat()
+        return {
+            "station": {"id": "MORG"}, "generated_at": now.isoformat(),
+            "schema_version": 1, "status": "current",
+            "quality_control": {"flag_metadata_verified": True},
+            "freshness": {"within_limit": True, "maximum_current_age_minutes": 180,
+                          "latest_accepted_observation_time": stamp},
+            "rainfall": {k: {"through_observation_time": stamp, "total_inches": 1.5,
+                             "coverage_percent": 98} for k in ("24h", "72h", "168h")},
+            "soil_moisture": {k: {"status": "current", "qc_score": 0, "qc_status": "good",
+                                  "seven_day_percentile": 30, "change_24h_m3m3": 0,
+                                  "observation_time": stamp, "current_value_published": False}
+                              for k in ("10cm", "20cm")},
+        }
+
+    def test_hourly_reuse_qc_and_failure_retention(self):
+        from burke_hrrr.hub_econet import refresh, HOURLY
+        now = dt.datetime(2026, 12, 19, 17, 17, tzinfo=EASTERN)
+        later = now + dt.timedelta(hours=1)
+        with tempfile.TemporaryDirectory() as tmp, patch("burke_hrrr.hub_econet.econet.run") as run:
+            root = Path(tmp)
+            (root / "current").mkdir()
+            path = root / "current" / HOURLY
+            run.return_value = self._morg(now)
+            self.assertEqual(refresh(root, now), "refreshed")
+            self.assertIn("already", refresh(root, now + dt.timedelta(minutes=30)))
+            self.assertEqual(run.call_count, 1)
+            good = path.read_bytes()
+            run.return_value = self._morg(later)
+            run.return_value["soil_moisture"]["10cm"]["qc_score"] = 2
+            self.assertIn("rejected", refresh(root, later))
+            run.return_value = self._morg(later)
+            run.return_value["soil_moisture"]["20cm"]["current_value_m3m3"] = 42
+            self.assertIn("rejected", refresh(root, later))
+            run.return_value = self._morg(later)
+            run.return_value["rainfall"]["72h"]["through_observation_time"] = None
+            self.assertIn("rejected", refresh(root, later))
+            run.side_effect = RuntimeError("private request")
+            self.assertEqual(refresh(root, later), "retrieval failed (RuntimeError)")
+            self.assertEqual(path.read_bytes(), good)
+            run.side_effect = None
+            run.return_value = self._morg(later)
+            self.assertEqual(refresh(root, later), "refreshed")
+            self.assertNotEqual(path.read_bytes(), good)
+
+    def test_hourly_fallback_prefers_observation_over_generation(self):
+        from burke_hrrr.hub_econet import HOURLY
+        now = dt.datetime(2026, 12, 19, 11, 17, tzinfo=EASTERN)
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / "current").mkdir()
+            old = self._morg(now - dt.timedelta(hours=1))
+            old["generated_at"] = now.isoformat()
+            (root / "current/morg-econet-1030.json").write_text(json.dumps(old))
+            path = root / "current" / HOURLY
+            path.write_text(json.dumps(self._morg(now)))
+            self.assertIn(HOURLY, _econet_context(root, now)[1]["notes"])
+            path.write_text("invalid")
+            self.assertIn("1030", _econet_context(root, now)[1]["notes"])
+
+    def test_snapshot_fresh_stale_and_missing_morg(self):
+        from burke_hrrr.hub_econet import HOURLY
+        base = dt.datetime(2026, 12, 19, 17, tzinfo=EASTERN)
+        nws = self._dst_outlook_fixture(base)
+        nws.update(qpf_24_in=0.3, wind_gust_mph=20, min_temp_f=22, snowfall_in=0,
+                   ice_accretion_in=0, source_update_time=base)
+        with tempfile.TemporaryDirectory() as tmp, \
+             patch("burke_hrrr.readiness_hub.fetch_nws_weather", return_value=nws), \
+             patch("burke_hrrr.readiness_hub.fetch_nws_alert", return_value={
+                 "event": "None", "source_time": None, "notes": "Test alerts"}), \
+             patch("burke_hrrr.readiness_hub._downburst_handoff", return_value=(
+                 5, "General", {"status": "Available"}, {"status": "Available"})):
+            root = Path(tmp)
+            folder = root / "current"
+            folder.mkdir()
+            (folder / "downburst-outlook.json").write_text('{"valid_date":"2026-12-19"}')
+            (folder / "load-stress.json").write_text(json.dumps(
+                {"level": 1, "assessed_at": base.isoformat()}))
+            for hours, status in ((2, "Available"), (3, "Stale"), (None, "Unavailable")):
+                path = folder / HOURLY
+                if hours:
+                    path.write_text(json.dumps(self._morg(base - dt.timedelta(hours=hours))))
+                else:
+                    path.unlink()
+                snap = build_snapshot(root, base)
+                self.assertEqual(snap["sources"]["econet"]["status"], status)
+                self.assertEqual(snap["meta"]["forecast_valid_through"], snap["timeline"][-1]["interval_end"])
+                self.assertEqual(snap["meta"]["planning_valid_through"], snap["daily"][-1]["window_end"])
+                if status == "Available":
+                    self.assertEqual(snap["timeline"][0]["data_status"], "Complete")
+                    self.assertEqual(snap["severe"]["rainfall_72_in"], 1.5)
+                else:
+                    self.assertIn("Degraded", snap["meta"]["confidence"])
+                    self.assertNotIn("rainfall_72_in", snap["severe"])
+                    for row in snap["timeline"] + snap["daily"]:
+                        self.assertEqual(row["data_status"], "Partial")
+                        self.assertIsNone(row.get("rainfall_72_in"))
+                        self.assertNotIn("rainfall_72_status", row)
+                    if status == "Stale":
+                        self.assertEqual(snap["severe"]["last_known_rainfall_72_in"], 1.5)
+                        self.assertEqual(snap["severe"]["soil_moisture_context"]["10cm"]["status"], "stale")
+                        self.assertEqual(snap["sources"]["vegetation_vulnerability"]["status"], "Stale")
 
     def test_load_stress_level_one_is_normal_manual_input(self) -> None:
         with tempfile.TemporaryDirectory() as tmp:
