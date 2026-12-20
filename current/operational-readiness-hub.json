@@ -16,8 +16,8 @@
       "rainfall_72_freshness": "Available",
       "snowfall_in": 0.0,
       "wind_gust_mph": 9.2,
-      "window_end": "2026-12-20T20:00:00-05:00",
-      "window_start": "2026-12-19T20:00:00-05:00"
+      "window_end": "2026-12-20T21:00:00-05:00",
+      "window_start": "2026-12-19T21:00:00-05:00"
     },
     {
       "data_status": "Partial",
@@ -35,8 +35,8 @@
       "rainfall_72_freshness": "Available",
       "snowfall_in": 0.0,
       "wind_gust_mph": 4.6,
-      "window_end": "2026-12-21T20:00:00-05:00",
-      "window_start": "2026-12-20T20:00:00-05:00"
+      "window_end": "2026-12-21T21:00:00-05:00",
+      "window_start": "2026-12-20T21:00:00-05:00"
     },
     {
       "data_status": "Partial",
@@ -47,15 +47,15 @@
       "label": "Mon",
       "load_stress_review": "Review due",
       "min_temp_f": 33.0,
-      "note": "Max gust 7 mph; 24h QPF 0.02 in; Min temp 33 F; Downburst not assessed for this planning period; planning floor only.",
+      "note": "Max gust 7 mph; 24h QPF 0.04 in; Min temp 33 F; Downburst not assessed for this planning period; planning floor only.",
       "overall_level": 0,
       "primary_hazard": "None",
-      "qpf_24_in": 0.02,
+      "qpf_24_in": 0.04,
       "rainfall_72_freshness": "Available",
       "snowfall_in": 0.0,
       "wind_gust_mph": 6.9,
-      "window_end": "2026-12-22T20:00:00-05:00",
-      "window_start": "2026-12-21T20:00:00-05:00"
+      "window_end": "2026-12-22T21:00:00-05:00",
+      "window_start": "2026-12-21T21:00:00-05:00"
     },
     {
       "data_status": "Partial",
@@ -66,15 +66,15 @@
       "label": "Tue",
       "load_stress_review": "Review due",
       "min_temp_f": 43.0,
-      "note": "Max gust 6 mph; 24h QPF 2.01 in; Min temp 43 F; Downburst not assessed for this planning period; planning floor only.",
+      "note": "Max gust 6 mph; 24h QPF 2.11 in; Min temp 43 F; Downburst not assessed for this planning period; planning floor only.",
       "overall_level": 1,
       "primary_hazard": "Forecast QPF \u2014 direct contribution",
-      "qpf_24_in": 2.0104,
+      "qpf_24_in": 2.1104,
       "rainfall_72_freshness": "Available",
       "snowfall_in": 0.0,
       "wind_gust_mph": 5.8,
-      "window_end": "2026-12-23T20:00:00-05:00",
-      "window_start": "2026-12-22T20:00:00-05:00"
+      "window_end": "2026-12-23T21:00:00-05:00",
+      "window_start": "2026-12-22T21:00:00-05:00"
     },
     {
       "data_status": "Partial",
@@ -84,16 +84,16 @@
       "ice_accretion_in": 0.0,
       "label": "Wed",
       "load_stress_review": "Review due",
-      "min_temp_f": 48.0,
-      "note": "Max gust 12 mph; 24h QPF 0.97 in; Min temp 48 F; Downburst not assessed for this planning period; planning floor only.",
+      "min_temp_f": 46.0,
+      "note": "Max gust 13 mph; 24h QPF 0.85 in; Min temp 46 F; Downburst not assessed for this planning period; planning floor only.",
       "overall_level": 1,
       "primary_hazard": "Forecast QPF \u2014 direct contribution",
-      "qpf_24_in": 0.9667,
+      "qpf_24_in": 0.8534,
       "rainfall_72_freshness": "Available",
       "snowfall_in": 0.0,
-      "wind_gust_mph": 11.5,
-      "window_end": "2026-12-24T20:00:00-05:00",
-      "window_start": "2026-12-23T20:00:00-05:00"
+      "wind_gust_mph": 12.7,
+      "window_end": "2026-12-24T21:00:00-05:00",
+      "window_start": "2026-12-23T21:00:00-05:00"
     },
     {
       "data_status": "Partial",
@@ -107,12 +107,12 @@
       "note": "Max gust 18 mph; 24h QPF 0.04 in; Min temp 27 F; Downburst not assessed for this planning period; planning floor only.",
       "overall_level": 0,
       "primary_hazard": "None",
-      "qpf_24_in": 0.0437,
+      "qpf_24_in": 0.037,
       "rainfall_72_freshness": "Available",
       "snowfall_in": 0.0,
       "wind_gust_mph": 18.4,
-      "window_end": "2026-12-25T20:00:00-05:00",
-      "window_start": "2026-12-24T20:00:00-05:00"
+      "window_end": "2026-12-25T21:00:00-05:00",
+      "window_start": "2026-12-24T21:00:00-05:00"
     },
     {
       "data_status": "Partial",
@@ -130,18 +130,18 @@
       "rainfall_72_freshness": "Available",
       "snowfall_in": 0.0,
       "wind_gust_mph": 5.8,
-      "window_end": "2026-12-26T20:00:00-05:00",
-      "window_start": "2026-12-25T20:00:00-05:00"
+      "window_end": "2026-12-26T21:00:00-05:00",
+      "window_start": "2026-12-25T21:00:00-05:00"
     }
   ],
   "meta": {
     "confidence": "Automated pilot snapshot \u2014 Weather inputs available \u00b7 Load Stress review due",
-    "forecast_valid_through": "2026-12-22T20:00:00-05:00",
+    "forecast_valid_through": "2026-12-22T21:00:00-05:00",
     "forecast_window": "72 hours",
-    "generated_at": "2026-12-19T20:47:46.123694-05:00",
+    "generated_at": "2026-12-19T21:17:46.808742-05:00",
     "mode": "REVIEWED",
     "notes": "Automatically assembled controlled-pilot snapshot from the Morganton weather workflow. Defaults to REVIEWED and never self-designates OPERATIONAL. Daily Downburst Model supplies the reviewed Downburst Index/SPC handoff; NWS Digital Forecast/grid data supply wind, QPF, temperature, snow and ice; MORG ECONet supplies antecedent rainfall and permitted derived soil context; a QC-validated automated vegetation-moisture screening result (or separately validated, same-day qualitative briefing when supplied) is kept separate from calculated forecast risk; Load Stress remains manual.",
-    "planning_valid_through": "2026-12-26T20:00:00-05:00"
+    "planning_valid_through": "2026-12-26T21:00:00-05:00"
   },
   "preliminary_outlook": null,
   "severe": {
@@ -191,7 +191,7 @@
     "downburst_workflow": {
       "notes": "Deterministic Downburst Model v1.0 handoff from 11:00 AM Model Refresh; verdict=LOW; index=5; confidence=Moderate. Deterministic v1.0: SPC 5 + NWS thunder 0 + HRRR 0 = 5; SPC wind probability 0%.",
       "observation_time": "2026-12-19T11:05:14.221909-05:00",
-      "retrieved_at": "2026-12-19T20:47:46.123694-05:00",
+      "retrieved_at": "2026-12-19T21:17:46.808742-05:00",
       "status": "Available"
     },
     "econet": {
@@ -238,7 +238,7 @@
     "load_stress": {
       "notes": "Morganton Electric manual Load Stress assessment: Level 1 \u2014 Normal. Not inferred from weather. Reaffirm the manual level. The prior value remains in effect pending review.",
       "observation_time": "2026-10-09T16:39:35-04:00",
-      "retrieved_at": "2026-12-19T20:47:46.123694-05:00",
+      "retrieved_at": "2026-12-19T21:17:46.808742-05:00",
       "review_due_at": "2026-10-10T20:39:35+00:00",
       "review_interval_hours": 24,
       "review_status": "Review due",
@@ -246,19 +246,19 @@
     },
     "nws_alerts": {
       "notes": "No active NWS alert returned for the Morganton point.",
-      "retrieved_at": "2026-12-19T20:47:45.930876-05:00",
+      "retrieved_at": "2026-12-19T21:17:46.586262-05:00",
       "status": "Available"
     },
     "nws_nbm": {
-      "notes": "Schema source bucket retained for backward compatibility. Actual source is NWS Digital Forecast / NDFD and api.weather.gov grid data for Morganton. Source-aligned 24-hour QPF window 2026-12-19T20:00:00-05:00 through 2026-12-20T20:00:00-05:00, 24 consecutive NWS one-hour QPF slots, no minute-level prorating. Wind gust uses the maximum NWS grid windGust overlapping the same 24-hour window. Minimum temperature uses NWS hourly grid temperature through 72 hours. Snow and ice use NWS grid accumulation intervals conservatively; non-zero partial boundary intervals are unavailable rather than prorated. The 72-hour timeline uses eight 3-hour intervals followed by eight 6-hour intervals. Interval QPF sums consecutive NWS hourly slots; next-24-hour QPF is retained separately for tree-moisture vulnerability.",
+      "notes": "Schema source bucket retained for backward compatibility. Actual source is NWS Digital Forecast / NDFD and api.weather.gov grid data for Morganton. Source-aligned 24-hour QPF window 2026-12-19T21:00:00-05:00 through 2026-12-20T21:00:00-05:00, 24 consecutive NWS one-hour QPF slots, no minute-level prorating. Wind gust uses the maximum NWS grid windGust overlapping the same 24-hour window. Minimum temperature uses NWS hourly grid temperature through 72 hours. Snow and ice use NWS grid accumulation intervals conservatively; non-zero partial boundary intervals are unavailable rather than prorated. The 72-hour timeline uses eight 3-hour intervals followed by eight 6-hour intervals. Interval QPF sums consecutive NWS hourly slots; next-24-hour QPF is retained separately for tree-moisture vulnerability.",
       "observation_time": "2026-12-19T23:23:20+00:00",
-      "retrieved_at": "2026-12-19T20:47:44.672937-05:00",
+      "retrieved_at": "2026-12-19T21:17:45.388769-05:00",
       "status": "Available",
-      "valid_time": "2026-12-19T20:00:00-05:00"
+      "valid_time": "2026-12-19T21:00:00-05:00"
     },
     "spc": {
       "notes": "SPC category carried by the Deterministic Downburst Model v1.0 handoff: General. Exact SPC issue time was not established.",
-      "retrieved_at": "2026-12-19T20:47:46.123694-05:00",
+      "retrieved_at": "2026-12-19T21:17:46.808742-05:00",
       "status": "Available"
     },
     "vegetation_vulnerability": {
@@ -276,10 +276,10 @@
       "downburst_status": "Available",
       "forecast_hour": 0,
       "ice_accretion_in": 0.0,
-      "interval_end": "2026-12-19T23:00:00-05:00",
+      "interval_end": "2026-12-20T00:00:00-05:00",
       "interval_hours": 3,
       "interval_qpf_in": 0.0,
-      "label": "Today 8 PM",
+      "label": "Today 9 PM",
       "load_stress_level": 1,
       "load_stress_review": "Review due",
       "load_stress_status": "Manual",
@@ -292,8 +292,8 @@
       "snowfall_in": 0.0,
       "spc_category": "General",
       "spc_status": "Available",
-      "valid_time": "2026-12-19T20:00:00-05:00",
-      "wind_gust_mph": 3.5
+      "valid_time": "2026-12-19T21:00:00-05:00",
+      "wind_gust_mph": 2.3
     },
     {
       "data_status": "Partial",
@@ -301,10 +301,10 @@
       "downburst_status": "Not Assessed",
       "forecast_hour": 3,
       "ice_accretion_in": 0.0,
-      "interval_end": "2026-12-20T02:00:00-05:00",
+      "interval_end": "2026-12-20T03:00:00-05:00",
       "interval_hours": 3,
       "interval_qpf_in": 0.0,
-      "label": "Today 11 PM",
+      "label": "Tomorrow 12 AM",
       "load_stress_level": 1,
       "load_stress_review": "Review due",
       "load_stress_status": "Manual",
@@ -317,7 +317,7 @@
       "snowfall_in": 0.0,
       "spc_category": null,
       "spc_status": "Not Assessed",
-      "valid_time": "2026-12-19T23:00:00-05:00",
+      "valid_time": "2026-12-20T00:00:00-05:00",
       "wind_gust_mph": 1.2
     },
     {
@@ -326,10 +326,10 @@
       "downburst_status": "Not Assessed",
       "forecast_hour": 6,
       "ice_accretion_in": 0.0,
-      "interval_end": "2026-12-20T05:00:00-05:00",
+      "interval_end": "2026-12-20T06:00:00-05:00",
       "interval_hours": 3,
       "interval_qpf_in": 0.0,
-      "label": "Tomorrow 2 AM",
+      "label": "Tomorrow 3 AM",
       "load_stress_level": 1,
       "load_stress_review": "Review due",
       "load_stress_status": "Manual",
@@ -342,7 +342,7 @@
       "snowfall_in": 0.0,
       "spc_category": null,
       "spc_status": "Not Assessed",
-      "valid_time": "2026-12-20T02:00:00-05:00",
+      "valid_time": "2026-12-20T03:00:00-05:00",
       "wind_gust_mph": 1.2
     },
     {
@@ -351,14 +351,14 @@
       "downburst_status": "Not Assessed",
       "forecast_hour": 9,
       "ice_accretion_in": 0.0,
-      "interval_end": "2026-12-20T08:00:00-05:00",
+      "interval_end": "2026-12-20T09:00:00-05:00",
       "interval_hours": 3,
       "interval_qpf_in": 0.0,
-      "label": "Tomorrow 5 AM",
+      "label": "Tomorrow 6 AM",
       "load_stress_level": 1,
       "load_stress_review": "Review due",
       "load_stress_status": "Manual",
-      "min_temp_f": 22.0,
+      "min_temp_f": 23.0,
       "note": "Downburst is not assessed for the full forecast interval beyond the current Daily Downburst Model valid date.",
       "qpf_24_in": 0.0,
       "rainfall_72_freshness": "Available",
@@ -367,7 +367,7 @@
       "snowfall_in": 0.0,
       "spc_category": null,
       "spc_status": "Not Assessed",
-      "valid_time": "2026-12-20T05:00:00-05:00",
+      "valid_time": "2026-12-20T06:00:00-05:00",
       "wind_gust_mph": 1.2
     },
     {
@@ -376,14 +376,14 @@
       "downburst_status": "Not Assessed",
       "forecast_hour": 12,
       "ice_accretion_in": 0.0,
-      "interval_end": "2026-12-20T11:00:00-05:00",
+      "interval_end": "2026-12-20T12:00:00-05:00",
       "interval_hours": 3,
       "interval_qpf_in": 0.0,
-      "label": "Tomorrow 8 AM",
+      "label": "Tomorrow 9 AM",
       "load_stress_level": 1,
       "load_stress_review": "Review due",
       "load_stress_status": "Manual",
-      "min_temp_f": 24.0,
+      "min_temp_f": 29.0,
       "note": "Downburst is not assessed for the full forecast interval beyond the current Daily Downburst Model valid date.",
       "qpf_24_in": 0.0,
       "rainfall_72_freshness": "Available",
@@ -392,8 +392,8 @@
       "snowfall_in": 0.0,
       "spc_category": null,
       "spc_status": "Not Assessed",
-      "valid_time": "2026-12-20T08:00:00-05:00",
-      "wind_gust_mph": 2.3
+      "valid_time": "2026-12-20T09:00:00-05:00",
+      "wind_gust_mph": 4.6
     },
     {
       "data_status": "Partial",
@@ -401,10 +401,10 @@
       "downburst_status": "Not Assessed",
       "forecast_hour": 15,
       "ice_accretion_in": 0.0,
-      "interval_end": "2026-12-20T14:00:00-05:00",
+      "interval_end": "2026-12-20T15:00:00-05:00",
       "interval_hours": 3,
       "interval_qpf_in": 0.0,
-      "label": "Tomorrow 11 AM",
+      "label": "Tomorrow 12 PM",
       "load_stress_level": 1,
       "load_stress_review": "Review due",
       "load_stress_status": "Manual",
@@ -417,8 +417,8 @@
       "snowfall_in": 0.0,
       "spc_category": null,
       "spc_status": "Not Assessed",
-      "valid_time": "2026-12-20T11:00:00-05:00",
-      "wind_gust_mph": 8.1
+      "valid_time": "2026-12-20T12:00:00-05:00",
+      "wind_gust_mph": 9.2
     },
     {
       "data_status": "Partial",
@@ -426,10 +426,10 @@
       "downburst_status": "Not Assessed",
       "forecast_hour": 18,
       "ice_accretion_in": 0.0,
-      "interval_end": "2026-12-20T17:00:00-05:00",
+      "interval_end": "2026-12-20T18:00:00-05:00",
       "interval_hours": 3,
       "interval_qpf_in": 0.0,
-      "label": "Tomorrow 2 PM",
+      "label": "Tomorrow 3 PM",
       "load_stress_level": 1,
       "load_stress_review": "Review due",
       "load_stress_status": "Manual",
@@ -442,7 +442,7 @@
       "snowfall_in": 0.0,
       "spc_category": null,
       "spc_status": "Not Assessed",
-      "valid_time": "2026-12-20T14:00:00-05:00",
+      "valid_time": "2026-12-20T15:00:00-05:00",
       "wind_gust_mph": 9.2
     },
     {
@@ -451,10 +451,10 @@
       "downburst_status": "Not Assessed",
       "forecast_hour": 21,
       "ice_accretion_in": 0.0,
-      "interval_end": "2026-12-20T20:00:00-05:00",
+      "interval_end": "2026-12-20T21:00:00-05:00",
       "interval_hours": 3,
       "interval_qpf_in": 0.0,
-      "label": "Tomorrow 5 PM",
+      "label": "Tomorrow 6 PM",
       "load_stress_level": 1,
       "load_stress_review": "Review due",
       "load_stress_status": "Manual",
@@ -467,8 +467,8 @@
       "snowfall_in": 0.0,
       "spc_category": null,
       "spc_status": "Not Assessed",
-      "valid_time": "2026-12-20T17:00:00-05:00",
-      "wind_gust_mph": 6.9
+      "valid_time": "2026-12-20T18:00:00-05:00",
+      "wind_gust_mph": 5.8
     },
     {
       "data_status": "Partial",
@@ -476,10 +476,10 @@
       "downburst_status": "Not Assessed",
       "forecast_hour": 24,
       "ice_accretion_in": 0.0,
-      "interval_end": "2026-12-21T02:00:00-05:00",
+      "interval_end": "2026-12-21T03:00:00-05:00",
       "interval_hours": 6,
       "interval_qpf_in": 0.0,
-      "label": "Tomorrow 8 PM",
+      "label": "Tomorrow 9 PM",
       "load_stress_level": 1,
       "load_stress_review": "Review due",
       "load_stress_status": "Manual",
@@ -492,8 +492,8 @@
       "snowfall_in": 0.0,
       "spc_category": null,
       "spc_status": "Not Assessed",
-      "valid_time": "2026-12-20T20:00:00-05:00",
-      "wind_gust_mph": 4.6
+      "valid_time": "2026-12-20T21:00:00-05:00",
+      "wind_gust_mph": 3.5
     },
     {
       "data_status": "Partial",
@@ -501,10 +501,10 @@
       "downburst_status": "Not Assessed",
       "forecast_hour": 30,
       "ice_accretion_in": 0.0,
-      "interval_end": "2026-12-21T08:00:00-05:00",
+      "interval_end": "2026-12-21T09:00:00-05:00",
       "interval_hours": 6,
       "interval_qpf_in": 0.0,
-      "label": "Mon 2 AM",
+      "label": "Mon 3 AM",
       "load_stress_level": 1,
       "load_stress_review": "Review due",
       "load_stress_status": "Manual",
@@ -517,7 +517,7 @@
       "snowfall_in": 0.0,
       "spc_category": null,
       "spc_status": "Not Assessed",
-      "valid_time": "2026-12-21T02:00:00-05:00",
+      "valid_time": "2026-12-21T03:00:00-05:00",
       "wind_gust_mph": 4.6
     },
     {
@@ -526,10 +526,10 @@
       "downburst_status": "Not Assessed",
       "forecast_hour": 36,
       "ice_accretion_in": 0.0,
-      "interval_end": "2026-12-21T14:00:00-05:00",
+      "interval_end": "2026-12-21T15:00:00-05:00",
       "interval_hours": 6,
       "interval_qpf_in": 0.0,
-      "label": "Mon 8 AM",
+      "label": "Mon 9 AM",
       "load_stress_level": 1,
       "load_stress_review": "Review due",
       "load_stress_status": "Manual",
@@ -542,7 +542,7 @@
       "snowfall_in": 0.0,
       "spc_category": null,
       "spc_status": "Not Assessed",
-      "valid_time": "2026-12-21T08:00:00-05:00",
+      "valid_time": "2026-12-21T09:00:00-05:00",
       "wind_gust_mph": 4.6
     },
     {
@@ -551,10 +551,10 @@
       "downburst_status": "Not Assessed",
       "forecast_hour": 42,
       "ice_accretion_in": 0.0,
-      "interval_end": "2026-12-21T20:00:00-05:00",
+      "interval_end": "2026-12-21T21:00:00-05:00",
       "interval_hours": 6,
       "interval_qpf_in": 0.0,
-      "label": "Mon 2 PM",
+      "label": "Mon 3 PM",
       "load_stress_level": 1,
       "load_stress_review": "Review due",
       "load_stress_status": "Manual",
@@ -567,7 +567,7 @@
       "snowfall_in": 0.0,
       "spc_category": null,
       "spc_status": "Not Assessed",
-      "valid_time": "2026-12-21T14:00:00-05:00",
+      "valid_time": "2026-12-21T15:00:00-05:00",
       "wind_gust_mph": 4.6
     },
     {
@@ -576,23 +576,23 @@
       "downburst_status": "Not Assessed",
       "forecast_hour": 48,
       "ice_accretion_in": 0.0,
-      "interval_end": "2026-12-22T02:00:00-05:00",
+      "interval_end": "2026-12-22T03:00:00-05:00",
       "interval_hours": 6,
       "interval_qpf_in": 0.0,
-      "label": "Mon 8 PM",
+      "label": "Mon 9 PM",
       "load_stress_level": 1,
       "load_stress_review": "Review due",
       "load_stress_status": "Manual",
       "min_temp_f": 33.0,
       "note": "Downburst is not assessed for the full forecast interval beyond the current Daily Downburst Model valid date.",
-      "qpf_24_in": 0.02,
+      "qpf_24_in": 0.04,
       "rainfall_72_freshness": "Available",
       "rainfall_72_in": 0.0,
       "rainfall_72_status": "Current observed baseline",
       "snowfall_in": 0.0,
       "spc_category": null,
       "spc_status": "Not Assessed",
-      "valid_time": "2026-12-21T20:00:00-05:00",
+      "valid_time": "2026-12-21T21:00:00-05:00",
       "wind_gust_mph": 0.0
     },
     {
@@ -601,23 +601,23 @@
       "downburst_status": "Not Assessed",
       "forecast_hour": 54,
       "ice_accretion_in": 0.0,
-      "interval_end": "2026-12-22T08:00:00-05:00",
+      "interval_end": "2026-12-22T09:00:00-05:00",
       "interval_hours": 6,
       "interval_qpf_in": 0.0,
-      "label": "Tue 2 AM",
+      "label": "Tue 3 AM",
       "load_stress_level": 1,
       "load_stress_review": "Review due",
       "load_stress_status": "Manual",
       "min_temp_f": 33.0,
       "note": "Downburst is not assessed for the full forecast interval beyond the current Daily Downburst Model valid date.",
-      "qpf_24_in": 0.1667,
+      "qpf_24_in": 0.2134,
       "rainfall_72_freshness": "Available",
       "rainfall_72_in": 0.0,
       "rainfall_72_status": "Current observed baseline",
       "snowfall_in": 0.0,
       "spc_category": null,
       "spc_status": "Not Assessed",
-      "valid_time": "2026-12-22T02:00:00-05:00",
+      "valid_time": "2026-12-22T03:00:00-05:00",
       "wind_gust_mph": 0.0
     },
     {
@@ -626,24 +626,24 @@
       "downburst_status": "Not Assessed",
       "forecast_hour": 60,
       "ice_accretion_in": 0.0,
-      "interval_end": "2026-12-22T14:00:00-05:00",
+      "interval_end": "2026-12-22T15:00:00-05:00",
       "interval_hours": 6,
       "interval_qpf_in": 0.0,
-      "label": "Tue 8 AM",
+      "label": "Tue 9 AM",
       "load_stress_level": 1,
       "load_stress_review": "Review due",
       "load_stress_status": "Manual",
-      "min_temp_f": 36.0,
+      "min_temp_f": 39.0,
       "note": "Downburst is not assessed for the full forecast interval beyond the current Daily Downburst Model valid date.",
-      "qpf_24_in": 0.5119,
+      "qpf_24_in": 0.6236,
       "rainfall_72_freshness": "Available",
       "rainfall_72_in": 0.0,
       "rainfall_72_status": "Current observed baseline",
       "snowfall_in": 0.0,
       "spc_category": null,
       "spc_status": "Not Assessed",
-      "valid_time": "2026-12-22T08:00:00-05:00",
-      "wind_gust_mph": 5.8
+      "valid_time": "2026-12-22T09:00:00-05:00",
+      "wind_gust_mph": 6.9
     },
     {
       "data_status": "Partial",
@@ -651,24 +651,24 @@
       "downburst_status": "Not Assessed",
       "forecast_hour": 66,
       "ice_accretion_in": 0.0,
-      "interval_end": "2026-12-22T20:00:00-05:00",
+      "interval_end": "2026-12-22T21:00:00-05:00",
       "interval_hours": 6,
-      "interval_qpf_in": 0.02,
-      "label": "Tue 2 PM",
+      "interval_qpf_in": 0.04,
+      "label": "Tue 3 PM",
       "load_stress_level": 1,
       "load_stress_review": "Review due",
       "load_stress_status": "Manual",
       "min_temp_f": 43.0,
       "note": "Downburst is not assessed for the full forecast interval beyond the current Daily Downburst Model valid date.",
-      "qpf_24_in": 1.2104,
+      "qpf_24_in": 1.3504,
       "rainfall_72_freshness": "Available",
       "rainfall_72_in": 0.0,
       "rainfall_72_status": "Current observed baseline",
       "snowfall_in": 0.0,
       "spc_category": null,
       "spc_status": "Not Assessed",
-      "valid_time": "2026-12-22T14:00:00-05:00",
-      "wind_gust_mph": 6.9
+      "valid_time": "2026-12-22T15:00:00-05:00",
+      "wind_gust_mph": 5.8
     }
   ],
   "winter": {
