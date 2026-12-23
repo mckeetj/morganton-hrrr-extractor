@@ -5,13 +5,13 @@
   "downburst_index": 5,
   "verdict": "LOW",
   "confidence": "Moderate",
-  "source_run": "11:00 AM Model Refresh",
-  "trend": "Similar",
-  "valid_date": "2026-12-22",
-  "issued_at": "2026-12-22T11:05:14.036332-05:00",
+  "source_run": "8:30 AM Initial",
+  "trend": null,
+  "valid_date": "2026-12-23",
+  "issued_at": "2026-12-23T08:35:13.615991-05:00",
   "most_likely_window": "No meaningful convective window identified",
   "spc_category": "General",
-  "spc_issued_at": null,
+  "spc_issued_at": "2026-12-23T08:00:21-05:00",
   "index_basis": "Deterministic v1.0: SPC 5 + NWS thunder 0 + HRRR 0 = 5; SPC wind probability 0%.",
   "handoff_status": "Automated deterministic handoff",
   "notes": "Deterministic Daily Downburst Model v1.0 machine handoff for the Operational Readiness Hub. Independent of the ChatGPT briefing.",
@@ -26,21 +26,7 @@
     "hrrr_synergy": 0
   },
   "spc_wind_probability_percent": 0,
-  "spc_categorical_dn": 0,
+  "spc_categorical_dn": 2,
   "nws_thunder_hours_next_18h": 0,
-  "hrrr_used": true,
-  "hrrr_diagnostics": {
-    "cape_surface_p90_jkg": 0.0,
-    "cape_surface_max_jkg": 0.0,
-    "reflectivity_p90_dbz": 22.493750000000002,
-    "reflectivity_max_dbz": 30.625,
-    "updraft_p90_ms": 0.5625,
-    "downdraft_p90_ms": 0.4839954376220703,
-    "pwat_p90_in": 0.9972687518502785,
-    "dewpoint_depression_700mb_p90_k": 23.6630859375,
-    "lapse_rate_0_3km_p90_k_per_km": 5.118418783232919,
-    "shear_10m_500mb_p90_kt": 39.79312586435623,
-    "surface_gust_p90_mph": 14.425078160266137,
-    "surface_gust_max_mph": 26.20479807993641
-  }
+  "hrrr_used": false
 }
