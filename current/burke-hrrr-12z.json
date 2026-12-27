@@ -1,5 +1,5 @@
 {
-  "cycle_initialized": "2026-12-26T12:00:00+00:00",
+  "cycle_initialized": "2026-12-27T12:00:00+00:00",
   "domain": null,
   "extractor_version": "0.3.3",
   "forecast_hour_count": 18,
@@ -11,10 +11,10 @@
           "method": "HRRR-derived vector wind difference from 10 m AGL to 500 mb; deep-layer shear proxy, not an exact 0-6 km AGL calculation",
           "summary": {
             "count": 492,
-            "max": 52.91509522127486,
-            "median": 45.32498503572467,
-            "min": 39.175137610971575,
-            "p90": 47.745675458920466
+            "max": 65.67081758283916,
+            "median": 57.43879893246156,
+            "min": 52.67220429261315,
+            "p90": 60.24764494781583
           },
           "units": "kt"
         },
@@ -146,10 +146,10 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": -10.0,
-            "median": -10.0,
+            "max": 18.9375,
+            "median": 8.875,
             "min": -10.0,
-            "p90": -10.0
+            "p90": 14.793750000000006
           },
           "units": "dBZ"
         },
@@ -157,10 +157,10 @@
           "method": "HRRR-derived 700-mb temperature minus dewpoint",
           "summary": {
             "count": 492,
-            "max": 17.497711181640625,
-            "median": 16.497711181640625,
-            "min": 14.810211181640625,
-            "p90": 17.247711181640625
+            "max": 8.409210205078125,
+            "median": 5.159210205078125,
+            "min": 2.221710205078125,
+            "p90": 7.402960205078127
           },
           "units": "K"
         },
@@ -168,10 +168,10 @@
           "method": "HRRR-derived using 2-m temperature and pressure-level interpolation to 3 km AGL",
           "summary": {
             "count": 492,
-            "max": 1.9713869894876552,
-            "median": -0.26292768321563165,
-            "min": -1.1946517951836502,
-            "p90": 0.8806074186660076
+            "max": 3.8995848644574758,
+            "median": 2.596288886999531,
+            "min": 2.105772849552485,
+            "p90": 3.3509626471775187
           },
           "units": "K/km"
         },
@@ -179,10 +179,10 @@
           "method": "HRRR-derived from 700/500-mb temperature and geopotential height",
           "summary": {
             "count": 492,
-            "max": 6.465543746948242,
-            "median": 6.27662992477417,
-            "min": 6.025698184967041,
-            "p90": 6.3949127197265625
+            "max": 6.295491695404053,
+            "median": 5.937832593917847,
+            "min": 5.397853851318359,
+            "p90": 6.19998083114624
           },
           "units": "K/km"
         },
@@ -209,10 +209,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 11.893063676980182,
-            "median": 2.805509990509183,
-            "min": 0.28895652861619014,
-            "p90": 5.168273948991647
+            "max": 9.656114585073647,
+            "median": 2.9453059755740343,
+            "min": 0.2889440954264861,
+            "p90": 5.741476073978448
           },
           "units": "mph"
         },
@@ -224,10 +224,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.4917125701904297,
-            "median": 0.0,
-            "min": 0.0,
-            "p90": 0.05421257019042969
+            "max": 0.3175644874572754,
+            "median": 0.005064487457275391,
+            "min": 0.005064487457275391,
+            "p90": 0.1300644874572754
           },
           "units": "m/s"
         },
@@ -254,7 +254,7 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0625,
+            "max": 0.125,
             "median": 0.0,
             "min": 0.0,
             "p90": 0.0
@@ -269,10 +269,10 @@
           "source_type_of_level": "atmosphereSingleLayer",
           "summary": {
             "count": 492,
-            "max": 0.2919158222168449,
-            "median": 0.25746700331920713,
-            "min": 0.21809692457904967,
-            "p90": 0.28207330253180557
+            "max": 0.5850241878839928,
+            "median": 0.4669139516635204,
+            "min": 0.3291186760729692,
+            "p90": 0.5505753689863551
           },
           "units": "in"
         },
@@ -280,10 +280,10 @@
           "method": "HRRR-derived from 700-mb temperature and dewpoint",
           "summary": {
             "count": 492,
-            "max": 31.544663691069363,
-            "median": 27.58383834428565,
-            "min": 25.525550816053002,
-            "p90": 29.6154340290502
+            "max": 84.5341337020543,
+            "median": 67.32876480896111,
+            "min": 52.084634763016496,
+            "p90": 77.18166943894967
           },
           "units": "percent"
         },
@@ -295,10 +295,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 66.0,
-            "median": 3.0,
-            "min": -43.0,
-            "p90": 25.0
+            "max": 282.3999938964844,
+            "median": 111.54999923706055,
+            "min": 68.0999984741211,
+            "p90": 183.27000274658204
           },
           "units": "m^2/s^2"
         },
@@ -310,10 +310,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 242.0,
-            "median": 152.0,
-            "min": 111.0,
-            "p90": 178.90000000000003
+            "max": 483.5,
+            "median": 297.84999084472656,
+            "min": 124.30000305175781,
+            "p90": 416.12001037597656
           },
           "units": "m^2/s^2"
         },
@@ -325,10 +325,10 @@
           "source_type_of_level": "surface",
           "summary": {
             "count": 492,
-            "max": 17.836852080496,
-            "median": 3.296766448805989,
-            "min": 0.6404046019913893,
-            "p90": 6.232745065463803
+            "max": 18.939666007362078,
+            "median": 4.958814182022079,
+            "min": 0.6247500495007822,
+            "p90": 8.314218620103677
           },
           "units": "mph"
         },
@@ -355,15 +355,15 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
+            "max": 0.1428000032901764,
+            "median": 0.04179999977350235,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 0.08875999823212626
           },
           "units": "kg/m^2"
         }
       },
-      "valid_time": "2026-12-26T12:00:00+00:00"
+      "valid_time": "2026-12-27T12:00:00+00:00"
     },
     {
       "forecast_hour": 1,
@@ -372,10 +372,10 @@
           "method": "HRRR-derived vector wind difference from 10 m AGL to 500 mb; deep-layer shear proxy, not an exact 0-6 km AGL calculation",
           "summary": {
             "count": 492,
-            "max": 57.03943987273536,
-            "median": 48.543012810935764,
-            "min": 43.397961169356115,
-            "p90": 51.49560914272952
+            "max": 74.87575060089138,
+            "median": 66.63664246898873,
+            "min": 61.461334495858736,
+            "p90": 70.60325603459768
           },
           "units": "kt"
         },
@@ -402,7 +402,7 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 30.0,
             "median": 0.0,
             "min": 0.0,
             "p90": 0.0
@@ -464,7 +464,7 @@
             "count": 492,
             "max": 0.0,
             "median": 0.0,
-            "min": 0.0,
+            "min": -19.0,
             "p90": 0.0
           },
           "units": "J/kg"
@@ -507,10 +507,10 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": -10.0,
+            "max": 27.3125,
             "median": -10.0,
             "min": -10.0,
-            "p90": -10.0
+            "p90": 3.8562500000000064
           },
           "units": "dBZ"
         },
@@ -518,10 +518,10 @@
           "method": "HRRR-derived 700-mb temperature minus dewpoint",
           "summary": {
             "count": 492,
-            "max": 17.64727783203125,
-            "median": 16.33477783203125,
-            "min": 15.08477783203125,
-            "p90": 17.20977783203125
+            "max": 9.508636474609375,
+            "median": 5.133636474609375,
+            "min": -0.428863525390625,
+            "p90": 7.883636474609375
           },
           "units": "K"
         },
@@ -529,10 +529,10 @@
           "method": "HRRR-derived using 2-m temperature and pressure-level interpolation to 3 km AGL",
           "summary": {
             "count": 492,
-            "max": 2.3299249991908177,
-            "median": -0.02318459916904203,
-            "min": -1.1703729085331815,
-            "p90": 1.2740182219699994
+            "max": 3.9532158744772423,
+            "median": 2.602183919510537,
+            "min": 2.2174039937904126,
+            "p90": 3.33780587294195
           },
           "units": "K/km"
         },
@@ -540,10 +540,10 @@
           "method": "HRRR-derived from 700/500-mb temperature and geopotential height",
           "summary": {
             "count": 492,
-            "max": 6.347292900085449,
-            "median": 6.1188342571258545,
-            "min": 5.9566473960876465,
-            "p90": 6.280709600448608
+            "max": 6.14936637878418,
+            "median": 5.942050457000732,
+            "min": 5.496522903442383,
+            "p90": 6.101840448379517
           },
           "units": "K/km"
         },
@@ -570,10 +570,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 12.697307186290534,
-            "median": 4.029178521252561,
-            "min": 1.0931997712629549,
-            "p90": 6.685540368067161
+            "max": 10.659492860628852,
+            "median": 4.787535627313225,
+            "min": 2.410790817005425,
+            "p90": 6.73087403103549
           },
           "units": "mph"
         },
@@ -585,10 +585,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.6628408432006836,
-            "median": 0.1003408432006836,
-            "min": 0.037840843200683594,
-            "p90": 0.2253408432006836
+            "max": 0.9173116683959961,
+            "median": 0.4173116683959961,
+            "min": 0.2298116683959961,
+            "p90": 0.6048116683959961
           },
           "units": "m/s"
         },
@@ -600,7 +600,7 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 0.0625,
             "median": 0.0,
             "min": 0.0,
             "p90": 0.0
@@ -615,10 +615,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.6875,
-            "median": 0.1875,
-            "min": 0.125,
-            "p90": 0.3125
+            "max": 0.784634530544281,
+            "median": 0.347134530544281,
+            "min": 0.222134530544281,
+            "p90": 0.472134530544281
           },
           "units": "m/s"
         },
@@ -630,10 +630,10 @@
           "source_type_of_level": "atmosphereSingleLayer",
           "summary": {
             "count": 492,
-            "max": 0.29144305882491467,
-            "median": 0.2569942399272768,
-            "min": 0.21270290134459968,
-            "p90": 0.2766792792973556
+            "max": 0.5846894632174274,
+            "median": 0.43705166794183686,
+            "min": 0.28941385389312985,
+            "p90": 0.481343006524514
           },
           "units": "in"
         },
@@ -641,10 +641,10 @@
           "method": "HRRR-derived from 700-mb temperature and dewpoint",
           "summary": {
             "count": 492,
-            "max": 30.782744651561316,
-            "median": 27.836892523131045,
-            "min": 25.139397205123256,
-            "p90": 28.668218309279776
+            "max": 100.0,
+            "median": 67.40187583427047,
+            "min": 47.48077696713823,
+            "p90": 84.59828484690017
           },
           "units": "percent"
         },
@@ -656,10 +656,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 94.0,
-            "median": 2.0,
-            "min": -42.0,
-            "p90": 38.900000000000034
+            "max": 239.8000030517578,
+            "median": 111.60000610351562,
+            "min": 45.10000228881836,
+            "p90": 150.8600082397461
           },
           "units": "m^2/s^2"
         },
@@ -671,10 +671,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 243.0,
-            "median": 165.0,
-            "min": 130.0,
-            "p90": 195.90000000000003
+            "max": 378.0,
+            "median": 251.5,
+            "min": 180.0,
+            "p90": 306.0
           },
           "units": "m^2/s^2"
         },
@@ -686,10 +686,10 @@
           "source_type_of_level": "surface",
           "summary": {
             "count": 492,
-            "max": 13.462010885701476,
-            "median": 2.6967555135168486,
-            "min": 0.5996276063840555,
-            "p90": 5.353117360331448
+            "max": 18.81561837370426,
+            "median": 3.856107987244806,
+            "min": 0.22108637932461309,
+            "p90": 7.630937980086606
           },
           "units": "mph"
         },
@@ -701,7 +701,7 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 0.10000000149011612,
             "median": 0.0,
             "min": 0.0,
             "p90": 0.0
@@ -716,15 +716,15 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 0.11760000139474869,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 0.01076000025495888
           },
           "units": "kg/m^2"
         }
       },
-      "valid_time": "2026-12-26T13:00:00+00:00"
+      "valid_time": "2026-12-27T13:00:00+00:00"
     },
     {
       "forecast_hour": 2,
@@ -733,10 +733,10 @@
           "method": "HRRR-derived vector wind difference from 10 m AGL to 500 mb; deep-layer shear proxy, not an exact 0-6 km AGL calculation",
           "summary": {
             "count": 492,
-            "max": 58.34156506202873,
-            "median": 50.797458843061634,
-            "min": 45.34123706226082,
-            "p90": 53.62162767543819
+            "max": 73.62167339527721,
+            "median": 67.48368599369013,
+            "min": 57.31426269398415,
+            "p90": 70.95291625712615
           },
           "units": "kt"
         },
@@ -748,7 +748,7 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 20.0,
             "median": 0.0,
             "min": 0.0,
             "p90": 0.0
@@ -763,10 +763,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 20.0,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 10.0
           },
           "units": "J/kg"
         },
@@ -868,10 +868,10 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": -10.0,
-            "median": -10.0,
+            "max": 29.75,
+            "median": 2.375,
             "min": -10.0,
-            "p90": -10.0
+            "p90": 18.875
           },
           "units": "dBZ"
         },
@@ -879,10 +879,10 @@
           "method": "HRRR-derived 700-mb temperature minus dewpoint",
           "summary": {
             "count": 492,
-            "max": 17.66192626953125,
-            "median": 16.41192626953125,
-            "min": 14.84942626953125,
-            "p90": 17.155676269531252
+            "max": 6.289306640625,
+            "median": 1.664306640625,
+            "min": -0.085693359375,
+            "p90": 3.289306640625
           },
           "units": "K"
         },
@@ -890,10 +890,10 @@
           "method": "HRRR-derived using 2-m temperature and pressure-level interpolation to 3 km AGL",
           "summary": {
             "count": 492,
-            "max": 2.938152565308011,
-            "median": 0.6133173513921406,
-            "min": -0.5803031502891448,
-            "p90": 1.8785290621475437
+            "max": 4.111448231220909,
+            "median": 3.2483063664091487,
+            "min": 2.660203916829649,
+            "p90": 3.8118200921777845
           },
           "units": "K/km"
         },
@@ -901,10 +901,10 @@
           "method": "HRRR-derived from 700/500-mb temperature and geopotential height",
           "summary": {
             "count": 492,
-            "max": 6.22355318069458,
-            "median": 6.015345096588135,
-            "min": 5.833471298217773,
-            "p90": 6.134006500244141
+            "max": 5.923723220825195,
+            "median": 5.610813617706299,
+            "min": 5.284258842468262,
+            "p90": 5.781925916671753
           },
           "units": "K/km"
         },
@@ -931,10 +931,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 9.175659335333691,
-            "median": 3.024084532184092,
-            "min": 1.2065737948898925,
-            "p90": 5.680446378998692
+            "max": 11.322467601888066,
+            "median": 4.471849674144295,
+            "min": 2.234913515421688,
+            "p90": 5.590317820171495
           },
           "units": "mph"
         },
@@ -946,10 +946,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.6802406311035156,
-            "median": 0.11774063110351562,
-            "min": 0.055240631103515625,
-            "p90": 0.23649063110351776
+            "max": 0.7575616836547852,
+            "median": 0.32006168365478516,
+            "min": 0.13256168365478516,
+            "p90": 0.44506168365478516
           },
           "units": "m/s"
         },
@@ -961,7 +961,7 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 6.625,
             "median": 0.0,
             "min": 0.0,
             "p90": 0.0
@@ -976,10 +976,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.5625,
-            "median": 0.125,
-            "min": 0.0625,
-            "p90": 0.1875
+            "max": 1.5625,
+            "median": 0.4375,
+            "min": 0.1875,
+            "p90": 0.875
           },
           "units": "m/s"
         },
@@ -991,10 +991,10 @@
           "source_type_of_level": "atmosphereSingleLayer",
           "summary": {
             "count": 492,
-            "max": 0.28220893829826293,
-            "median": 0.2576026390856645,
-            "min": 0.21823256034550703,
-            "p90": 0.2723664186132236
+            "max": 0.6752650944266733,
+            "median": 0.5177848170122762,
+            "min": 0.38983206110676444,
+            "p90": 0.5817611949650321
           },
           "units": "in"
         },
@@ -1002,10 +1002,10 @@
           "method": "HRRR-derived from 700-mb temperature and dewpoint",
           "summary": {
             "count": 492,
-            "max": 31.29900838408377,
-            "median": 27.642572247843276,
-            "min": 25.05703647410011,
-            "p90": 28.83175353700814
+            "max": 100.0,
+            "median": 88.06547568787013,
+            "min": 61.28703889810324,
+            "p90": 99.70264018447239
           },
           "units": "percent"
         },
@@ -1017,10 +1017,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 115.0,
-            "median": 18.0,
-            "min": -22.0,
-            "p90": 52.0
+            "max": 229.40000915527344,
+            "median": 124.15000534057617,
+            "min": 72.20000457763672,
+            "p90": 188.23000335693362
           },
           "units": "m^2/s^2"
         },
@@ -1032,10 +1032,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 252.0,
-            "median": 180.0,
-            "min": 133.0,
-            "p90": 213.0
+            "max": 354.0,
+            "median": 262.0,
+            "min": 176.0,
+            "p90": 319.0
           },
           "units": "m^2/s^2"
         },
@@ -1047,10 +1047,10 @@
           "source_type_of_level": "surface",
           "summary": {
             "count": 492,
-            "max": 10.963823211645334,
-            "median": 2.8549294196117208,
-            "min": 0.05875912537623614,
-            "p90": 5.371483014836507
+            "max": 21.366763302660342,
+            "median": 4.589740045597997,
+            "min": 0.8149101194220939,
+            "p90": 7.805335965426197
           },
           "units": "mph"
         },
@@ -1062,10 +1062,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 0.4000000059604645,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 0.20000000298023224
           },
           "units": "m^2/s^2"
         },
@@ -1077,15 +1077,15 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
+            "max": 0.21359999477863312,
+            "median": 0.008799999952316284,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 0.09992000162601473
           },
           "units": "kg/m^2"
         }
       },
-      "valid_time": "2026-12-26T14:00:00+00:00"
+      "valid_time": "2026-12-27T14:00:00+00:00"
     },
     {
       "forecast_hour": 3,
@@ -1094,10 +1094,10 @@
           "method": "HRRR-derived vector wind difference from 10 m AGL to 500 mb; deep-layer shear proxy, not an exact 0-6 km AGL calculation",
           "summary": {
             "count": 492,
-            "max": 58.62106483502245,
-            "median": 53.65179331000482,
-            "min": 49.05092071975519,
-            "p90": 56.12083726315926
+            "max": 72.17934920319152,
+            "median": 67.96337182828881,
+            "min": 62.34904697482362,
+            "p90": 69.37543196097832
           },
           "units": "kt"
         },
@@ -1109,10 +1109,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 30.0,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 10.0
           },
           "units": "J/kg"
         },
@@ -1124,10 +1124,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
+            "max": 40.0,
+            "median": 10.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 10.0
           },
           "units": "J/kg"
         },
@@ -1171,7 +1171,7 @@
             "count": 492,
             "max": 0.0,
             "median": 0.0,
-            "min": 0.0,
+            "min": -5.0,
             "p90": 0.0
           },
           "units": "J/kg"
@@ -1229,10 +1229,10 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": -10.0,
-            "median": -10.0,
+            "max": 29.1875,
+            "median": 9.53125,
             "min": -10.0,
-            "p90": -10.0
+            "p90": 20.681250000000002
           },
           "units": "dBZ"
         },
@@ -1240,10 +1240,10 @@
           "method": "HRRR-derived 700-mb temperature minus dewpoint",
           "summary": {
             "count": 492,
-            "max": 17.89141845703125,
-            "median": 16.32891845703125,
-            "min": 14.70391845703125,
-            "p90": 17.14141845703125
+            "max": 2.757293701171875,
+            "median": 0.069793701171875,
+            "min": -0.117706298828125,
+            "p90": 0.944793701171875
           },
           "units": "K"
         },
@@ -1251,10 +1251,10 @@
           "method": "HRRR-derived using 2-m temperature and pressure-level interpolation to 3 km AGL",
           "summary": {
             "count": 492,
-            "max": 3.5842093003960827,
-            "median": 1.3938281733063889,
-            "min": 0.2616205488426431,
-            "p90": 2.7306759815614003
+            "max": 4.217136578408694,
+            "median": 3.51704092343176,
+            "min": 3.1732773558364706,
+            "p90": 4.001597758925025
           },
           "units": "K/km"
         },
@@ -1262,10 +1262,10 @@
           "method": "HRRR-derived from 700/500-mb temperature and geopotential height",
           "summary": {
             "count": 492,
-            "max": 6.223621368408203,
-            "median": 5.919131755828857,
-            "min": 5.671976089477539,
-            "p90": 6.083552360534668
+            "max": 5.875543117523193,
+            "median": 5.648752212524414,
+            "min": 5.430717945098877,
+            "p90": 5.825619649887085
           },
           "units": "K/km"
         },
@@ -1292,10 +1292,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 8.806226269722657,
-            "median": 2.5148432149832445,
-            "min": 0.837140929276548,
-            "p90": 4.597989896961682
+            "max": 10.692946340838061,
+            "median": 3.9821377313384474,
+            "min": 2.0248184757908474,
+            "p90": 6.778307829742861
           },
           "units": "mph"
         },
@@ -1307,10 +1307,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.5155296325683594,
-            "median": 0.07802963256835938,
-            "min": 0.015529632568359375,
-            "p90": 0.20302963256835938
+            "max": 0.6886873245239258,
+            "median": 0.3136873245239258,
+            "min": 0.12618732452392578,
+            "p90": 0.4386873245239258
           },
           "units": "m/s"
         },
@@ -1322,10 +1322,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 14.5,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 5.993750000000002
           },
           "units": "dBZ"
         },
@@ -1337,10 +1337,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.4375,
-            "median": 0.0625,
-            "min": 0.0625,
-            "p90": 0.1875
+            "max": 2.5,
+            "median": 0.4375,
+            "min": 0.1875,
+            "p90": 1.75
           },
           "units": "m/s"
         },
@@ -1352,10 +1352,10 @@
           "source_type_of_level": "atmosphereSingleLayer",
           "summary": {
             "count": 492,
-            "max": 0.270824357280581,
-            "median": 0.25113931791050226,
-            "min": 0.21669049901286447,
-            "p90": 0.26590309743806134
+            "max": 0.7115969319981853,
+            "median": 0.6033291779165193,
+            "min": 0.4950614613810862,
+            "p90": 0.6525418138879491
           },
           "units": "in"
         },
@@ -1363,10 +1363,10 @@
           "method": "HRRR-derived from 700-mb temperature and dewpoint",
           "summary": {
             "count": 492,
-            "max": 31.65481812022537,
-            "median": 27.791683581473517,
-            "min": 24.624598367419342,
-            "p90": 30.09075280839908
+            "max": 100.0,
+            "median": 99.47270573350804,
+            "min": 80.95686852954927,
+            "p90": 99.94486670911144
           },
           "units": "percent"
         },
@@ -1378,10 +1378,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 97.0,
-            "median": 23.5,
-            "min": -30.0,
-            "p90": 57.0
+            "max": 241.0,
+            "median": 122.30000305175781,
+            "min": 69.0,
+            "p90": 172.45000000000002
           },
           "units": "m^2/s^2"
         },
@@ -1393,10 +1393,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 220.0,
-            "median": 170.0,
-            "min": 136.0,
-            "p90": 194.0
+            "max": 359.0,
+            "median": 276.5,
+            "min": 220.0,
+            "p90": 303.0
           },
           "units": "m^2/s^2"
         },
@@ -1408,10 +1408,10 @@
           "source_type_of_level": "surface",
           "summary": {
             "count": 492,
-            "max": 9.868851327520645,
-            "median": 5.394979276739018,
-            "min": 0.6414893894598318,
-            "p90": 7.4781261987146825
+            "max": 16.476860324570154,
+            "median": 5.431986849224383,
+            "min": 0.9581143984473757,
+            "p90": 10.031687633088419
           },
           "units": "mph"
         },
@@ -1423,10 +1423,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 0.4000000059604645,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 0.10000000149011612
           },
           "units": "m^2/s^2"
         },
@@ -1438,15 +1438,15 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
+            "max": 0.19760000705718994,
+            "median": 0.024000000208616257,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 0.09120000153779984
           },
           "units": "kg/m^2"
         }
       },
-      "valid_time": "2026-12-26T15:00:00+00:00"
+      "valid_time": "2026-12-27T15:00:00+00:00"
     },
     {
       "forecast_hour": 4,
@@ -1455,10 +1455,10 @@
           "method": "HRRR-derived vector wind difference from 10 m AGL to 500 mb; deep-layer shear proxy, not an exact 0-6 km AGL calculation",
           "summary": {
             "count": 492,
-            "max": 58.58675590153276,
-            "median": 54.382644009734754,
-            "min": 49.552939680030505,
-            "p90": 56.0945508751761
+            "max": 73.43412044155754,
+            "median": 66.23060448079627,
+            "min": 61.23145110519147,
+            "p90": 70.78304534174711
           },
           "units": "kt"
         },
@@ -1470,10 +1470,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 40.0,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 19.00000000000034
           },
           "units": "J/kg"
         },
@@ -1485,10 +1485,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
+            "max": 60.0,
+            "median": 10.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 30.0
           },
           "units": "J/kg"
         },
@@ -1532,7 +1532,7 @@
             "count": 492,
             "max": 0.0,
             "median": 0.0,
-            "min": 0.0,
+            "min": -12.0,
             "p90": 0.0
           },
           "units": "J/kg"
@@ -1547,7 +1547,7 @@
             "count": 492,
             "max": 0.0,
             "median": 0.0,
-            "min": 0.0,
+            "min": -2.0,
             "p90": 0.0
           },
           "units": "J/kg"
@@ -1590,10 +1590,10 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": -10.0,
-            "median": -10.0,
-            "min": -10.0,
-            "p90": -10.0
+            "max": 37.25,
+            "median": 21.5625,
+            "min": -3.125,
+            "p90": 29.4375
           },
           "units": "dBZ"
         },
@@ -1601,10 +1601,10 @@
           "method": "HRRR-derived 700-mb temperature minus dewpoint",
           "summary": {
             "count": 492,
-            "max": 17.753143310546875,
-            "median": 16.503143310546875,
-            "min": 15.378143310546875,
-            "p90": 17.059393310546877
+            "max": 5.172454833984375,
+            "median": 0.609954833984375,
+            "min": -0.202545166015625,
+            "p90": 4.109954833984375
           },
           "units": "K"
         },
@@ -1612,10 +1612,10 @@
           "method": "HRRR-derived using 2-m temperature and pressure-level interpolation to 3 km AGL",
           "summary": {
             "count": 492,
-            "max": 3.7690253688927555,
-            "median": 1.9580387665424062,
-            "min": 1.1435181873889064,
-            "p90": 2.840836955460434
+            "max": 4.602927350750387,
+            "median": 3.7670263509906476,
+            "min": 3.3134102849257943,
+            "p90": 4.22356283181857
           },
           "units": "K/km"
         },
@@ -1623,10 +1623,10 @@
           "method": "HRRR-derived from 700/500-mb temperature and geopotential height",
           "summary": {
             "count": 492,
-            "max": 6.213507175445557,
-            "median": 6.124174118041992,
-            "min": 5.969822883605957,
-            "p90": 6.169341087341309
+            "max": 5.67861270904541,
+            "median": 5.541568040847778,
+            "min": 5.422918319702148,
+            "p90": 5.601997709274292
           },
           "units": "K/km"
         },
@@ -1638,7 +1638,7 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 0.029999999329447746,
             "median": 0.0,
             "min": 0.0,
             "p90": 0.0
@@ -1653,10 +1653,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 7.222101103005097,
-            "median": 3.1676538069929117,
-            "min": 0.6511004784317118,
-            "p90": 4.845356292697297
+            "max": 10.15518401978095,
+            "median": 4.982268844405151,
+            "min": 2.4657155158439505,
+            "p90": 7.49882217296635
           },
           "units": "mph"
         },
@@ -1668,10 +1668,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.5052433013916016,
-            "median": 0.06774330139160156,
-            "min": 0.0052433013916015625,
-            "p90": 0.19274330139160156
+            "max": 0.6517724990844727,
+            "median": 0.33927249908447266,
+            "min": 0.15177249908447266,
+            "p90": 0.46427249908447266
           },
           "units": "m/s"
         },
@@ -1683,10 +1683,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
+            "max": 32.1875,
+            "median": 18.1875,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 25.0625
           },
           "units": "dBZ"
         },
@@ -1698,10 +1698,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.375,
-            "median": 0.0625,
-            "min": 0.0,
-            "p90": 0.125
+            "max": 2.3125,
+            "median": 0.6875,
+            "min": 0.25,
+            "p90": 1.1812500000000021
           },
           "units": "m/s"
         },
@@ -1713,10 +1713,10 @@
           "source_type_of_level": "atmosphereSingleLayer",
           "summary": {
             "count": 492,
-            "max": 0.26514821165189967,
-            "median": 0.24546317228182093,
-            "min": 0.20117183369914377,
-            "p90": 0.26022695180938
+            "max": 0.7241541945089506,
+            "median": 0.6552565567136749,
+            "min": 0.5371463204932025,
+            "p90": 0.6847841157687931
           },
           "units": "in"
         },
@@ -1724,10 +1724,10 @@
           "method": "HRRR-derived from 700-mb temperature and dewpoint",
           "summary": {
             "count": 492,
-            "max": 30.10993748909681,
-            "median": 27.55396953864659,
-            "min": 24.965627532298548,
-            "p90": 28.954926897694577
+            "max": 100.0,
+            "median": 95.45981708995433,
+            "min": 67.01381150764358,
+            "p90": 99.64055543020949
           },
           "units": "percent"
         },
@@ -1739,10 +1739,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 118.0,
-            "median": 24.0,
-            "min": -21.0,
-            "p90": 60.0
+            "max": 243.6999969482422,
+            "median": 110.14999771118164,
+            "min": 29.799999237060547,
+            "p90": 187.87999420166017
           },
           "units": "m^2/s^2"
         },
@@ -1754,10 +1754,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 214.0,
-            "median": 165.0,
-            "min": 127.0,
-            "p90": 187.0
+            "max": 365.5,
+            "median": 248.39999389648438,
+            "min": 164.8000030517578,
+            "p90": 301.5600067138672
           },
           "units": "m^2/s^2"
         },
@@ -1769,10 +1769,10 @@
           "source_type_of_level": "surface",
           "summary": {
             "count": 492,
-            "max": 11.69880565439877,
-            "median": 6.66569899727637,
-            "min": 1.0733582671403703,
-            "p90": 8.06378417981037
+            "max": 17.713769769020033,
+            "median": 6.389280323821807,
+            "min": 1.2163650151142142,
+            "p90": 11.562194965870434
           },
           "units": "mph"
         },
@@ -1784,10 +1784,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 0.20000000298023224,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 0.10000000149011612
           },
           "units": "m^2/s^2"
         },
@@ -1799,15 +1799,15 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
-            "min": 0.0,
-            "p90": 0.0
+            "max": 0.4399999976158142,
+            "median": 0.1088000014424324,
+            "min": 0.0031999999191612005,
+            "p90": 0.23520000278949738
           },
           "units": "kg/m^2"
         }
       },
-      "valid_time": "2026-12-26T16:00:00+00:00"
+      "valid_time": "2026-12-27T16:00:00+00:00"
     },
     {
       "forecast_hour": 5,
@@ -1816,10 +1816,10 @@
           "method": "HRRR-derived vector wind difference from 10 m AGL to 500 mb; deep-layer shear proxy, not an exact 0-6 km AGL calculation",
           "summary": {
             "count": 492,
-            "max": 59.06451712331036,
-            "median": 53.40594976515581,
-            "min": 50.033391891306444,
-            "p90": 55.489108420470586
+            "max": 75.91517756491878,
+            "median": 69.07151331108432,
+            "min": 50.810442037464384,
+            "p90": 72.6187178643183
           },
           "units": "kt"
         },
@@ -1831,10 +1831,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 30.0,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 20.0
           },
           "units": "J/kg"
         },
@@ -1846,10 +1846,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
+            "max": 60.0,
+            "median": 10.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 20.0
           },
           "units": "J/kg"
         },
@@ -1893,7 +1893,7 @@
             "count": 492,
             "max": 0.0,
             "median": 0.0,
-            "min": 0.0,
+            "min": -16.0,
             "p90": 0.0
           },
           "units": "J/kg"
@@ -1908,7 +1908,7 @@
             "count": 492,
             "max": 0.0,
             "median": 0.0,
-            "min": 0.0,
+            "min": -5.0,
             "p90": 0.0
           },
           "units": "J/kg"
@@ -1951,10 +1951,10 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": -10.0,
-            "median": -10.0,
-            "min": -10.0,
-            "p90": -10.0
+            "max": 39.0,
+            "median": 16.96875,
+            "min": 1.875,
+            "p90": 30.5625
           },
           "units": "dBZ"
         },
@@ -1962,10 +1962,10 @@
           "method": "HRRR-derived 700-mb temperature minus dewpoint",
           "summary": {
             "count": 492,
-            "max": 17.867034912109375,
-            "median": 16.867034912109375,
-            "min": 15.742034912109375,
-            "p90": 17.554534912109375
+            "max": 3.79217529296875,
+            "median": 0.63592529296875,
+            "min": -0.45782470703125,
+            "p90": 2.598425292968752
           },
           "units": "K"
         },
@@ -1973,10 +1973,10 @@
           "method": "HRRR-derived using 2-m temperature and pressure-level interpolation to 3 km AGL",
           "summary": {
             "count": 492,
-            "max": 3.8643215031940676,
-            "median": 2.4675053742230757,
-            "min": 1.7296990013242255,
-            "p90": 3.1966723334278226
+            "max": 4.631782316576751,
+            "median": 3.928849383206095,
+            "min": 3.395093198042332,
+            "p90": 4.228609641761999
           },
           "units": "K/km"
         },
@@ -1984,10 +1984,10 @@
           "method": "HRRR-derived from 700/500-mb temperature and geopotential height",
           "summary": {
             "count": 492,
-            "max": 6.350389003753662,
-            "median": 6.191662311553955,
-            "min": 6.015725612640381,
-            "p90": 6.304576873779297
+            "max": 5.757072925567627,
+            "median": 5.6005284786224365,
+            "min": 5.499682426452637,
+            "p90": 5.699907875061035
           },
           "units": "K/km"
         },
@@ -2014,10 +2014,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 7.627992947441207,
-            "median": 3.7133544363460076,
-            "min": 0.4977585831837044,
-            "p90": 5.391056655386808
+            "max": 10.794311569858285,
+            "median": 5.201970839722286,
+            "min": 2.1261831714838997,
+            "p90": 7.98416035296495
           },
           "units": "mph"
         },
@@ -2029,10 +2029,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.46590709686279297,
-            "median": 0.09090709686279297,
-            "min": 0.02840709686279297,
-            "p90": 0.21590709686279297
+            "max": 0.5791110992431641,
+            "median": 0.26661109924316406,
+            "min": 0.07911109924316406,
+            "p90": 0.39161109924316406
           },
           "units": "m/s"
         },
@@ -2044,10 +2044,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
+            "max": 32.4375,
+            "median": 21.59375,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 28.118750000000002
           },
           "units": "dBZ"
         },
@@ -2059,10 +2059,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.4375,
-            "median": 0.0625,
-            "min": 0.0625,
-            "p90": 0.125
+            "max": 1.1875,
+            "median": 0.375,
+            "min": 0.1875,
+            "p90": 0.625
           },
           "units": "m/s"
         },
@@ -2074,10 +2074,10 @@
           "source_type_of_level": "atmosphereSingleLayer",
           "summary": {
             "count": 492,
-            "max": 0.26518059527780125,
-            "median": 0.24057429606520284,
-            "min": 0.191361697640006,
-            "p90": 0.2504168157502422
+            "max": 0.7284443021759274,
+            "median": 0.6743104439082108,
+            "min": 0.5709639872152974,
+            "p90": 0.6989167431208092
           },
           "units": "in"
         },
@@ -2085,10 +2085,10 @@
           "method": "HRRR-derived from 700-mb temperature and dewpoint",
           "summary": {
             "count": 492,
-            "max": 29.20558599154899,
-            "median": 26.74051141435869,
-            "min": 24.705147696978546,
-            "p90": 28.41513927271369
+            "max": 100.0,
+            "median": 95.2747150448979,
+            "min": 74.68465657547138,
+            "p90": 100.0
           },
           "units": "percent"
         },
@@ -2100,10 +2100,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 114.0,
-            "median": 35.0,
-            "min": -10.0,
-            "p90": 64.0
+            "max": 309.1000061035156,
+            "median": 139.3000030517578,
+            "min": 44.5,
+            "p90": 224.58000335693367
           },
           "units": "m^2/s^2"
         },
@@ -2115,10 +2115,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 212.0,
-            "median": 159.0,
-            "min": 127.0,
-            "p90": 182.0
+            "max": 468.6000061035156,
+            "median": 304.0500030517578,
+            "min": 209.10000610351562,
+            "p90": 408.20001220703125
           },
           "units": "m^2/s^2"
         },
@@ -2130,10 +2130,10 @@
           "source_type_of_level": "surface",
           "summary": {
             "count": 492,
-            "max": 12.10430710334476,
-            "median": 6.931391927968962,
-            "min": 2.597327862113562,
-            "p90": 9.014538849944627
+            "max": 22.28895424943183,
+            "median": 9.566380155026774,
+            "min": 3.9740391582271886,
+            "p90": 13.746654850803438
           },
           "units": "mph"
         },
@@ -2145,10 +2145,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 0.30000001192092896,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 0.10000000149011612
           },
           "units": "m^2/s^2"
         },
@@ -2160,15 +2160,15 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
-            "min": 0.0,
-            "p90": 0.0
+            "max": 0.5848000049591064,
+            "median": 0.09600000083446503,
+            "min": 0.01599999889731407,
+            "p90": 0.24695999771356592
           },
           "units": "kg/m^2"
         }
       },
-      "valid_time": "2026-12-26T17:00:00+00:00"
+      "valid_time": "2026-12-27T17:00:00+00:00"
     },
     {
       "forecast_hour": 6,
@@ -2177,10 +2177,10 @@
           "method": "HRRR-derived vector wind difference from 10 m AGL to 500 mb; deep-layer shear proxy, not an exact 0-6 km AGL calculation",
           "summary": {
             "count": 492,
-            "max": 59.85421955267105,
-            "median": 54.59232078060349,
-            "min": 52.07203179440882,
-            "p90": 56.186098236140346
+            "max": 71.46532071521072,
+            "median": 55.7464048519582,
+            "min": 41.142168360697084,
+            "p90": 67.82176972619237
           },
           "units": "kt"
         },
@@ -2192,10 +2192,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
+            "max": 40.0,
+            "median": 10.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 20.0
           },
           "units": "J/kg"
         },
@@ -2207,10 +2207,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 60.0,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 20.0
           },
           "units": "J/kg"
         },
@@ -2222,7 +2222,7 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 10.0,
             "median": 0.0,
             "min": 0.0,
             "p90": 0.0
@@ -2254,7 +2254,7 @@
             "count": 492,
             "max": 0.0,
             "median": 0.0,
-            "min": 0.0,
+            "min": -11.0,
             "p90": 0.0
           },
           "units": "J/kg"
@@ -2299,7 +2299,7 @@
             "count": 492,
             "max": 0.0,
             "median": 0.0,
-            "min": 0.0,
+            "min": -2.0,
             "p90": 0.0
           },
           "units": "J/kg"
@@ -2312,10 +2312,10 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": -10.0,
-            "median": -10.0,
-            "min": -10.0,
-            "p90": -10.0
+            "max": 44.375,
+            "median": 33.9375,
+            "min": 9.375,
+            "p90": 40.493750000000006
           },
           "units": "dBZ"
         },
@@ -2323,10 +2323,10 @@
           "method": "HRRR-derived 700-mb temperature minus dewpoint",
           "summary": {
             "count": 492,
-            "max": 18.7078857421875,
-            "median": 17.9578857421875,
-            "min": 16.9578857421875,
-            "p90": 18.451635742187502
+            "max": 1.252838134765625,
+            "median": 0.065338134765625,
+            "min": -0.309661865234375,
+            "p90": 0.43408813476562713
           },
           "units": "K"
         },
@@ -2334,10 +2334,10 @@
           "method": "HRRR-derived using 2-m temperature and pressure-level interpolation to 3 km AGL",
           "summary": {
             "count": 492,
-            "max": 3.8490550344360486,
-            "median": 2.79754719855066,
-            "min": 2.197525581466531,
-            "p90": 3.352730506552026
+            "max": 4.504141623777343,
+            "median": 3.8203781876347405,
+            "min": 2.9271399478938065,
+            "p90": 4.216150178708496
           },
           "units": "K/km"
         },
@@ -2345,10 +2345,10 @@
           "method": "HRRR-derived from 700/500-mb temperature and geopotential height",
           "summary": {
             "count": 492,
-            "max": 6.2429423332214355,
-            "median": 6.18825626373291,
-            "min": 6.010166645050049,
-            "p90": 6.234595012664795
+            "max": 6.328779697418213,
+            "median": 5.966305255889893,
+            "min": 5.69524621963501,
+            "p90": 6.266714763641358
           },
           "units": "K/km"
         },
@@ -2375,10 +2375,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 8.497536502399859,
-            "median": 4.163472436544459,
-            "min": 0.5284508952901625,
-            "p90": 5.561557619078458
+            "max": 13.138930884615885,
+            "median": 6.707739044959485,
+            "min": 2.373674979104085,
+            "p90": 9.224292373520685
           },
           "units": "mph"
         },
@@ -2390,10 +2390,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.4147377014160156,
-            "median": 0.10223770141601562,
-            "min": 0.039737701416015625,
-            "p90": 0.16473770141601562
+            "max": 0.5580706596374512,
+            "median": 0.24557065963745117,
+            "min": 0.05807065963745117,
+            "p90": 0.37057065963745117
           },
           "units": "m/s"
         },
@@ -2405,10 +2405,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
-            "min": 0.0,
-            "p90": 0.0
+            "max": 34.1875,
+            "median": 26.6875,
+            "min": 12.375,
+            "p90": 30.8125
           },
           "units": "dBZ"
         },
@@ -2420,10 +2420,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.375,
-            "median": 0.125,
-            "min": 0.0625,
-            "p90": 0.1875
+            "max": 1.3125,
+            "median": 0.4375,
+            "min": 0.1875,
+            "p90": 0.6875
           },
           "units": "m/s"
         },
@@ -2435,10 +2435,10 @@
           "source_type_of_level": "atmosphereSingleLayer",
           "summary": {
             "count": 492,
-            "max": 0.2619203056876115,
-            "median": 0.23239274663249337,
-            "min": 0.18318014820729653,
-            "p90": 0.25158566001832033
+            "max": 0.7589651092769593,
+            "median": 0.6900674714816837,
+            "min": 0.5473509360486128,
+            "p90": 0.7245162903793215
           },
           "units": "in"
         },
@@ -2446,10 +2446,10 @@
           "method": "HRRR-derived from 700-mb temperature and dewpoint",
           "summary": {
             "count": 492,
-            "max": 26.545572856055028,
-            "median": 24.47850430463089,
-            "min": 22.97731667338163,
-            "p90": 25.601708790888072
+            "max": 100.0,
+            "median": 99.50679262447362,
+            "min": 90.93000542520487,
+            "p90": 100.0
           },
           "units": "percent"
         },
@@ -2461,10 +2461,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 113.0,
-            "median": 47.0,
-            "min": 13.0,
-            "p90": 69.0
+            "max": 279.70001220703125,
+            "median": 114.85000228881836,
+            "min": 5.699999809265137,
+            "p90": 206.06999664306645
           },
           "units": "m^2/s^2"
         },
@@ -2476,10 +2476,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 198.0,
-            "median": 147.0,
-            "min": 126.0,
-            "p90": 170.0
+            "max": 530.2000122070312,
+            "median": 351.4499969482422,
+            "min": 178.39999389648438,
+            "p90": 461.7699890136719
           },
           "units": "m^2/s^2"
         },
@@ -2491,10 +2491,10 @@
           "source_type_of_level": "surface",
           "summary": {
             "count": 492,
-            "max": 12.28167785434271,
-            "median": 6.4097200876999105,
-            "min": 1.9358477702546968,
-            "p90": 9.48550748927471
+            "max": 17.958316277331235,
+            "median": 10.059134996014135,
+            "min": 2.020145329775429,
+            "p90": 14.323294802742835
           },
           "units": "mph"
         },
@@ -2506,10 +2506,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
+            "max": 0.20000000298023224,
+            "median": 0.10000000149011612,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 0.19000000283122404
           },
           "units": "m^2/s^2"
         },
@@ -2521,15 +2521,15 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
-            "min": 0.0,
-            "p90": 0.0
+            "max": 1.7935999631881714,
+            "median": 0.42080000042915344,
+            "min": 0.04320000112056732,
+            "p90": 0.8863200008869174
           },
           "units": "kg/m^2"
         }
       },
-      "valid_time": "2026-12-26T18:00:00+00:00"
+      "valid_time": "2026-12-27T18:00:00+00:00"
     },
     {
       "forecast_hour": 7,
@@ -2538,10 +2538,10 @@
           "method": "HRRR-derived vector wind difference from 10 m AGL to 500 mb; deep-layer shear proxy, not an exact 0-6 km AGL calculation",
           "summary": {
             "count": 492,
-            "max": 56.59316561810236,
-            "median": 52.37987444022948,
-            "min": 49.79895688048409,
-            "p90": 53.687202430629725
+            "max": 61.12413234229154,
+            "median": 49.6366040821226,
+            "min": 41.097198445501434,
+            "p90": 54.55586218837155
           },
           "units": "kt"
         },
@@ -2553,10 +2553,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
+            "max": 30.0,
+            "median": 10.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 20.0
           },
           "units": "J/kg"
         },
@@ -2568,10 +2568,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 10.0,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 10.0
           },
           "units": "J/kg"
         },
@@ -2583,10 +2583,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 10.0,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 10.0
           },
           "units": "J/kg"
         },
@@ -2598,7 +2598,7 @@
           "source_type_of_level": "surface",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 10.0,
             "median": 0.0,
             "min": 0.0,
             "p90": 0.0
@@ -2645,7 +2645,7 @@
             "count": 492,
             "max": 0.0,
             "median": 0.0,
-            "min": 0.0,
+            "min": -1.0,
             "p90": 0.0
           },
           "units": "J/kg"
@@ -2660,7 +2660,7 @@
             "count": 492,
             "max": 0.0,
             "median": 0.0,
-            "min": 0.0,
+            "min": -2.0,
             "p90": 0.0
           },
           "units": "J/kg"
@@ -2673,10 +2673,10 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": -10.0,
-            "median": -10.0,
-            "min": -10.0,
-            "p90": -10.0
+            "max": 47.0,
+            "median": 41.8125,
+            "min": 27.0625,
+            "p90": 44.931250000000006
           },
           "units": "dBZ"
         },
@@ -2684,10 +2684,10 @@
           "method": "HRRR-derived 700-mb temperature minus dewpoint",
           "summary": {
             "count": 492,
-            "max": 20.354034423828125,
-            "median": 19.416534423828125,
-            "min": 18.666534423828125,
-            "p90": 19.916534423828125
+            "max": 0.591339111328125,
+            "median": 0.091339111328125,
+            "min": -0.096160888671875,
+            "p90": 0.341339111328125
           },
           "units": "K"
         },
@@ -2695,10 +2695,10 @@
           "method": "HRRR-derived using 2-m temperature and pressure-level interpolation to 3 km AGL",
           "summary": {
             "count": 492,
-            "max": 3.911236538737569,
-            "median": 2.958947734307931,
-            "min": 2.460210669939746,
-            "p90": 3.385512752866464
+            "max": 4.59957689882818,
+            "median": 3.4479944020371818,
+            "min": 2.958638359948433,
+            "p90": 3.88097565980597
           },
           "units": "K/km"
         },
@@ -2706,10 +2706,10 @@
           "method": "HRRR-derived from 700/500-mb temperature and geopotential height",
           "summary": {
             "count": 492,
-            "max": 6.3019938468933105,
-            "median": 6.234531402587891,
-            "min": 6.100653171539307,
-            "p90": 6.260474491119385
+            "max": 6.203912734985352,
+            "median": 5.973315954208374,
+            "min": 5.505313873291016,
+            "p90": 6.152196979522705
           },
           "units": "K/km"
         },
@@ -2721,10 +2721,10 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
+            "max": 0.041999999433755875,
+            "median": 0.032999999821186066,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 0.03999999910593033
           },
           "units": "dimensionless"
         },
@@ -2736,10 +2736,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 8.546303939034269,
-            "median": 4.352048124768683,
-            "min": 0.5772181985927799,
-            "p90": 5.750133573966269
+            "max": 11.287243475466848,
+            "median": 7.232795912791076,
+            "min": 2.758923328682276,
+            "p90": 9.749349774679448
           },
           "units": "mph"
         },
@@ -2751,10 +2751,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.4573345184326172,
-            "median": 0.08233451843261719,
-            "min": 0.019834518432617188,
-            "p90": 0.2073345184326172
+            "max": 0.6100397109985352,
+            "median": 0.23503971099853516,
+            "min": 0.047539710998535156,
+            "p90": 0.48503971099853516
           },
           "units": "m/s"
         },
@@ -2766,10 +2766,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
-            "min": 0.0,
-            "p90": 0.0
+            "max": 39.5625,
+            "median": 29.3125,
+            "min": 22.0,
+            "p90": 32.868750000000006
           },
           "units": "dBZ"
         },
@@ -2781,10 +2781,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.375,
-            "median": 0.125,
-            "min": 0.0625,
-            "p90": 0.1875
+            "max": 1.3125,
+            "median": 0.6875,
+            "min": 0.1875,
+            "p90": 1.0
           },
           "units": "m/s"
         },
@@ -2796,10 +2796,10 @@
           "source_type_of_level": "atmosphereSingleLayer",
           "summary": {
             "count": 492,
-            "max": 0.25733934612724724,
-            "median": 0.22781178707212912,
-            "min": 0.1736779288044126,
-            "p90": 0.24749682644220788
+            "max": 0.7485349159541093,
+            "median": 0.6993223175289124,
+            "min": 0.5221569631982037,
+            "p90": 0.7239286167415108
           },
           "units": "in"
         },
@@ -2807,10 +2807,10 @@
           "method": "HRRR-derived from 700-mb temperature and dewpoint",
           "summary": {
             "count": 492,
-            "max": 23.04637346809891,
-            "median": 21.63773304550312,
-            "min": 20.008555685985876,
-            "p90": 22.47441212194051
+            "max": 100.0,
+            "median": 99.30892579767526,
+            "min": 95.5835739069644,
+            "p90": 100.0
           },
           "units": "percent"
         },
@@ -2822,10 +2822,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 110.0,
-            "median": 56.0,
-            "min": 24.0,
-            "p90": 76.0
+            "max": 236.5,
+            "median": 55.04999923706055,
+            "min": -0.8999999761581421,
+            "p90": 109.87000122070313
           },
           "units": "m^2/s^2"
         },
@@ -2837,10 +2837,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 196.0,
-            "median": 148.5,
-            "min": 124.0,
-            "p90": 172.0
+            "max": 481.0,
+            "median": 321.0,
+            "min": 96.0,
+            "p90": 423.0
           },
           "units": "m^2/s^2"
         },
@@ -2852,10 +2852,10 @@
           "source_type_of_level": "surface",
           "summary": {
             "count": 492,
-            "max": 12.391348054089871,
-            "median": 7.358241396967471,
-            "min": 3.443602885872271,
-            "p90": 9.73498620727527
+            "max": 15.382500700039255,
+            "median": 7.133798123088657,
+            "min": 0.2831808620038504,
+            "p90": 11.607670707197457
           },
           "units": "mph"
         },
@@ -2867,10 +2867,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
+            "max": 0.20000000298023224,
+            "median": 0.10000000149011612,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 0.20000000298023224
           },
           "units": "m^2/s^2"
         },
@@ -2882,15 +2882,15 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
-            "min": 0.0,
-            "p90": 0.0
+            "max": 2.0815999507904053,
+            "median": 0.8024000227451324,
+            "min": 0.2856000065803528,
+            "p90": 1.359840023517609
           },
           "units": "kg/m^2"
         }
       },
-      "valid_time": "2026-12-26T19:00:00+00:00"
+      "valid_time": "2026-12-27T19:00:00+00:00"
     },
     {
       "forecast_hour": 8,
@@ -2899,10 +2899,10 @@
           "method": "HRRR-derived vector wind difference from 10 m AGL to 500 mb; deep-layer shear proxy, not an exact 0-6 km AGL calculation",
           "summary": {
             "count": 492,
-            "max": 55.05926045772272,
-            "median": 50.000645984621585,
-            "min": 46.910440957181585,
-            "p90": 51.4632179122007
+            "max": 61.169179767196624,
+            "median": 56.61621728292375,
+            "min": 47.305766038958986,
+            "p90": 59.106474579709214
           },
           "units": "kt"
         },
@@ -2914,10 +2914,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
+            "max": 20.0,
+            "median": 10.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 10.0
           },
           "units": "J/kg"
         },
@@ -2929,10 +2929,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 30.0,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 10.0
           },
           "units": "J/kg"
         },
@@ -2944,10 +2944,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 10.0,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 10.0
           },
           "units": "J/kg"
         },
@@ -2959,7 +2959,7 @@
           "source_type_of_level": "surface",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 10.0,
             "median": 0.0,
             "min": 0.0,
             "p90": 0.0
@@ -2991,7 +2991,7 @@
             "count": 492,
             "max": 0.0,
             "median": 0.0,
-            "min": 0.0,
+            "min": -2.0,
             "p90": 0.0
           },
           "units": "J/kg"
@@ -3034,10 +3034,10 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": -10.0,
-            "median": -10.0,
-            "min": -10.0,
-            "p90": -10.0
+            "max": 46.5,
+            "median": 34.6875,
+            "min": 18.3125,
+            "p90": 41.531250000000014
           },
           "units": "dBZ"
         },
@@ -3045,10 +3045,10 @@
           "method": "HRRR-derived 700-mb temperature minus dewpoint",
           "summary": {
             "count": 492,
-            "max": 21.375885009765625,
-            "median": 20.688385009765625,
-            "min": 19.875885009765625,
-            "p90": 21.063385009765625
+            "max": 1.612823486328125,
+            "median": 0.800323486328125,
+            "min": -0.074676513671875,
+            "p90": 1.237823486328125
           },
           "units": "K"
         },
@@ -3056,10 +3056,10 @@
           "method": "HRRR-derived using 2-m temperature and pressure-level interpolation to 3 km AGL",
           "summary": {
             "count": 492,
-            "max": 3.87707540921366,
-            "median": 3.0748670976965022,
-            "min": 2.5733945457849168,
-            "p90": 3.3463606579739444
+            "max": 4.656749636177494,
+            "median": 3.224713539123665,
+            "min": 2.8745191098377254,
+            "p90": 3.7881454671310397
           },
           "units": "K/km"
         },
@@ -3067,10 +3067,10 @@
           "method": "HRRR-derived from 700/500-mb temperature and geopotential height",
           "summary": {
             "count": 492,
-            "max": 6.389136791229248,
-            "median": 6.318923473358154,
-            "min": 6.254055500030518,
-            "p90": 6.342154502868652
+            "max": 5.929376602172852,
+            "median": 5.557318687438965,
+            "min": 5.370631694793701,
+            "p90": 5.805699443817138
           },
           "units": "K/km"
         },
@@ -3082,10 +3082,10 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
+            "max": 0.04500000178813934,
+            "median": 0.03200000151991844,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 0.03799999877810478
           },
           "units": "dimensionless"
         },
@@ -3097,10 +3097,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 7.36313147381022,
-            "median": 4.846578145249019,
-            "min": 1.0717482857390128,
-            "p90": 5.965046291276219
+            "max": 11.69370384666862,
+            "median": 5.821746080025822,
+            "min": 1.487682014170422,
+            "p90": 9.023361148028686
           },
           "units": "mph"
         },
@@ -3112,10 +3112,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.4447498321533203,
-            "median": 0.06974983215332031,
-            "min": 0.0072498321533203125,
-            "p90": 0.1947498321533203
+            "max": 0.6169123649597168,
+            "median": 0.2419123649597168,
+            "min": 0.1169123649597168,
+            "p90": 0.3669123649597168
           },
           "units": "m/s"
         },
@@ -3127,10 +3127,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
-            "min": 0.0,
-            "p90": 0.0
+            "max": 40.625,
+            "median": 32.34375,
+            "min": 16.8125,
+            "p90": 36.0
           },
           "units": "dBZ"
         },
@@ -3142,10 +3142,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.4375,
-            "median": 0.125,
-            "min": 0.0625,
-            "p90": 0.1875
+            "max": 0.9375,
+            "median": 0.4375,
+            "min": 0.1875,
+            "p90": 0.625
           },
           "units": "m/s"
         },
@@ -3157,10 +3157,10 @@
           "source_type_of_level": "atmosphereSingleLayer",
           "summary": {
             "count": 492,
-            "max": 0.27997961194496457,
-            "median": 0.2307670135197677,
-            "min": 0.17171189540953147,
-            "p90": 0.25045205288984645
+            "max": 0.7590271356537586,
+            "median": 0.690129497858483,
+            "min": 0.5080429212314876,
+            "p90": 0.7339287104569083
           },
           "units": "in"
         },
@@ -3168,10 +3168,10 @@
           "method": "HRRR-derived from 700-mb temperature and dewpoint",
           "summary": {
             "count": 492,
-            "max": 20.750189691300893,
-            "median": 19.463164439880035,
-            "min": 18.335341074238205,
-            "p90": 20.35795675849051
+            "max": 100.0,
+            "median": 94.10362833454832,
+            "min": 88.38698696718134,
+            "p90": 98.67852260392931
           },
           "units": "percent"
         },
@@ -3183,10 +3183,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 115.0,
-            "median": 62.0,
-            "min": 31.0,
-            "p90": 77.90000000000003
+            "max": 160.89999389648438,
+            "median": 68.25,
+            "min": -6.900000095367432,
+            "p90": 113.08999862670899
           },
           "units": "m^2/s^2"
         },
@@ -3198,10 +3198,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 186.0,
-            "median": 144.0,
-            "min": 112.0,
-            "p90": 163.90000000000003
+            "max": 434.0,
+            "median": 141.0,
+            "min": 73.0,
+            "p90": 365.90000000000003
           },
           "units": "m^2/s^2"
         },
@@ -3213,10 +3213,10 @@
           "source_type_of_level": "surface",
           "summary": {
             "count": 492,
-            "max": 12.357881774028527,
-            "median": 7.884008656592555,
-            "min": 3.6897531089905553,
-            "p90": 9.421902890707127
+            "max": 19.079913987205448,
+            "median": 7.196189935666447,
+            "min": 1.3242323023554405,
+            "p90": 12.788530665802446
           },
           "units": "mph"
         },
@@ -3228,7 +3228,7 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 1.0,
             "median": 0.0,
             "min": 0.0,
             "p90": 0.0
@@ -3243,15 +3243,15 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
-            "min": 0.0,
-            "p90": 0.0
+            "max": 1.785599946975708,
+            "median": 0.36480000615119934,
+            "min": 0.13600000739097595,
+            "p90": 0.8022400081157688
           },
           "units": "kg/m^2"
         }
       },
-      "valid_time": "2026-12-26T20:00:00+00:00"
+      "valid_time": "2026-12-27T20:00:00+00:00"
     },
     {
       "forecast_hour": 9,
@@ -3260,10 +3260,10 @@
           "method": "HRRR-derived vector wind difference from 10 m AGL to 500 mb; deep-layer shear proxy, not an exact 0-6 km AGL calculation",
           "summary": {
             "count": 492,
-            "max": 54.23625269087727,
-            "median": 48.21723249285013,
-            "min": 44.61982435829289,
-            "p90": 49.813241051834524
+            "max": 65.54118967814283,
+            "median": 58.88017828057611,
+            "min": 46.84724062344884,
+            "p90": 61.822603797582154
           },
           "units": "kt"
         },
@@ -3275,10 +3275,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 10.0,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 10.0
           },
           "units": "J/kg"
         },
@@ -3290,7 +3290,7 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 10.0,
             "median": 0.0,
             "min": 0.0,
             "p90": 0.0
@@ -3305,10 +3305,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 10.0,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 10.0
           },
           "units": "J/kg"
         },
@@ -3395,10 +3395,10 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": -10.0,
-            "median": -10.0,
-            "min": -10.0,
-            "p90": -10.0
+            "max": 43.5,
+            "median": 28.8125,
+            "min": 19.625,
+            "p90": 34.625
           },
           "units": "dBZ"
         },
@@ -3406,10 +3406,10 @@
           "method": "HRRR-derived 700-mb temperature minus dewpoint",
           "summary": {
             "count": 492,
-            "max": 22.20440673828125,
-            "median": 21.82940673828125,
-            "min": 21.32940673828125,
-            "p90": 22.07940673828125
+            "max": 1.870819091796875,
+            "median": 0.870819091796875,
+            "min": -0.004180908203125,
+            "p90": 1.2395690917968771
           },
           "units": "K"
         },
@@ -3417,10 +3417,10 @@
           "method": "HRRR-derived using 2-m temperature and pressure-level interpolation to 3 km AGL",
           "summary": {
             "count": 492,
-            "max": 3.671715439618121,
-            "median": 2.8225700350233938,
-            "min": 2.355030623375588,
-            "p90": 3.083422118783648
+            "max": 4.7463394036215805,
+            "median": 3.5045859860786286,
+            "min": 3.126164496206002,
+            "p90": 4.008561451702716
           },
           "units": "K/km"
         },
@@ -3428,10 +3428,10 @@
           "method": "HRRR-derived from 700/500-mb temperature and geopotential height",
           "summary": {
             "count": 492,
-            "max": 6.581583023071289,
-            "median": 6.51510763168335,
-            "min": 6.439591884613037,
-            "p90": 6.556439208984375
+            "max": 5.640559196472168,
+            "median": 5.374447584152222,
+            "min": 5.27003812789917,
+            "p90": 5.503936052322388
           },
           "units": "K/km"
         },
@@ -3443,10 +3443,10 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 0.03500000014901161,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 0.02500000037252903
           },
           "units": "dimensionless"
         },
@@ -3458,10 +3458,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 7.573124781282945,
-            "median": 4.916762934468345,
-            "min": 0.5826989352788421,
-            "p90": 6.035231080495545
+            "max": 10.585611047451197,
+            "median": 5.552504390328797,
+            "min": 2.0572914339937967,
+            "p90": 8.488483273650196
           },
           "units": "mph"
         },
@@ -3473,10 +3473,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.4320344924926758,
-            "median": 0.11953449249267578,
-            "min": 0.0,
-            "p90": 0.18203449249267578
+            "max": 0.5969753265380859,
+            "median": 0.22197532653808594,
+            "min": 0.09697532653808594,
+            "p90": 0.34697532653808594
           },
           "units": "m/s"
         },
@@ -3488,10 +3488,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
-            "min": 0.0,
-            "p90": 0.0
+            "max": 37.75,
+            "median": 29.53125,
+            "min": 16.875,
+            "p90": 34.375
           },
           "units": "dBZ"
         },
@@ -3503,10 +3503,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.4375,
-            "median": 0.125,
-            "min": 0.0625,
-            "p90": 0.24375000000000213
+            "max": 0.9375,
+            "median": 0.375,
+            "min": 0.25,
+            "p90": 0.5625
           },
           "units": "m/s"
         },
@@ -3518,10 +3518,10 @@
           "source_type_of_level": "atmosphereSingleLayer",
           "summary": {
             "count": 492,
-            "max": 0.28507135045810006,
-            "median": 0.23093749219038354,
-            "min": 0.16696111423762763,
-            "p90": 0.2604650512455017
+            "max": 0.7683632317490465,
+            "median": 0.6945443341112513,
+            "min": 0.49277268056794415,
+            "p90": 0.7240718931663693
           },
           "units": "in"
         },
@@ -3529,10 +3529,10 @@
           "method": "HRRR-derived from 700-mb temperature and dewpoint",
           "summary": {
             "count": 492,
-            "max": 18.363592988765543,
-            "median": 17.61508835348842,
-            "min": 17.19005234297226,
-            "p90": 17.96760311084368
+            "max": 100.0,
+            "median": 93.54569629239464,
+            "min": 86.58008419308257,
+            "p90": 98.14191739162275
           },
           "units": "percent"
         },
@@ -3544,10 +3544,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 121.0,
-            "median": 58.0,
-            "min": 32.0,
-            "p90": 75.0
+            "max": 99.5,
+            "median": 45.400001525878906,
+            "min": 4.699999809265137,
+            "p90": 75.30000305175781
           },
           "units": "m^2/s^2"
         },
@@ -3559,10 +3559,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 173.0,
-            "median": 132.0,
-            "min": 99.0,
-            "p90": 149.0
+            "max": 237.0,
+            "median": 78.0,
+            "min": 6.0,
+            "p90": 113.0
           },
           "units": "m^2/s^2"
         },
@@ -3574,10 +3574,10 @@
           "source_type_of_level": "surface",
           "summary": {
             "count": 492,
-            "max": 11.599654799797902,
-            "median": 8.104442376790075,
-            "min": 3.0713357196676756,
-            "p90": 9.642335544250303
+            "max": 15.880071485392417,
+            "median": 8.749837054469017,
+            "min": 2.1788368298910115,
+            "p90": 12.245050010804018
           },
           "units": "mph"
         },
@@ -3604,15 +3604,15 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
-            "min": 0.0,
-            "p90": 0.0
+            "max": 1.0180000066757202,
+            "median": 0.23800000548362732,
+            "min": 0.13200001418590546,
+            "p90": 0.4576000034809114
           },
           "units": "kg/m^2"
         }
       },
-      "valid_time": "2026-12-26T21:00:00+00:00"
+      "valid_time": "2026-12-27T21:00:00+00:00"
     },
     {
       "forecast_hour": 10,
@@ -3621,10 +3621,10 @@
           "method": "HRRR-derived vector wind difference from 10 m AGL to 500 mb; deep-layer shear proxy, not an exact 0-6 km AGL calculation",
           "summary": {
             "count": 492,
-            "max": 53.14498194801747,
-            "median": 46.867238920216614,
-            "min": 42.474309577011574,
-            "p90": 48.64270577409435
+            "max": 66.12054892867182,
+            "median": 60.5689838386599,
+            "min": 50.8724069081731,
+            "p90": 63.69593713859068
           },
           "units": "kt"
         },
@@ -3636,10 +3636,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 10.0,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 10.0
           },
           "units": "J/kg"
         },
@@ -3651,7 +3651,7 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 20.0,
             "median": 0.0,
             "min": 0.0,
             "p90": 0.0
@@ -3666,10 +3666,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 10.0,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 10.0
           },
           "units": "J/kg"
         },
@@ -3756,10 +3756,10 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": -10.0,
-            "median": -10.0,
-            "min": -10.0,
-            "p90": -10.0
+            "max": 39.0,
+            "median": 25.34375,
+            "min": 13.75,
+            "p90": 31.375
           },
           "units": "dBZ"
         },
@@ -3767,10 +3767,10 @@
           "method": "HRRR-derived 700-mb temperature minus dewpoint",
           "summary": {
             "count": 492,
-            "max": 22.304779052734375,
-            "median": 21.929779052734375,
-            "min": 21.554779052734375,
-            "p90": 22.117279052734375
+            "max": 3.24090576171875,
+            "median": 1.49090576171875,
+            "min": -0.19659423828125,
+            "p90": 2.17840576171875
           },
           "units": "K"
         },
@@ -3778,10 +3778,10 @@
           "method": "HRRR-derived using 2-m temperature and pressure-level interpolation to 3 km AGL",
           "summary": {
             "count": 492,
-            "max": 3.125769284279594,
-            "median": 2.310419426496206,
-            "min": 1.9222331530560648,
-            "p90": 2.5891122581336368
+            "max": 4.60081389331621,
+            "median": 3.558047237011872,
+            "min": 3.2224603084424266,
+            "p90": 4.132955729007751
           },
           "units": "K/km"
         },
@@ -3789,10 +3789,10 @@
           "method": "HRRR-derived from 700/500-mb temperature and geopotential height",
           "summary": {
             "count": 492,
-            "max": 6.6143035888671875,
-            "median": 6.567761421203613,
-            "min": 6.517928600311279,
-            "p90": 6.592531681060791
+            "max": 5.504189491271973,
+            "median": 5.35644268989563,
+            "min": 5.295423984527588,
+            "p90": 5.434356260299682
           },
           "units": "K/km"
         },
@@ -3804,7 +3804,7 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 0.03099999949336052,
             "median": 0.0,
             "min": 0.0,
             "p90": 0.0
@@ -3819,10 +3819,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 7.4261270127470445,
-            "median": 4.629956647679045,
-            "min": 1.134743691344045,
-            "p90": 5.748424793706245
+            "max": 12.143611182634016,
+            "median": 6.411461934244617,
+            "min": 1.7977806985506244,
+            "p90": 9.347440817566017
           },
           "units": "mph"
         },
@@ -3834,10 +3834,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.4376182556152344,
-            "median": 0.12511825561523438,
-            "min": 0.000118255615234375,
-            "p90": 0.18761825561523438
+            "max": 0.5391054153442383,
+            "median": 0.22660541534423828,
+            "min": 0.10160541534423828,
+            "p90": 0.3516054153442383
           },
           "units": "m/s"
         },
@@ -3849,10 +3849,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
-            "min": 0.0,
-            "p90": 0.0
+            "max": 36.875,
+            "median": 27.84375,
+            "min": 17.9375,
+            "p90": 31.493750000000002
           },
           "units": "dBZ"
         },
@@ -3864,10 +3864,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.4375,
-            "median": 0.125,
-            "min": 0.0625,
-            "p90": 0.1875
+            "max": 0.9375,
+            "median": 0.375,
+            "min": 0.1875,
+            "p90": 0.5
           },
           "units": "m/s"
         },
@@ -3879,10 +3879,10 @@
           "source_type_of_level": "atmosphereSingleLayer",
           "summary": {
             "count": 492,
-            "max": 0.2953137375238373,
-            "median": 0.2411798792561208,
-            "min": 0.16736098161832555,
-            "p90": 0.2657861784687192
+            "max": 0.7608722326323741,
+            "median": 0.6722895554670199,
+            "min": 0.4852816814512718,
+            "p90": 0.716580894049697
           },
           "units": "in"
         },
@@ -3890,10 +3890,10 @@
           "method": "HRRR-derived from 700-mb temperature and dewpoint",
           "summary": {
             "count": 492,
-            "max": 18.066307182395704,
-            "median": 17.4519021631948,
-            "min": 16.9038657904466,
-            "p90": 17.679140298516938
+            "max": 100.0,
+            "median": 89.14552233256927,
+            "min": 77.80431028248681,
+            "p90": 94.03733445636882
           },
           "units": "percent"
         },
@@ -3905,10 +3905,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 89.9000015258789,
-            "median": 56.70000076293945,
-            "min": 28.399999618530273,
-            "p90": 68.5999984741211
+            "max": 90.69999694824219,
+            "median": 26.399999618530273,
+            "min": -50.5,
+            "p90": 58.55999870300295
           },
           "units": "m^2/s^2"
         },
@@ -3920,10 +3920,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 160.0,
-            "median": 124.0,
-            "min": 96.0,
-            "p90": 134.0
+            "max": 102.0,
+            "median": 23.0,
+            "min": -85.0,
+            "p90": 77.0
           },
           "units": "m^2/s^2"
         },
@@ -3935,10 +3935,10 @@
           "source_type_of_level": "surface",
           "summary": {
             "count": 492,
-            "max": 12.143812780305144,
-            "median": 6.691280568422544,
-            "min": 1.3785571414569302,
-            "p90": 8.788408342223544
+            "max": 18.440559239752716,
+            "median": 12.288985503257459,
+            "min": 1.803346500920667,
+            "p90": 16.48324105085946
           },
           "units": "mph"
         },
@@ -3965,15 +3965,15 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
-            "min": 0.0,
-            "p90": 0.0
+            "max": 0.6380000114440918,
+            "median": 0.1860000044107437,
+            "min": 0.09200000762939453,
+            "p90": 0.31200000643730164
           },
           "units": "kg/m^2"
         }
       },
-      "valid_time": "2026-12-26T22:00:00+00:00"
+      "valid_time": "2026-12-27T22:00:00+00:00"
     },
     {
       "forecast_hour": 11,
@@ -3982,10 +3982,10 @@
           "method": "HRRR-derived vector wind difference from 10 m AGL to 500 mb; deep-layer shear proxy, not an exact 0-6 km AGL calculation",
           "summary": {
             "count": 492,
-            "max": 50.76385889381409,
-            "median": 44.87126974791363,
-            "min": 39.14256149317945,
-            "p90": 47.51559578282655
+            "max": 64.28899683216166,
+            "median": 58.249390169426945,
+            "min": 45.855810576389,
+            "p90": 61.845366652226495
           },
           "units": "kt"
         },
@@ -3997,10 +3997,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 20.0,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 10.0
           },
           "units": "J/kg"
         },
@@ -4027,10 +4027,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 10.0,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 10.0
           },
           "units": "J/kg"
         },
@@ -4117,10 +4117,10 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": -10.0,
-            "median": -10.0,
-            "min": -10.0,
-            "p90": -10.0
+            "max": 35.0,
+            "median": 27.875,
+            "min": 15.75,
+            "p90": 30.875
           },
           "units": "dBZ"
         },
@@ -4128,10 +4128,10 @@
           "method": "HRRR-derived 700-mb temperature minus dewpoint",
           "summary": {
             "count": 492,
-            "max": 22.813079833984375,
-            "median": 22.063079833984375,
-            "min": 21.250579833984375,
-            "p90": 22.563079833984375
+            "max": 2.356231689453125,
+            "median": 1.293731689453125,
+            "min": 0.293731689453125,
+            "p90": 1.9749816894531271
           },
           "units": "K"
         },
@@ -4139,10 +4139,10 @@
           "method": "HRRR-derived using 2-m temperature and pressure-level interpolation to 3 km AGL",
           "summary": {
             "count": 492,
-            "max": 2.4975309029693826,
-            "median": 1.6849551225550292,
-            "min": 1.3570208576982548,
-            "p90": 2.016524308875131
+            "max": 4.820363678719938,
+            "median": 3.783051115060222,
+            "min": 3.2438531008442815,
+            "p90": 4.2277356914051785
           },
           "units": "K/km"
         },
@@ -4150,10 +4150,10 @@
           "method": "HRRR-derived from 700/500-mb temperature and geopotential height",
           "summary": {
             "count": 492,
-            "max": 6.6609296798706055,
-            "median": 6.620707988739014,
-            "min": 6.550337791442871,
-            "p90": 6.639342784881592
+            "max": 5.451165676116943,
+            "median": 5.300523042678833,
+            "min": 5.140841960906982,
+            "p90": 5.379146099090576
           },
           "units": "K/km"
         },
@@ -4180,10 +4180,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 6.7499348241769095,
-            "median": 4.093572710698723,
-            "min": 0.7381682726171236,
-            "p90": 4.932424086882709
+            "max": 12.084063070538889,
+            "median": 6.491722873730062,
+            "min": 1.5984246015292691,
+            "p90": 9.148084187217489
           },
           "units": "mph"
         },
@@ -4195,10 +4195,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.4337167739868164,
-            "median": 0.1212167739868164,
-            "min": 0.0,
-            "p90": 0.1837167739868164
+            "max": 0.7387933731079102,
+            "median": 0.30129337310791016,
+            "min": 0.11379337310791016,
+            "p90": 0.42629337310791016
           },
           "units": "m/s"
         },
@@ -4210,10 +4210,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
-            "min": 0.0,
-            "p90": 0.0
+            "max": 35.0625,
+            "median": 26.0,
+            "min": 12.6875,
+            "p90": 28.868750000000002
           },
           "units": "dBZ"
         },
@@ -4225,10 +4225,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.375,
-            "median": 0.125,
-            "min": 0.0625,
-            "p90": 0.1875
+            "max": 1.125,
+            "median": 0.625,
+            "min": 0.4375,
+            "p90": 0.8125
           },
           "units": "m/s"
         },
@@ -4240,10 +4240,10 @@
           "source_type_of_level": "atmosphereSingleLayer",
           "summary": {
             "count": 492,
-            "max": 0.29406609497671055,
-            "median": 0.24485349655151367,
-            "min": 0.1710345989137184,
-            "p90": 0.2694597957641121
+            "max": 0.7479807335560716,
+            "median": 0.6593980563907172,
+            "min": 0.46254762514369696,
+            "p90": 0.6987681351308748
           },
           "units": "in"
         },
@@ -4251,10 +4251,10 @@
           "method": "HRRR-derived from 700-mb temperature and dewpoint",
           "summary": {
             "count": 492,
-            "max": 18.502488254167513,
-            "median": 17.33341389738871,
-            "min": 16.246615505442634,
-            "p90": 18.00725830897809
+            "max": 97.75400290180916,
+            "median": 90.54117242443607,
+            "min": 83.34532440767282,
+            "p90": 94.4916285851321
           },
           "units": "percent"
         },
@@ -4266,10 +4266,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 85.69999694824219,
-            "median": 45.54999923706055,
-            "min": 20.399999618530273,
-            "p90": 61.900001525878906
+            "max": 46.70000076293945,
+            "median": -8.400000095367432,
+            "min": -102.9000015258789,
+            "p90": 24.700000762939453
           },
           "units": "m^2/s^2"
         },
@@ -4281,10 +4281,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 148.0,
-            "median": 111.0,
-            "min": 92.0,
-            "p90": 124.0
+            "max": 46.0,
+            "median": -27.0,
+            "min": -106.0,
+            "p90": 17.0
           },
           "units": "m^2/s^2"
         },
@@ -4296,10 +4296,10 @@
           "source_type_of_level": "surface",
           "summary": {
             "count": 492,
-            "max": 10.171594496872384,
-            "median": 5.557913927837357,
-            "min": 0.3849987524615579,
-            "p90": 7.235616146878157
+            "max": 19.69982789257378,
+            "median": 11.87055087038338,
+            "min": 0.9654863799522829,
+            "p90": 16.330442602666842
           },
           "units": "mph"
         },
@@ -4326,15 +4326,15 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
-            "min": 0.0,
-            "p90": 0.0
+            "max": 0.3499999940395355,
+            "median": 0.20400001108646393,
+            "min": 0.08400000631809235,
+            "p90": 0.27180001437664036
           },
           "units": "kg/m^2"
         }
       },
-      "valid_time": "2026-12-26T23:00:00+00:00"
+      "valid_time": "2026-12-27T23:00:00+00:00"
     },
     {
       "forecast_hour": 12,
@@ -4343,10 +4343,10 @@
           "method": "HRRR-derived vector wind difference from 10 m AGL to 500 mb; deep-layer shear proxy, not an exact 0-6 km AGL calculation",
           "summary": {
             "count": 492,
-            "max": 47.80564993289156,
-            "median": 42.580638875551344,
-            "min": 37.28498172705649,
-            "p90": 45.07708747802295
+            "max": 59.28904193351706,
+            "median": 50.42313162998424,
+            "min": 40.263386096182,
+            "p90": 56.147921123628855
           },
           "units": "kt"
         },
@@ -4358,7 +4358,7 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 10.0,
             "median": 0.0,
             "min": 0.0,
             "p90": 0.0
@@ -4388,10 +4388,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 10.0,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 10.0
           },
           "units": "J/kg"
         },
@@ -4420,7 +4420,7 @@
             "count": 492,
             "max": 0.0,
             "median": 0.0,
-            "min": 0.0,
+            "min": -5.0,
             "p90": 0.0
           },
           "units": "J/kg"
@@ -4478,10 +4478,10 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": -10.0,
-            "median": -10.0,
-            "min": -10.0,
-            "p90": -10.0
+            "max": 32.9375,
+            "median": 20.65625,
+            "min": 7.375,
+            "p90": 28.056250000000002
           },
           "units": "dBZ"
         },
@@ -4489,10 +4489,10 @@
           "method": "HRRR-derived 700-mb temperature minus dewpoint",
           "summary": {
             "count": 492,
-            "max": 22.694244384765625,
-            "median": 21.381744384765625,
-            "min": 20.631744384765625,
-            "p90": 22.569244384765625
+            "max": 3.195526123046875,
+            "median": 1.820526123046875,
+            "min": 0.570526123046875,
+            "p90": 2.508026123046875
           },
           "units": "K"
         },
@@ -4500,10 +4500,10 @@
           "method": "HRRR-derived using 2-m temperature and pressure-level interpolation to 3 km AGL",
           "summary": {
             "count": 492,
-            "max": 2.6611832820498194,
-            "median": 1.5038368136976694,
-            "min": 1.0676102694602225,
-            "p90": 1.9194643168693688
+            "max": 4.838518581410085,
+            "median": 3.928209642268939,
+            "min": 3.3125331698959712,
+            "p90": 4.352939313755733
           },
           "units": "K/km"
         },
@@ -4511,10 +4511,10 @@
           "method": "HRRR-derived from 700/500-mb temperature and geopotential height",
           "summary": {
             "count": 492,
-            "max": 6.717072486877441,
-            "median": 6.620325088500977,
-            "min": 6.527595043182373,
-            "p90": 6.6632936000823975
+            "max": 5.574558258056641,
+            "median": 5.36808180809021,
+            "min": 5.185503005981445,
+            "p90": 5.492509126663208
           },
           "units": "K/km"
         },
@@ -4526,10 +4526,10 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
+            "max": 0.03999999910593033,
+            "median": 0.029999999329447746,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 0.03999999910593033
           },
           "units": "dimensionless"
         },
@@ -4541,10 +4541,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 6.988159805514929,
-            "median": 4.052181188857116,
-            "min": 0.5569681658562194,
-            "p90": 5.156668216395394
+            "max": 12.193409007365295,
+            "median": 6.041834737542868,
+            "min": 1.567962020102276,
+            "p90": 9.117621605790497
           },
           "units": "mph"
         },
@@ -4556,10 +4556,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.4204730987548828,
-            "median": 0.04547309875488281,
-            "min": 0.04547309875488281,
-            "p90": 0.1704730987548828
+            "max": 0.7334375381469727,
+            "median": 0.35843753814697266,
+            "min": 0.17093753814697266,
+            "p90": 0.48343753814697266
           },
           "units": "m/s"
         },
@@ -4571,10 +4571,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
-            "min": 0.0,
-            "p90": 0.0
+            "max": 29.9375,
+            "median": 25.5,
+            "min": 12.1875,
+            "p90": 27.875
           },
           "units": "dBZ"
         },
@@ -4586,10 +4586,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.375,
-            "median": 0.125,
-            "min": 0.0625,
-            "p90": 0.1875
+            "max": 1.25,
+            "median": 0.5625,
+            "min": 0.1875,
+            "p90": 0.8687500000000021
           },
           "units": "m/s"
         },
@@ -4601,10 +4601,10 @@
           "source_type_of_level": "atmosphereSingleLayer",
           "summary": {
             "count": 492,
-            "max": 0.28865008842288037,
-            "median": 0.2542012695252426,
-            "min": 0.17053985220240794,
-            "p90": 0.27388630889532134
+            "max": 0.7160966978298398,
+            "median": 0.6324352805070051,
+            "min": 0.42574236712117836,
+            "p90": 0.6762344931054305
           },
           "units": "in"
         },
@@ -4612,10 +4612,10 @@
           "method": "HRRR-derived from 700-mb temperature and dewpoint",
           "summary": {
             "count": 492,
-            "max": 19.490431217314374,
-            "median": 18.268957018398012,
-            "min": 16.37067827957696,
-            "p90": 19.15915368438778
+            "max": 95.66844100108369,
+            "median": 86.82261198619801,
+            "min": 77.87810574129357,
+            "p90": 90.23369453437864
           },
           "units": "percent"
         },
@@ -4627,10 +4627,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 87.19999694824219,
-            "median": 37.70000076293945,
-            "min": 11.40000057220459,
-            "p90": 59.70000076293945
+            "max": -4.0,
+            "median": -65.0,
+            "min": -154.0,
+            "p90": -34.0
           },
           "units": "m^2/s^2"
         },
@@ -4642,10 +4642,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 142.0,
-            "median": 97.0,
-            "min": 70.0,
-            "p90": 119.0
+            "max": -6.0,
+            "median": -75.5,
+            "min": -150.0,
+            "p90": -48.0
           },
           "units": "m^2/s^2"
         },
@@ -4657,10 +4657,10 @@
           "source_type_of_level": "surface",
           "summary": {
             "count": 492,
-            "max": 8.861818160853721,
-            "median": 4.667562613251722,
-            "min": 0.4733070323167733,
-            "p90": 6.485073350545921
+            "max": 21.168011465325193,
+            "median": 10.961990699481337,
+            "min": 1.8744367463467522,
+            "p90": 15.296054765336738
           },
           "units": "mph"
         },
@@ -4687,15 +4687,15 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
-            "min": 0.0,
-            "p90": 0.0
+            "max": 0.35199999809265137,
+            "median": 0.11600000411272049,
+            "min": 0.0280000027269125,
+            "p90": 0.23560000211000456
           },
           "units": "kg/m^2"
         }
       },
-      "valid_time": "2026-12-27T00:00:00+00:00"
+      "valid_time": "2026-12-28T00:00:00+00:00"
     },
     {
       "forecast_hour": 13,
@@ -4704,10 +4704,10 @@
           "method": "HRRR-derived vector wind difference from 10 m AGL to 500 mb; deep-layer shear proxy, not an exact 0-6 km AGL calculation",
           "summary": {
             "count": 492,
-            "max": 50.20610029161642,
-            "median": 43.57052040278537,
-            "min": 38.47994480723548,
-            "p90": 46.358909464765226
+            "max": 55.20099458908896,
+            "median": 43.73364921096041,
+            "min": 35.10807473101917,
+            "p90": 47.38726984846331
           },
           "units": "kt"
         },
@@ -4749,10 +4749,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 10.0,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 9.000000000000341
           },
           "units": "J/kg"
         },
@@ -4839,10 +4839,10 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": -10.0,
-            "median": -10.0,
-            "min": -10.0,
-            "p90": -10.0
+            "max": 29.0,
+            "median": 6.6875,
+            "min": -6.625,
+            "p90": 18.243750000000002
           },
           "units": "dBZ"
         },
@@ -4850,10 +4850,10 @@
           "method": "HRRR-derived 700-mb temperature minus dewpoint",
           "summary": {
             "count": 492,
-            "max": 23.4840087890625,
-            "median": 22.2340087890625,
-            "min": 20.7340087890625,
-            "p90": 22.9840087890625
+            "max": 4.627655029296875,
+            "median": 3.127655029296875,
+            "min": 1.627655029296875,
+            "p90": 3.871405029296877
           },
           "units": "K"
         },
@@ -4861,10 +4861,10 @@
           "method": "HRRR-derived using 2-m temperature and pressure-level interpolation to 3 km AGL",
           "summary": {
             "count": 492,
-            "max": 2.8218127555046713,
-            "median": 1.2519239456589162,
-            "min": 0.697118359248274,
-            "p90": 1.8165134808962384
+            "max": 4.829489444152254,
+            "median": 3.9341328671053097,
+            "min": 3.5583256333534714,
+            "p90": 4.333889048383052
           },
           "units": "K/km"
         },
@@ -4872,10 +4872,10 @@
           "method": "HRRR-derived from 700/500-mb temperature and geopotential height",
           "summary": {
             "count": 492,
-            "max": 6.84535026550293,
-            "median": 6.772824764251709,
-            "min": 6.691037178039551,
-            "p90": 6.799194812774658
+            "max": 5.794843673706055,
+            "median": 5.6544880867004395,
+            "min": 5.449808597564697,
+            "p90": 5.707951068878174
           },
           "units": "K/km"
         },
@@ -4887,10 +4887,10 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 0.029999999329447746,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 0.029999999329447746
           },
           "units": "dimensionless"
         },
@@ -4902,10 +4902,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 7.848467200503822,
-            "median": 3.933828956072208,
-            "min": 0.8580415544974086,
-            "p90": 5.3179330201172865
+            "max": 15.035455109139537,
+            "median": 5.38866788298211,
+            "min": 1.1944123353801106,
+            "p90": 9.163497342496738
           },
           "units": "mph"
         },
@@ -4917,10 +4917,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.4717130661010742,
-            "median": 0.09671306610107422,
-            "min": 0.03421306610107422,
-            "p90": 0.15921306610107422
+            "max": 0.8450946807861328,
+            "median": 0.3450946807861328,
+            "min": 0.1575946807861328,
+            "p90": 0.4700946807861328
           },
           "units": "m/s"
         },
@@ -4932,10 +4932,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
-            "min": 0.0,
-            "p90": 0.0
+            "max": 29.0,
+            "median": 19.0625,
+            "min": 8.3125,
+            "p90": 25.368750000000002
           },
           "units": "dBZ"
         },
@@ -4947,10 +4947,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.3125,
-            "median": 0.125,
-            "min": 0.0625,
-            "p90": 0.1875
+            "max": 1.0625,
+            "median": 0.375,
+            "min": 0.1875,
+            "p90": 0.5625
           },
           "units": "m/s"
         },
@@ -4962,10 +4962,10 @@
           "source_type_of_level": "atmosphereSingleLayer",
           "summary": {
             "count": 492,
-            "max": 0.2824951532318836,
-            "median": 0.2578888540192852,
-            "min": 0.16930617685393085,
-            "p90": 0.27708176740511214
+            "max": 0.6736283790408157,
+            "median": 0.5850457018754613,
+            "min": 0.38819530817467396,
+            "p90": 0.6441008199856976
           },
           "units": "in"
         },
@@ -4973,10 +4973,10 @@
           "method": "HRRR-derived from 700-mb temperature and dewpoint",
           "summary": {
             "count": 492,
-            "max": 19.295164481913265,
-            "median": 16.974454693915032,
-            "min": 15.293867355069798,
-            "p90": 18.357754325179247
+            "max": 88.15851933244318,
+            "median": 78.37912535579815,
+            "min": 69.53318745833127,
+            "p90": 82.69932115202668
           },
           "units": "percent"
         },
@@ -4988,10 +4988,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 88.69999694824219,
-            "median": 29.15000057220459,
-            "min": -2.5999999046325684,
-            "p90": 49.58999862670899
+            "max": -58.0,
+            "median": -110.0,
+            "min": -189.0,
+            "p90": -80.0
           },
           "units": "m^2/s^2"
         },
@@ -5003,10 +5003,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 139.0,
-            "median": 95.0,
-            "min": 59.0,
-            "p90": 119.0
+            "max": -8.0,
+            "median": -101.0,
+            "min": -164.0,
+            "p90": -81.0
           },
           "units": "m^2/s^2"
         },
@@ -5018,10 +5018,10 @@
           "source_type_of_level": "surface",
           "summary": {
             "count": 492,
-            "max": 8.991929191133329,
-            "median": 4.37824808877113,
-            "min": 0.7432266141827302,
-            "p90": 6.754992899078929
+            "max": 31.414785893712594,
+            "median": 11.282359265222995,
+            "min": 1.635571505738395,
+            "p90": 16.455274440598792
           },
           "units": "mph"
         },
@@ -5048,15 +5048,15 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
+            "max": 0.18000000715255737,
+            "median": 0.01600000075995922,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 0.10000000149011612
           },
           "units": "kg/m^2"
         }
       },
-      "valid_time": "2026-12-27T01:00:00+00:00"
+      "valid_time": "2026-12-28T01:00:00+00:00"
     },
     {
       "forecast_hour": 14,
@@ -5065,10 +5065,10 @@
           "method": "HRRR-derived vector wind difference from 10 m AGL to 500 mb; deep-layer shear proxy, not an exact 0-6 km AGL calculation",
           "summary": {
             "count": 492,
-            "max": 50.5169712564261,
-            "median": 45.12819489203719,
-            "min": 40.74084174850236,
-            "p90": 47.35341037243827
+            "max": 43.445151178943554,
+            "median": 34.97464371292609,
+            "min": 16.679469454656697,
+            "p90": 39.174028246423504
           },
           "units": "kt"
         },
@@ -5110,7 +5110,7 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 10.0,
             "median": 0.0,
             "min": 0.0,
             "p90": 0.0
@@ -5187,7 +5187,7 @@
             "count": 492,
             "max": 0.0,
             "median": 0.0,
-            "min": 0.0,
+            "min": -1.0,
             "p90": 0.0
           },
           "units": "J/kg"
@@ -5200,10 +5200,10 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": -10.0,
-            "median": -10.0,
+            "max": 16.6875,
+            "median": 3.09375,
             "min": -10.0,
-            "p90": -10.0
+            "p90": 8.806250000000002
           },
           "units": "dBZ"
         },
@@ -5211,10 +5211,10 @@
           "method": "HRRR-derived 700-mb temperature minus dewpoint",
           "summary": {
             "count": 492,
-            "max": 24.09234619140625,
-            "median": 22.65484619140625,
-            "min": 21.59234619140625,
-            "p90": 23.65484619140625
+            "max": 6.45562744140625,
+            "median": 3.08062744140625,
+            "min": 1.20562744140625,
+            "p90": 5.20562744140625
           },
           "units": "K"
         },
@@ -5222,10 +5222,10 @@
           "method": "HRRR-derived using 2-m temperature and pressure-level interpolation to 3 km AGL",
           "summary": {
             "count": 492,
-            "max": 2.9411475555183983,
-            "median": 1.1427179595386385,
-            "min": 0.5026420465797704,
-            "p90": 1.827675820745884
+            "max": 4.958968868216762,
+            "median": 3.997195624793979,
+            "min": 3.639483987314103,
+            "p90": 4.387368464734473
           },
           "units": "K/km"
         },
@@ -5233,10 +5233,10 @@
           "method": "HRRR-derived from 700/500-mb temperature and geopotential height",
           "summary": {
             "count": 492,
-            "max": 7.001338005065918,
-            "median": 6.865025281906128,
-            "min": 6.811238765716553,
-            "p90": 6.950648069381714
+            "max": 6.03415584564209,
+            "median": 5.716402292251587,
+            "min": 5.502776622772217,
+            "p90": 5.908838748931885
           },
           "units": "K/km"
         },
@@ -5263,10 +5263,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 7.697482278027864,
-            "median": 3.643034982015678,
-            "min": 0.7070561653601749,
-            "p90": 5.320737467720064
+            "max": 17.20408392362108,
+            "median": 5.1106470947019815,
+            "min": 1.6853383974936813,
+            "p90": 8.256338755403481
           },
           "units": "mph"
         },
@@ -5278,10 +5278,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.46843624114990234,
-            "median": 0.09343624114990234,
-            "min": 0.030936241149902344,
-            "p90": 0.15593624114990234
+            "max": 1.132542610168457,
+            "median": 0.44504261016845703,
+            "min": 0.19504261016845703,
+            "p90": 0.570042610168457
           },
           "units": "m/s"
         },
@@ -5293,10 +5293,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
+            "max": 24.3125,
+            "median": 2.875,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 17.993750000000002
           },
           "units": "dBZ"
         },
@@ -5308,10 +5308,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.375,
-            "median": 0.125,
-            "min": 0.0625,
-            "p90": 0.1875
+            "max": 1.25,
+            "median": 0.4375,
+            "min": 0.1875,
+            "p90": 0.625
           },
           "units": "m/s"
         },
@@ -5323,10 +5323,10 @@
           "source_type_of_level": "atmosphereSingleLayer",
           "summary": {
             "count": 492,
-            "max": 0.3088984151524822,
-            "median": 0.27937085609736406,
-            "min": 0.17602439940445067,
-            "p90": 0.2941346356249231
+            "max": 0.6310771581694836,
+            "median": 0.5572582605316883,
+            "min": 0.34072282746082216,
+            "p90": 0.5917070794293261
           },
           "units": "in"
         },
@@ -5334,10 +5334,10 @@
           "method": "HRRR-derived from 700-mb temperature and dewpoint",
           "summary": {
             "count": 492,
-            "max": 17.884274010764923,
-            "median": 16.36934453418467,
-            "min": 14.486118680803909,
-            "p90": 17.43411184427959
+            "max": 91.0627162933026,
+            "median": 78.5772006875612,
+            "min": 59.9973345670977,
+            "p90": 84.64839049440084
           },
           "units": "percent"
         },
@@ -5349,10 +5349,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 83.0,
-            "median": 18.399999618530273,
-            "min": -14.699999809265137,
-            "p90": 36.06999855041505
+            "max": -32.0,
+            "median": -135.5,
+            "min": -196.0,
+            "p90": -86.0
           },
           "units": "m^2/s^2"
         },
@@ -5364,10 +5364,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 135.0,
-            "median": 88.0,
-            "min": 53.0,
-            "p90": 109.0
+            "max": 50.0,
+            "median": -106.0,
+            "min": -170.0,
+            "p90": -51.099999999999966
           },
           "units": "m^2/s^2"
         },
@@ -5379,10 +5379,10 @@
           "source_type_of_level": "surface",
           "summary": {
             "count": 492,
-            "max": 11.238138976059549,
-            "median": 3.968096026882749,
-            "min": 0.6126914554693561,
-            "p90": 6.764266391950748
+            "max": 32.57563648346752,
+            "median": 11.254837449824022,
+            "min": 1.6779544827932942,
+            "p90": 17.02892925368945
           },
           "units": "mph"
         },
@@ -5409,15 +5409,15 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": 0.0,
-            "median": 0.0,
+            "max": 0.0560000017285347,
+            "median": 0.009999999776482582,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 0.026000000536441803
           },
           "units": "kg/m^2"
         }
       },
-      "valid_time": "2026-12-27T02:00:00+00:00"
+      "valid_time": "2026-12-28T02:00:00+00:00"
     },
     {
       "forecast_hour": 15,
@@ -5426,10 +5426,10 @@
           "method": "HRRR-derived vector wind difference from 10 m AGL to 500 mb; deep-layer shear proxy, not an exact 0-6 km AGL calculation",
           "summary": {
             "count": 492,
-            "max": 52.1452929644137,
-            "median": 44.96832230102082,
-            "min": 40.18304611607276,
-            "p90": 47.377405516163684
+            "max": 36.07340104755491,
+            "median": 22.241382742640283,
+            "min": 11.608465260272485,
+            "p90": 29.306475232607617
           },
           "units": "kt"
         },
@@ -5456,7 +5456,7 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 10.0,
             "median": 0.0,
             "min": 0.0,
             "p90": 0.0
@@ -5471,7 +5471,7 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 10.0,
             "median": 0.0,
             "min": 0.0,
             "p90": 0.0
@@ -5486,7 +5486,7 @@
           "source_type_of_level": "surface",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 10.0,
             "median": 0.0,
             "min": 0.0,
             "p90": 0.0
@@ -5518,7 +5518,7 @@
             "count": 492,
             "max": 0.0,
             "median": 0.0,
-            "min": 0.0,
+            "min": -4.0,
             "p90": 0.0
           },
           "units": "J/kg"
@@ -5548,7 +5548,7 @@
             "count": 492,
             "max": 0.0,
             "median": 0.0,
-            "min": 0.0,
+            "min": -3.0,
             "p90": 0.0
           },
           "units": "J/kg"
@@ -5561,10 +5561,10 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": -5.25,
+            "max": 9.875,
             "median": -10.0,
             "min": -10.0,
-            "p90": -10.0
+            "p90": -1.9499999999999957
           },
           "units": "dBZ"
         },
@@ -5572,10 +5572,10 @@
           "method": "HRRR-derived 700-mb temperature minus dewpoint",
           "summary": {
             "count": 492,
-            "max": 25.3927001953125,
-            "median": 23.7052001953125,
-            "min": 22.0802001953125,
-            "p90": 24.8302001953125
+            "max": 9.84124755859375,
+            "median": 2.27874755859375,
+            "min": 0.09124755859375,
+            "p90": 5.09124755859375
           },
           "units": "K"
         },
@@ -5583,10 +5583,10 @@
           "method": "HRRR-derived using 2-m temperature and pressure-level interpolation to 3 km AGL",
           "summary": {
             "count": 492,
-            "max": 2.7195517984069206,
-            "median": 1.0606321939503593,
-            "min": 0.3906606881147165,
-            "p90": 1.7235364806784526
+            "max": 4.971248067206678,
+            "median": 4.2600095289866715,
+            "min": 3.681279988662368,
+            "p90": 4.51097633825176
           },
           "units": "K/km"
         },
@@ -5594,10 +5594,10 @@
           "method": "HRRR-derived from 700/500-mb temperature and geopotential height",
           "summary": {
             "count": 492,
-            "max": 7.393282413482666,
-            "median": 7.112820863723755,
-            "min": 6.916721343994141,
-            "p90": 7.319965457916259
+            "max": 6.506330490112305,
+            "median": 5.857553720474243,
+            "min": 5.4653215408325195,
+            "p90": 6.334745073318482
           },
           "units": "K/km"
         },
@@ -5624,10 +5624,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 8.314870345908218,
-            "median": 3.42157220703922,
-            "min": 0.7652103602246199,
-            "p90": 5.09927442608002
+            "max": 16.961888321485343,
+            "median": 4.518930196932745,
+            "min": 2.002377001703338,
+            "p90": 7.874334635014344
           },
           "units": "mph"
         },
@@ -5639,10 +5639,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.4673757553100586,
-            "median": 0.0923757553100586,
-            "min": 0.029875755310058594,
-            "p90": 0.1548757553100586
+            "max": 1.1864442825317383,
+            "median": 0.3739442825317383,
+            "min": 0.12394428253173828,
+            "p90": 0.5614442825317383
           },
           "units": "m/s"
         },
@@ -5654,10 +5654,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 24.6875,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 1.0375000000000085
           },
           "units": "dBZ"
         },
@@ -5669,10 +5669,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.375,
-            "median": 0.125,
-            "min": 0.0625,
-            "p90": 0.125
+            "max": 1.125,
+            "median": 0.375,
+            "min": 0.125,
+            "p90": 0.625
           },
           "units": "m/s"
         },
@@ -5684,10 +5684,10 @@
           "source_type_of_level": "atmosphereSingleLayer",
           "summary": {
             "count": 492,
-            "max": 0.3155663257508766,
-            "median": 0.29096000776516173,
-            "min": 0.1876135510722483,
-            "p90": 0.30572378729272076
+            "max": 0.5980478872464398,
+            "median": 0.5193077297661248,
+            "min": 0.3175360762228177,
+            "p90": 0.578362847876361
           },
           "units": "in"
         },
@@ -5695,10 +5695,10 @@
           "method": "HRRR-derived from 700-mb temperature and dewpoint",
           "summary": {
             "count": 492,
-            "max": 17.115826899136316,
-            "median": 14.928484489023395,
-            "min": 12.948786724301696,
-            "p90": 16.319706836134877
+            "max": 99.29396759424704,
+            "median": 83.65930236344562,
+            "min": 45.54147189795524,
+            "p90": 97.85370151997759
           },
           "units": "percent"
         },
@@ -5710,10 +5710,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 72.0,
-            "median": 19.0,
-            "min": -14.0,
-            "p90": 39.0
+            "max": 57.0,
+            "median": -103.5,
+            "min": -174.0,
+            "p90": -41.099999999999966
           },
           "units": "m^2/s^2"
         },
@@ -5725,10 +5725,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 132.0,
-            "median": 101.0,
-            "min": 62.0,
-            "p90": 118.0
+            "max": 67.0,
+            "median": -72.0,
+            "min": -160.0,
+            "p90": -5.0
           },
           "units": "m^2/s^2"
         },
@@ -5740,10 +5740,10 @@
           "source_type_of_level": "surface",
           "summary": {
             "count": 492,
-            "max": 11.290748501643153,
-            "median": 3.5313762719066255,
-            "min": 0.5254930961255776,
-            "p90": 5.558599786580926
+            "max": 29.351835858420774,
+            "median": 7.471803818418021,
+            "min": 0.55128199820998,
+            "p90": 14.11270843545452
           },
           "units": "mph"
         },
@@ -5770,15 +5770,15 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": 0.0015999999595806003,
+            "max": 0.024000000208616257,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 0.004000000189989805
           },
           "units": "kg/m^2"
         }
       },
-      "valid_time": "2026-12-27T03:00:00+00:00"
+      "valid_time": "2026-12-28T03:00:00+00:00"
     },
     {
       "forecast_hour": 16,
@@ -5787,10 +5787,10 @@
           "method": "HRRR-derived vector wind difference from 10 m AGL to 500 mb; deep-layer shear proxy, not an exact 0-6 km AGL calculation",
           "summary": {
             "count": 492,
-            "max": 49.00230769147023,
-            "median": 41.13715468623659,
-            "min": 35.80075416296896,
-            "p90": 43.69576123536094
+            "max": 42.7421494782547,
+            "median": 25.521151157182715,
+            "min": 7.704332548377433,
+            "p90": 37.63669594748168
           },
           "units": "kt"
         },
@@ -5802,7 +5802,7 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 10.0,
             "median": 0.0,
             "min": 0.0,
             "p90": 0.0
@@ -5832,7 +5832,7 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 10.0,
             "median": 0.0,
             "min": 0.0,
             "p90": 0.0
@@ -5894,7 +5894,7 @@
             "count": 492,
             "max": 0.0,
             "median": 0.0,
-            "min": 0.0,
+            "min": -2.0,
             "p90": 0.0
           },
           "units": "J/kg"
@@ -5909,7 +5909,7 @@
             "count": 492,
             "max": 0.0,
             "median": 0.0,
-            "min": 0.0,
+            "min": -2.0,
             "p90": 0.0
           },
           "units": "J/kg"
@@ -5922,10 +5922,10 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": -4.375,
+            "max": 13.5625,
             "median": -10.0,
             "min": -10.0,
-            "p90": -10.0
+            "p90": -3.631249999999998
           },
           "units": "dBZ"
         },
@@ -5933,10 +5933,10 @@
           "method": "HRRR-derived 700-mb temperature minus dewpoint",
           "summary": {
             "count": 492,
-            "max": 24.899749755859375,
-            "median": 24.087249755859375,
-            "min": 22.712249755859375,
-            "p90": 24.649749755859375
+            "max": 8.489959716796875,
+            "median": 3.552459716796875,
+            "min": 0.302459716796875,
+            "p90": 5.858709716796877
           },
           "units": "K"
         },
@@ -5944,10 +5944,10 @@
           "method": "HRRR-derived using 2-m temperature and pressure-level interpolation to 3 km AGL",
           "summary": {
             "count": 492,
-            "max": 2.8085239369554906,
-            "median": 1.1768163357994297,
-            "min": 0.5176896675829994,
-            "p90": 1.815184261999959
+            "max": 4.829445985842464,
+            "median": 4.268581073527153,
+            "min": 3.553437774898915,
+            "p90": 4.554071273120637
           },
           "units": "K/km"
         },
@@ -5955,10 +5955,10 @@
           "method": "HRRR-derived from 700/500-mb temperature and geopotential height",
           "summary": {
             "count": 492,
-            "max": 7.384576797485352,
-            "median": 7.20464563369751,
-            "min": 7.12538480758667,
-            "p90": 7.287412166595459
+            "max": 6.960277080535889,
+            "median": 6.080001592636108,
+            "min": 5.675311088562012,
+            "p90": 6.641885423660279
           },
           "units": "K/km"
         },
@@ -5985,10 +5985,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 8.089136420272458,
-            "median": 3.615263836163658,
-            "min": 1.3783275441092584,
-            "p90": 4.873540500444258
+            "max": 16.73091925632636,
+            "median": 3.5190145480436477,
+            "min": 0.9325568936898515,
+            "p90": 6.510916572002826
           },
           "units": "mph"
         },
@@ -6000,10 +6000,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.3973569869995117,
-            "median": 0.08485698699951172,
-            "min": 0.02235698699951172,
-            "p90": 0.14735698699951172
+            "max": 1.0765857696533203,
+            "median": 0.3265857696533203,
+            "min": 0.1390857696533203,
+            "p90": 0.6390857696533203
           },
           "units": "m/s"
         },
@@ -6015,10 +6015,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 30.9375,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 5.875000000000021
           },
           "units": "dBZ"
         },
@@ -6030,10 +6030,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.375,
-            "median": 0.125,
-            "min": 0.0625,
-            "p90": 0.1875
+            "max": 1.0,
+            "median": 0.3125,
+            "min": 0.125,
+            "p90": 0.5625
           },
           "units": "m/s"
         },
@@ -6045,10 +6045,10 @@
           "source_type_of_level": "atmosphereSingleLayer",
           "summary": {
             "count": 492,
-            "max": 0.3109240344190222,
-            "median": 0.29123899504894346,
-            "min": 0.1829712785135104,
-            "p90": 0.30600277457650255
+            "max": 0.5598141827921229,
+            "median": 0.5007590646818867,
+            "min": 0.3137512094392551,
+            "p90": 0.5352078835795244
           },
           "units": "in"
         },
@@ -6056,10 +6056,10 @@
           "method": "HRRR-derived from 700-mb temperature and dewpoint",
           "summary": {
             "count": 492,
-            "max": 16.15773077354097,
-            "median": 14.385422728542125,
-            "min": 13.345196802906852,
-            "p90": 15.558285420918377
+            "max": 97.67104310201852,
+            "median": 75.62988923759114,
+            "min": 50.98380541519551,
+            "p90": 88.13776514801118
           },
           "units": "percent"
         },
@@ -6071,10 +6071,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 82.0,
-            "median": 27.0,
-            "min": -2.0,
-            "p90": 45.0
+            "max": 117.0,
+            "median": -17.5,
+            "min": -164.0,
+            "p90": 58.80000000000007
           },
           "units": "m^2/s^2"
         },
@@ -6086,10 +6086,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 148.0,
-            "median": 108.0,
-            "min": 69.0,
-            "p90": 123.0
+            "max": 90.0,
+            "median": -23.0,
+            "min": -171.0,
+            "p90": 35.0
           },
           "units": "m^2/s^2"
         },
@@ -6101,10 +6101,10 @@
           "source_type_of_level": "surface",
           "summary": {
             "count": 492,
-            "max": 12.725215130562246,
-            "median": 3.497852925837847,
-            "min": 0.8414910123573505,
-            "p90": 6.014406254399047
+            "max": 30.824298848402663,
+            "median": 5.798574614371237,
+            "min": 1.0450850604215336,
+            "p90": 16.256252313052737
           },
           "units": "mph"
         },
@@ -6131,15 +6131,15 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": 0.002400000113993883,
+            "max": 0.009999999776482582,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 0.0018000000854954807
           },
           "units": "kg/m^2"
         }
       },
-      "valid_time": "2026-12-27T04:00:00+00:00"
+      "valid_time": "2026-12-28T04:00:00+00:00"
     },
     {
       "forecast_hour": 17,
@@ -6148,10 +6148,10 @@
           "method": "HRRR-derived vector wind difference from 10 m AGL to 500 mb; deep-layer shear proxy, not an exact 0-6 km AGL calculation",
           "summary": {
             "count": 492,
-            "max": 45.171056858828976,
-            "median": 38.80606448916434,
-            "min": 32.097286856093426,
-            "p90": 42.49057917407801
+            "max": 43.40571210232598,
+            "median": 34.28660906890394,
+            "min": 6.793609677958105,
+            "p90": 40.67750356679228
           },
           "units": "kt"
         },
@@ -6163,10 +6163,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 10.0,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 9.000000000000341
           },
           "units": "J/kg"
         },
@@ -6225,7 +6225,7 @@
             "count": 492,
             "max": 0.0,
             "median": 0.0,
-            "min": 0.0,
+            "min": -2.0,
             "p90": 0.0
           },
           "units": "J/kg"
@@ -6255,7 +6255,7 @@
             "count": 492,
             "max": 0.0,
             "median": 0.0,
-            "min": 0.0,
+            "min": -3.0,
             "p90": 0.0
           },
           "units": "J/kg"
@@ -6270,7 +6270,7 @@
             "count": 492,
             "max": 0.0,
             "median": 0.0,
-            "min": 0.0,
+            "min": -7.0,
             "p90": 0.0
           },
           "units": "J/kg"
@@ -6283,10 +6283,10 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": -1.4375,
+            "max": 20.0625,
             "median": -10.0,
             "min": -10.0,
-            "p90": -4.9375
+            "p90": 4.8500000000000085
           },
           "units": "dBZ"
         },
@@ -6294,10 +6294,10 @@
           "method": "HRRR-derived 700-mb temperature minus dewpoint",
           "summary": {
             "count": 492,
-            "max": 24.6619873046875,
-            "median": 23.5994873046875,
-            "min": 22.0369873046875,
-            "p90": 24.0369873046875
+            "max": 7.952178955078125,
+            "median": 3.327178955078125,
+            "min": 1.139678955078125,
+            "p90": 5.633428955078127
           },
           "units": "K"
         },
@@ -6305,10 +6305,10 @@
           "method": "HRRR-derived using 2-m temperature and pressure-level interpolation to 3 km AGL",
           "summary": {
             "count": 492,
-            "max": 3.263582517741611,
-            "median": 1.312358212265091,
-            "min": 0.716204851105033,
-            "p90": 2.1202571987079946
+            "max": 4.790967748321691,
+            "median": 4.316493559946755,
+            "min": 3.58595105619141,
+            "p90": 4.604935406255407
           },
           "units": "K/km"
         },
@@ -6316,10 +6316,10 @@
           "method": "HRRR-derived from 700/500-mb temperature and geopotential height",
           "summary": {
             "count": 492,
-            "max": 7.629771709442139,
-            "median": 7.390829801559448,
-            "min": 7.09618616104126,
-            "p90": 7.552438545227051
+            "max": 6.758001804351807,
+            "median": 6.029924392700195,
+            "min": 5.761327266693115,
+            "p90": 6.528105211257935
           },
           "units": "K/km"
         },
@@ -6346,10 +6346,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 7.8820876121179575,
-            "median": 4.107257619276158,
-            "min": 1.7305128089683584,
-            "p90": 5.365534283556758
+            "max": 17.836250487445657,
+            "median": 4.135015698612457,
+            "min": 1.3388453335444572,
+            "p90": 7.070994581933856
           },
           "units": "mph"
         },
@@ -6361,10 +6361,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.3930349349975586,
-            "median": 0.1430349349975586,
-            "min": 0.0805349349975586,
-            "p90": 0.2055349349975586
+            "max": 1.6167545318603516,
+            "median": 0.36675453186035156,
+            "min": 0.11675453186035156,
+            "p90": 0.8042545318603516
           },
           "units": "m/s"
         },
@@ -6376,10 +6376,10 @@
           "source_type_of_level": "heightAboveGround",
           "summary": {
             "count": 492,
-            "max": 0.0,
+            "max": 31.0,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.0
+            "p90": 12.225000000000009
           },
           "units": "dBZ"
         },
@@ -6391,10 +6391,10 @@
           "source_type_of_level": "pressureFromGroundLayer",
           "summary": {
             "count": 492,
-            "max": 0.375,
-            "median": 0.125,
-            "min": 0.0625,
-            "p90": 0.25
+            "max": 1.4375,
+            "median": 0.3125,
+            "min": 0.125,
+            "p90": 0.6875
           },
           "units": "m/s"
         },
@@ -6406,10 +6406,10 @@
           "source_type_of_level": "atmosphereSingleLayer",
           "summary": {
             "count": 492,
-            "max": 0.34599349254698264,
-            "median": 0.2967808941217858,
-            "min": 0.18851317758635272,
-            "p90": 0.3164659334918645
+            "max": 0.5288924570158711,
+            "median": 0.4944436381182333,
+            "min": 0.32712080347256395,
+            "p90": 0.514128677488312
           },
           "units": "in"
         },
@@ -6417,10 +6417,10 @@
           "method": "HRRR-derived from 700-mb temperature and dewpoint",
           "summary": {
             "count": 492,
-            "max": 16.95722940869798,
-            "median": 14.87362149769502,
-            "min": 13.666363494980915,
-            "p90": 15.895282731258266
+            "max": 91.48035093959075,
+            "median": 76.95135684729615,
+            "min": 53.274578116210115,
+            "p90": 84.97823339348841
           },
           "units": "percent"
         },
@@ -6432,10 +6432,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 105.4000015258789,
-            "median": 33.5,
-            "min": 4.400000095367432,
-            "p90": 59.490000152587896
+            "max": 148.0,
+            "median": 56.0,
+            "min": -73.0,
+            "p90": 88.0
           },
           "units": "m^2/s^2"
         },
@@ -6447,10 +6447,10 @@
           "source_type_of_level": "heightAboveGroundLayer",
           "summary": {
             "count": 492,
-            "max": 173.0,
-            "median": 116.5,
-            "min": 78.0,
-            "p90": 140.0
+            "max": 89.0,
+            "median": 25.0,
+            "min": -57.0,
+            "p90": 47.0
           },
           "units": "m^2/s^2"
         },
@@ -6462,10 +6462,10 @@
           "source_type_of_level": "surface",
           "summary": {
             "count": 492,
-            "max": 8.61046906445993,
-            "median": 3.2977453708307314,
-            "min": 0.3617663541775387,
-            "p90": 4.975447589871531
+            "max": 33.953180036633505,
+            "median": 7.669177538339966,
+            "min": 0.8185604105869522,
+            "p90": 21.216624023748775
           },
           "units": "mph"
         },
@@ -6492,88 +6492,88 @@
           "source_type_of_level": "atmosphere",
           "summary": {
             "count": 492,
-            "max": 0.004800000227987766,
+            "max": 0.014000000432133675,
             "median": 0.0,
             "min": 0.0,
-            "p90": 0.002400000113993883
+            "p90": 0.0020000000949949026
           },
           "units": "kg/m^2"
         }
       },
-      "valid_time": "2026-12-27T05:00:00+00:00"
+      "valid_time": "2026-12-28T05:00:00+00:00"
     }
   ],
-  "generated_at": "2026-12-26T15:05:56.841414+00:00",
+  "generated_at": "2026-12-27T15:06:08.795277+00:00",
   "operational_summary": {
     "interpretation_note": "County maxima can be isolated grid cells. Pair peak_county_max with peak_county_p90, reflectivity/coverage, radar trends, and observed mesoanalysis before making an operational wind-risk verdict.",
     "metrics": {
       "bulk_shear_sfc_500mb_kt": {
         "peak_county_max": {
-          "forecast_hour": 6,
+          "forecast_hour": 5,
           "units": "kt",
-          "valid_time": "2026-12-26T18:00:00+00:00",
-          "value": 59.85421955267105
+          "valid_time": "2026-12-27T17:00:00+00:00",
+          "value": 75.91517756491878
         },
         "peak_county_p90": {
-          "forecast_hour": 6,
+          "forecast_hour": 5,
           "units": "kt",
-          "valid_time": "2026-12-26T18:00:00+00:00",
-          "value": 56.186098236140346
+          "valid_time": "2026-12-27T17:00:00+00:00",
+          "value": 72.6187178643183
         }
       },
       "cape_180_0mb_jkg": {
         "peak_county_max": {
-          "forecast_hour": 0,
+          "forecast_hour": 4,
           "units": "J/kg",
-          "valid_time": "2026-12-26T12:00:00+00:00",
-          "value": 0.0
+          "valid_time": "2026-12-27T16:00:00+00:00",
+          "value": 40.0
         },
         "peak_county_p90": {
-          "forecast_hour": 0,
+          "forecast_hour": 5,
           "units": "J/kg",
-          "valid_time": "2026-12-26T12:00:00+00:00",
-          "value": 0.0
+          "valid_time": "2026-12-27T17:00:00+00:00",
+          "value": 20.0
         }
       },
       "cape_255_0mb_jkg": {
         "peak_county_max": {
-          "forecast_hour": 0,
+          "forecast_hour": 4,
           "units": "J/kg",
-          "valid_time": "2026-12-26T12:00:00+00:00",
-          "value": 0.0
+          "valid_time": "2026-12-27T16:00:00+00:00",
+          "value": 60.0
         },
         "peak_county_p90": {
-          "forecast_hour": 0,
+          "forecast_hour": 4,
           "units": "J/kg",
-          "valid_time": "2026-12-26T12:00:00+00:00",
-          "value": 0.0
+          "valid_time": "2026-12-27T16:00:00+00:00",
+          "value": 30.0
         }
       },
       "cape_90_0mb_jkg": {
         "peak_county_max": {
-          "forecast_hour": 0,
+          "forecast_hour": 6,
           "units": "J/kg",
-          "valid_time": "2026-12-26T12:00:00+00:00",
-          "value": 0.0
+          "valid_time": "2026-12-27T18:00:00+00:00",
+          "value": 10.0
         },
         "peak_county_p90": {
-          "forecast_hour": 0,
+          "forecast_hour": 7,
           "units": "J/kg",
-          "valid_time": "2026-12-26T12:00:00+00:00",
-          "value": 0.0
+          "valid_time": "2026-12-27T19:00:00+00:00",
+          "value": 10.0
         }
       },
       "cape_surface_jkg": {
         "peak_county_max": {
-          "forecast_hour": 0,
+          "forecast_hour": 7,
           "units": "J/kg",
-          "valid_time": "2026-12-26T12:00:00+00:00",
-          "value": 0.0
+          "valid_time": "2026-12-27T19:00:00+00:00",
+          "value": 10.0
         },
         "peak_county_p90": {
           "forecast_hour": 0,
           "units": "J/kg",
-          "valid_time": "2026-12-26T12:00:00+00:00",
+          "valid_time": "2026-12-27T12:00:00+00:00",
           "value": 0.0
         }
       },
@@ -6581,13 +6581,13 @@
         "peak_county_max": {
           "forecast_hour": 0,
           "units": "J/kg",
-          "valid_time": "2026-12-26T12:00:00+00:00",
+          "valid_time": "2026-12-27T12:00:00+00:00",
           "value": 0.0
         },
         "peak_county_p90": {
           "forecast_hour": 0,
           "units": "J/kg",
-          "valid_time": "2026-12-26T12:00:00+00:00",
+          "valid_time": "2026-12-27T12:00:00+00:00",
           "value": 0.0
         }
       },
@@ -6595,13 +6595,13 @@
         "peak_county_max": {
           "forecast_hour": 0,
           "units": "J/kg",
-          "valid_time": "2026-12-26T12:00:00+00:00",
+          "valid_time": "2026-12-27T12:00:00+00:00",
           "value": 0.0
         },
         "peak_county_p90": {
           "forecast_hour": 0,
           "units": "J/kg",
-          "valid_time": "2026-12-26T12:00:00+00:00",
+          "valid_time": "2026-12-27T12:00:00+00:00",
           "value": 0.0
         }
       },
@@ -6609,13 +6609,13 @@
         "peak_county_max": {
           "forecast_hour": 0,
           "units": "J/kg",
-          "valid_time": "2026-12-26T12:00:00+00:00",
+          "valid_time": "2026-12-27T12:00:00+00:00",
           "value": 0.0
         },
         "peak_county_p90": {
           "forecast_hour": 0,
           "units": "J/kg",
-          "valid_time": "2026-12-26T12:00:00+00:00",
+          "valid_time": "2026-12-27T12:00:00+00:00",
           "value": 0.0
         }
       },
@@ -6623,224 +6623,224 @@
         "peak_county_max": {
           "forecast_hour": 0,
           "units": "J/kg",
-          "valid_time": "2026-12-26T12:00:00+00:00",
+          "valid_time": "2026-12-27T12:00:00+00:00",
           "value": 0.0
         },
         "peak_county_p90": {
           "forecast_hour": 0,
           "units": "J/kg",
-          "valid_time": "2026-12-26T12:00:00+00:00",
+          "valid_time": "2026-12-27T12:00:00+00:00",
           "value": 0.0
         }
       },
       "composite_reflectivity_dbz": {
         "peak_county_max": {
-          "forecast_hour": 17,
+          "forecast_hour": 7,
           "units": "dBZ",
-          "valid_time": "2026-12-27T05:00:00+00:00",
-          "value": -1.4375
+          "valid_time": "2026-12-27T19:00:00+00:00",
+          "value": 47.0
         },
         "peak_county_p90": {
-          "forecast_hour": 17,
+          "forecast_hour": 7,
           "units": "dBZ",
-          "valid_time": "2026-12-27T05:00:00+00:00",
-          "value": -4.9375
+          "valid_time": "2026-12-27T19:00:00+00:00",
+          "value": 44.931250000000006
         }
       },
       "dewpoint_depression_700mb_k": {
         "peak_county_max": {
           "forecast_hour": 15,
           "units": "K",
-          "valid_time": "2026-12-27T03:00:00+00:00",
-          "value": 25.3927001953125
+          "valid_time": "2026-12-28T03:00:00+00:00",
+          "value": 9.84124755859375
         },
         "peak_county_p90": {
-          "forecast_hour": 15,
+          "forecast_hour": 1,
           "units": "K",
-          "valid_time": "2026-12-27T03:00:00+00:00",
-          "value": 24.8302001953125
+          "valid_time": "2026-12-27T13:00:00+00:00",
+          "value": 7.883636474609375
         }
       },
       "lapse_rate_0_3km_agl_k_per_km": {
         "peak_county_max": {
-          "forecast_hour": 7,
+          "forecast_hour": 15,
           "units": "K/km",
-          "valid_time": "2026-12-26T19:00:00+00:00",
-          "value": 3.911236538737569
+          "valid_time": "2026-12-28T03:00:00+00:00",
+          "value": 4.971248067206678
         },
         "peak_county_p90": {
-          "forecast_hour": 7,
+          "forecast_hour": 17,
           "units": "K/km",
-          "valid_time": "2026-12-26T19:00:00+00:00",
-          "value": 3.385512752866464
+          "valid_time": "2026-12-28T05:00:00+00:00",
+          "value": 4.604935406255407
         }
       },
       "lapse_rate_700_500mb_k_per_km": {
         "peak_county_max": {
-          "forecast_hour": 17,
+          "forecast_hour": 16,
           "units": "K/km",
-          "valid_time": "2026-12-27T05:00:00+00:00",
-          "value": 7.629771709442139
+          "valid_time": "2026-12-28T04:00:00+00:00",
+          "value": 6.960277080535889
         },
         "peak_county_p90": {
-          "forecast_hour": 17,
+          "forecast_hour": 16,
           "units": "K/km",
-          "valid_time": "2026-12-27T05:00:00+00:00",
-          "value": 7.552438545227051
+          "valid_time": "2026-12-28T04:00:00+00:00",
+          "value": 6.641885423660279
         }
       },
       "max_10m_wind_mph": {
         "peak_county_max": {
-          "forecast_hour": 1,
+          "forecast_hour": 17,
           "units": "mph",
-          "valid_time": "2026-12-26T13:00:00+00:00",
-          "value": 12.697307186290534
+          "valid_time": "2026-12-28T05:00:00+00:00",
+          "value": 17.836250487445657
         },
         "peak_county_p90": {
-          "forecast_hour": 1,
+          "forecast_hour": 7,
           "units": "mph",
-          "valid_time": "2026-12-26T13:00:00+00:00",
-          "value": 6.685540368067161
+          "valid_time": "2026-12-27T19:00:00+00:00",
+          "value": 9.749349774679448
         }
       },
       "max_downdraft_magnitude_ms": {
         "peak_county_max": {
-          "forecast_hour": 2,
+          "forecast_hour": 17,
           "units": "m/s",
-          "valid_time": "2026-12-26T14:00:00+00:00",
-          "value": 0.6802406311035156
+          "valid_time": "2026-12-28T05:00:00+00:00",
+          "value": 1.6167545318603516
         },
         "peak_county_p90": {
-          "forecast_hour": 2,
+          "forecast_hour": 17,
           "units": "m/s",
-          "valid_time": "2026-12-26T14:00:00+00:00",
-          "value": 0.23649063110351776
+          "valid_time": "2026-12-28T05:00:00+00:00",
+          "value": 0.8042545318603516
         }
       },
       "max_reflectivity_1km_dbz": {
         "peak_county_max": {
-          "forecast_hour": 0,
+          "forecast_hour": 8,
           "units": "dBZ",
-          "valid_time": "2026-12-26T12:00:00+00:00",
-          "value": 0.0
+          "valid_time": "2026-12-27T20:00:00+00:00",
+          "value": 40.625
         },
         "peak_county_p90": {
-          "forecast_hour": 0,
+          "forecast_hour": 8,
           "units": "dBZ",
-          "valid_time": "2026-12-26T12:00:00+00:00",
-          "value": 0.0
+          "valid_time": "2026-12-27T20:00:00+00:00",
+          "value": 36.0
         }
       },
       "max_updraft_velocity_ms": {
         "peak_county_max": {
-          "forecast_hour": 1,
+          "forecast_hour": 3,
           "units": "m/s",
-          "valid_time": "2026-12-26T13:00:00+00:00",
-          "value": 0.6875
+          "valid_time": "2026-12-27T15:00:00+00:00",
+          "value": 2.5
         },
         "peak_county_p90": {
-          "forecast_hour": 1,
+          "forecast_hour": 3,
           "units": "m/s",
-          "valid_time": "2026-12-26T13:00:00+00:00",
-          "value": 0.3125
+          "valid_time": "2026-12-27T15:00:00+00:00",
+          "value": 1.75
         }
       },
       "minimum_relative_humidity_700mb_percent": {
         "minimum_county_value": {
           "forecast_hour": 15,
           "units": "percent",
-          "valid_time": "2026-12-27T03:00:00+00:00",
-          "value": 12.948786724301696
+          "valid_time": "2026-12-28T03:00:00+00:00",
+          "value": 45.54147189795524
         }
       },
       "pwat_inches": {
         "peak_county_max": {
-          "forecast_hour": 17,
+          "forecast_hour": 9,
           "units": "in",
-          "valid_time": "2026-12-27T05:00:00+00:00",
-          "value": 0.34599349254698264
+          "valid_time": "2026-12-27T21:00:00+00:00",
+          "value": 0.7683632317490465
         },
         "peak_county_p90": {
-          "forecast_hour": 17,
+          "forecast_hour": 8,
           "units": "in",
-          "valid_time": "2026-12-27T05:00:00+00:00",
-          "value": 0.3164659334918645
+          "valid_time": "2026-12-27T20:00:00+00:00",
+          "value": 0.7339287104569083
         }
       },
       "srh_0_1km_m2s2": {
         "peak_county_max": {
-          "forecast_hour": 9,
+          "forecast_hour": 5,
           "units": "m^2/s^2",
-          "valid_time": "2026-12-26T21:00:00+00:00",
-          "value": 121.0
+          "valid_time": "2026-12-27T17:00:00+00:00",
+          "value": 309.1000061035156
         },
         "peak_county_p90": {
-          "forecast_hour": 8,
+          "forecast_hour": 5,
           "units": "m^2/s^2",
-          "valid_time": "2026-12-26T20:00:00+00:00",
-          "value": 77.90000000000003
+          "valid_time": "2026-12-27T17:00:00+00:00",
+          "value": 224.58000335693367
         }
       },
       "srh_0_3km_m2s2": {
         "peak_county_max": {
-          "forecast_hour": 2,
+          "forecast_hour": 6,
           "units": "m^2/s^2",
-          "valid_time": "2026-12-26T14:00:00+00:00",
-          "value": 252.0
+          "valid_time": "2026-12-27T18:00:00+00:00",
+          "value": 530.2000122070312
         },
         "peak_county_p90": {
-          "forecast_hour": 2,
+          "forecast_hour": 6,
           "units": "m^2/s^2",
-          "valid_time": "2026-12-26T14:00:00+00:00",
-          "value": 213.0
+          "valid_time": "2026-12-27T18:00:00+00:00",
+          "value": 461.7699890136719
         }
       },
       "surface_gust_mph": {
         "peak_county_max": {
-          "forecast_hour": 0,
+          "forecast_hour": 17,
           "units": "mph",
-          "valid_time": "2026-12-26T12:00:00+00:00",
-          "value": 17.836852080496
+          "valid_time": "2026-12-28T05:00:00+00:00",
+          "value": 33.953180036633505
         },
         "peak_county_p90": {
-          "forecast_hour": 7,
+          "forecast_hour": 17,
           "units": "mph",
-          "valid_time": "2026-12-26T19:00:00+00:00",
-          "value": 9.73498620727527
+          "valid_time": "2026-12-28T05:00:00+00:00",
+          "value": 21.216624023748775
         }
       },
       "updraft_helicity_2_5km_m2s2": {
         "peak_county_max": {
-          "forecast_hour": 0,
+          "forecast_hour": 8,
           "units": "m^2/s^2",
-          "valid_time": "2026-12-26T12:00:00+00:00",
-          "value": 0.0
+          "valid_time": "2026-12-27T20:00:00+00:00",
+          "value": 1.0
         },
         "peak_county_p90": {
-          "forecast_hour": 0,
+          "forecast_hour": 2,
           "units": "m^2/s^2",
-          "valid_time": "2026-12-26T12:00:00+00:00",
-          "value": 0.0
+          "valid_time": "2026-12-27T14:00:00+00:00",
+          "value": 0.20000000298023224
         }
       },
       "vil_kg_m2": {
         "peak_county_max": {
-          "forecast_hour": 17,
+          "forecast_hour": 7,
           "units": "kg/m^2",
-          "valid_time": "2026-12-27T05:00:00+00:00",
-          "value": 0.004800000227987766
+          "valid_time": "2026-12-27T19:00:00+00:00",
+          "value": 2.0815999507904053
         },
         "peak_county_p90": {
-          "forecast_hour": 17,
+          "forecast_hour": 7,
           "units": "kg/m^2",
-          "valid_time": "2026-12-27T05:00:00+00:00",
-          "value": 0.002400000113993883
+          "valid_time": "2026-12-27T19:00:00+00:00",
+          "value": 1.359840023517609
         }
       }
     }
   },
   "schema_version": 1,
-  "snapshot_published_at": "2026-12-26T15:07:36.406342+00:00",
+  "snapshot_published_at": "2026-12-27T15:07:50.263909+00:00",
   "snapshot_type": "burke_hrrr_12z_decision_support",
-  "through": "2026-12-27T00:00:00-05:00"
+  "through": "2026-12-28T00:00:00-05:00"
 }
