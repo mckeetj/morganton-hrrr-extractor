@@ -6,17 +6,17 @@
     "status": "valid"
   },
   "econet_1030": {
-    "generated_at": "2026-12-31T15:05:55.944305+00:00",
+    "generated_at": "2027-01-01T15:05:49.842015+00:00",
     "path": "current/morg-econet-1030.json",
-    "status": "not_current_for_today"
+    "status": "valid"
   },
   "hrrr_12z": {
-    "cycle_initialized": "2026-12-31T12:00:00+00:00",
-    "generated_at": "2026-12-31T15:06:06.450320+00:00",
+    "cycle_initialized": "2027-01-01T12:00:00+00:00",
+    "generated_at": "2027-01-01T15:05:59.340152+00:00",
     "path": "current/burke-hrrr-12z.json",
-    "status": "not_current_for_today",
-    "through": "2027-01-01T00:00:00-05:00"
+    "status": "valid",
+    "through": "2027-01-02T00:00:00-05:00"
   },
   "schema_version": 1,
-  "updated_at": "2027-01-01T13:05:25.716081+00:00"
+  "updated_at": "2027-01-01T15:07:53.577245+00:00"
 }
